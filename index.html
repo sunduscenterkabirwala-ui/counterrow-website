@@ -10,11 +10,11 @@
 <meta property="og:title" content="Counterrow — Counterrow runs the shop. The owner makes the decisions.">
 <meta property="og:description" content="One platform for billing, inventory, accounts, customer credit, payments, online orders, delivery, marketing and AI-powered insights — built inside a real shop in Pakistan.">
 <meta property="og:url" content="https://sunduscenterkabirwala-ui.github.io/counterrow-website/">
-<meta property="og:image" content="https://sunduscenterkabirwala-ui.github.io/counterrow-website/img/dashboard-home.jpg">
+<meta property="og:image" content="https://sunduscenterkabirwala-ui.github.io/counterrow-website/img/demo-dashboard.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Counterrow — Counterrow runs the shop. The owner makes the decisions.">
 <meta name="twitter:description" content="One platform for billing, inventory, accounts, credit, online orders, marketing and AI insights — built inside a real shop in Pakistan.">
-<meta name="twitter:image" content="https://sunduscenterkabirwala-ui.github.io/counterrow-website/img/dashboard-home.jpg">
+<meta name="twitter:image" content="https://sunduscenterkabirwala-ui.github.io/counterrow-website/img/demo-dashboard.png">
 <style>
   :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#5b6b72;--line:#e3ddd0}
   *{margin:0;padding:0;box-sizing:border-box}
@@ -33,6 +33,11 @@
   .hero p{margin-top:18px;font-size:18px;color:var(--muted);max-width:760px;font-family:Helvetica,Arial,sans-serif}
   .cta{display:inline-block;margin-top:26px;background:var(--teal);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:15px}
   .cta:hover{background:var(--teal2)}
+  .cta.ghost{background:transparent;color:var(--teal);border:1px solid var(--teal);margin-left:10px}
+  .cta.ghost:hover{background:#e6f2f0}
+  .hero-shot{margin-top:28px}
+  .hero-shot img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+  .hero-shot figcaption{font-family:Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:10px}
   section{padding:34px 0}
   h2{font-size:27px;margin-bottom:8px}
   .sub{color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:15px;margin-bottom:22px;max-width:760px}
@@ -114,9 +119,38 @@
 
   <div class="hero">
     <h1>Counterrow runs the shop while the owner <em>makes the decisions.</em></h1>
-    <p>A small shopkeeper should run a business — not spend the whole day managing disconnected tools. Counterrow is one platform for billing, inventory, accounts, customer credit, payments, online orders, delivery, marketing and AI-powered insights. It automates routine work, flags problems and recommends actions, while every critical decision stays with the owner. Built for any shop, in any market — currency, language, payment and tax are configurable per shop.</p>
-    <a class="cta" href="#features">See what Counterrow runs</a>
+    <p>One entry, everywhere. Bill a customer at the counter and stock, khata, profit and your website update at once — no second entry, no notebook, no guessing. Billing, inventory, accounts, credit, your own online store, marketing and AI insights in one system, built inside a real shop.</p>
+    <a class="cta" href="#product">See the real product</a>
+    <a class="cta ghost" href="https://maazsultan.pythonanywhere.com" target="_blank" rel="noopener">Try the live demo</a>
+    <figure class="hero-shot">
+      <img src="img/demo-dashboard.png" alt="Counterrow dashboard — profit today PKR 19,800, money to receive PKR 9,200, cash and bank PKR 10,600" loading="lazy">
+      <figcaption>The owner's home screen, live — profit, khata and cash at a glance. Demo data; try it yourself below.</figcaption>
+    </figure>
   </div>
+
+  <section id="product">
+    <h2>See the real product</h2>
+    <p class="sub">Not mockups — the actual Counterrow dashboard, running live with demo data. Click any screenshot to view it full size.</p>
+    <p class="sub">Try it yourself — <a href="https://maazsultan.pythonanywhere.com" target="_blank" rel="noopener">live demo</a> (login demo / demo1234).</p>
+    <div class="shots">
+      <figure>
+        <a href="img/demo-dashboard.png" target="_blank" rel="noopener"><img src="img/demo-dashboard.png" alt="Counterrow dashboard — profit today PKR 19,800, money to receive PKR 9,200, cash and bank PKR 10,600" loading="lazy"></a>
+        <figcaption>Your shop at a glance: profit today PKR 19,800, money to receive PKR 9,200, cash &amp; bank PKR 10,600 — one briefing instead of ten tools.</figcaption>
+      </figure>
+      <figure>
+        <a href="img/demo-pos.png" target="_blank" rel="noopener"><img src="img/demo-pos.png" alt="Counterrow Point of Sale — catalogue with prices and stock, current bill panel" loading="lazy"></a>
+        <figcaption>Point of Sale: bill in seconds, even offline. The bill, stock and khata all move together.</figcaption>
+      </figure>
+      <figure>
+        <a href="img/demo-inventory.png" target="_blank" rel="noopener"><img src="img/demo-inventory.png" alt="Counterrow inventory — 121 pieces in stock, PKR 191,500 stock value, 8 products" loading="lazy"></a>
+        <figcaption>Inventory: 121 pieces in stock, PKR 191,500 stock value, 8 products — every piece accounted for, live.</figcaption>
+      </figure>
+      <figure>
+        <a href="img/demo-khata.png" target="_blank" rel="noopener"><img src="img/demo-khata.png" alt="Counterrow customers and khata — Ahmed Raza PKR 5,600, Fatima Bibi PKR 3,600" loading="lazy"></a>
+        <figcaption>Khata (credit): who owes what, since when. Ahmed Raza PKR 5,600, Fatima Bibi PKR 3,600 — with reminders that bring the money back.</figcaption>
+      </figure>
+    </div>
+  </section>
 
   <section>
     <h2>Built in our own shop, for our own shop.</h2>
@@ -284,22 +318,6 @@
     <h2>One connected workflow</h2>
     <p class="sub">Not five separate tools — one flow, start to finish.</p>
     <div class="flow"><b>Stock check</b><i>→</i><b>WhatsApp order</b><i>→</i><b>Customer confirmation</b><i>→</i><b>Dispatch</b><i>→</i><b>Sales report</b></div>
-  </section>
-
-  <section>
-    <h2>See the real product</h2>
-    <p class="sub">Not mockups — the actual Counterrow dashboard, running in a test deployment with demo data. Click any screenshot to view it full size.</p>
-    <p class="sub">Try it yourself — <a href="https://maazsultan.pythonanywhere.com" target="_blank" rel="noopener">live demo</a> (login demo / demo1234).</p>
-    <div class="shots">
-      <figure>
-        <a href="img/dashboard-home-full.jpg" target="_blank" rel="noopener"><img src="img/dashboard-home.jpg" alt="Counterrow dashboard — the owner's home briefing with stock value, review queue and daily sales target" loading="lazy"></a>
-        <figcaption>The owner's home screen: today's main task, stock value, review queue and the daily sales target — one briefing instead of ten tools.</figcaption>
-      </figure>
-      <figure>
-        <a href="img/dashboard-orders-full.jpg" target="_blank" rel="noopener"><img src="img/dashboard-orders.jpg" alt="Counterrow orders screen — COD order lifecycle with a confirmed order synced to the inventory system" loading="lazy"></a>
-        <figcaption>Orders &amp; sales: the COD order lifecycle, with every confirmed order checked against live stock and synced to the inventory system.</figcaption>
-      </figure>
-    </div>
   </section>
 
   <section>
