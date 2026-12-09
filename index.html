@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Counterrow — Counterrow runs the shop. The owner makes the decisions.</title>
-<meta name="description" content="Counterrow is one system that runs a whole shop: billing, inventory, accounts, credit, online orders, marketing and AI-powered insights — while the owner makes the decisions.">
+<title>Counterrow — One system to run your whole shop</title>
+<meta name="description" content="Counterrow is a retail operating system for small shops: billing (POS), stock, khata (the credit book) and your own online store with online orders — in one system. Built and tested in a real cloth shop in Pakistan.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Counterrow — Counterrow runs the shop. The owner makes the decisions.">
-<meta property="og:description" content="One platform for billing, inventory, accounts, customer credit, payments, online orders, delivery, marketing and AI-powered insights — built inside a real shop in Pakistan.">
-<meta property="og:url" content="https://sunduscenterkabirwala-ui.github.io/counterrow-website/">
+<meta property="og:title" content="Counterrow — One system to run your whole shop">
+<meta property="og:description" content="Billing, stock, khata and your own online store in one system — built and tested in a real cloth shop in Pakistan. Now onboarding first pilot shops: 30 days free.">
+<meta property="og:url" content="https://counterrow.com/">
 <meta property="og:image" content="https://sunduscenterkabirwala-ui.github.io/counterrow-website/img/demo-dashboard.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Counterrow — Counterrow runs the shop. The owner makes the decisions.">
-<meta name="twitter:description" content="One platform for billing, inventory, accounts, credit, online orders, marketing and AI insights — built inside a real shop in Pakistan.">
+<meta name="twitter:title" content="Counterrow — One system to run your whole shop">
+<meta name="twitter:description" content="Billing, stock, khata and your own online store in one system — built and tested in a real cloth shop in Pakistan.">
 <meta name="twitter:image" content="https://sunduscenterkabirwala-ui.github.io/counterrow-website/img/demo-dashboard.png">
 <style>
   :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#5b6b72;--line:#e3ddd0}
@@ -100,8 +100,27 @@
   .demo-badge.ok{background:#e6f4ea;color:#137333}
   .demo-badge.low{background:#fef3c7;color:#92400e}
   .demo-badge.out{background:#f1f1f1;color:#666}
+  .position{margin-top:14px;font-size:19px;color:var(--ink);max-width:780px;font-family:Helvetica,Arial,sans-serif}
+  .position b{color:var(--teal2)}
+  .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:6px}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .plan.hot{border:2px solid var(--teal)}
+  .plan h3{font-size:18px;font-family:Helvetica,Arial,sans-serif;margin-bottom:4px}
+  .plan .price{font-size:32px;font-weight:bold;color:var(--teal2)}
+  .plan .per{font-family:Helvetica,Arial,sans-serif;font-size:13.5px;color:var(--muted)}
+  .plan ul{list-style:none;margin:14px 0 4px;font-family:Helvetica,Arial,sans-serif;font-size:14.5px;color:var(--muted)}
+  .plan li{padding:5px 0;border-bottom:1px solid var(--line)}
+  .plan .cta{margin-top:16px}
+  .founder{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .founder .who{font-family:Helvetica,Arial,sans-serif;font-size:15px;color:var(--ink)}
+  .founder .who b{font-size:17px}
+  .founder blockquote{margin-top:14px;font-size:17px;font-style:italic;color:var(--ink);max-width:780px}
+  .endctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .endctas .cta{margin-top:0}
+  .endctas .cta.ghost{margin-left:0;border-color:#f3efe6;color:#f3efe6}
+  .endctas .cta.ghost:hover{background:rgba(255,255,255,.12)}
   @media(max-width:640px){.demo-wrap{grid-template-columns:1fr}}
-  @media(max-width:640px){.hero h1{font-size:32px}.band ul{columns:1}}
+  @media(max-width:640px){.hero h1{font-size:32px}.band ul{columns:1}.cta{display:block;text-align:center;padding:14px 20px}.cta.ghost{margin-left:0;margin-top:10px}.endctas{display:block}.endctas .cta{margin-top:10px}.nav{flex-wrap:wrap;gap:12px}.nav a{padding:6px 2px}.hero{padding:36px 0 28px}.position{font-size:17px}}
 </style>
 </head>
 <body>
@@ -114,28 +133,29 @@
     <a href="index.html">Home</a>
     <a href="index.html#features">Features</a>
     <a href="pilot.html">Pilot Program</a>
+    <a href="https://demo.counterrow.com" target="_blank" rel="noopener">Live Demo</a>
     <a href="https://wa.me/923008653797" target="_blank" rel="noopener">Contact</a>
   </nav>
 
   <div class="hero">
-    <h1>Counterrow runs the shop while the owner <em>makes the decisions.</em></h1>
-    <p>One entry, everywhere. Bill a customer at the counter and stock, khata, profit and your website update at once — no second entry, no notebook, no guessing. Billing, inventory, accounts, credit, your own online store, marketing and AI insights in one system, built inside a real shop.</p>
-    <a class="cta" href="#product">See the real product</a>
-    <a class="cta ghost" href="https://app.counterrow.com" target="_blank" rel="noopener">Try the live demo</a>
+    <h1>One system to run your <em>whole shop.</em></h1>
+    <p class="position"><b>Counterrow is a retail operating system for small shops</b> — billing (POS), stock, khata (the credit book) and your own online store with online orders, all in one system. Bill a customer at the counter and stock, khata, profit and your website update at once. Built and tested in a real cloth shop in Pakistan; made for every kind of shop, in any country.</p>
+    <a class="cta" href="pilot.html">Start your free 30-day pilot</a>
+    <a class="cta ghost" href="https://demo.counterrow.com" target="_blank" rel="noopener">See the live demo</a>
     <figure class="hero-shot">
       <img src="img/demo-dashboard.png" alt="Counterrow dashboard — profit today PKR 19,800, money to receive PKR 9,200, cash and bank PKR 10,600" loading="lazy">
-      <figcaption>The owner's home screen, live — profit, khata and cash at a glance. Demo data; try it yourself below.</figcaption>
+      <figcaption>The owner's home screen — profit, khata and cash at a glance. Screenshot from the live demo (demo data).</figcaption>
     </figure>
   </div>
 
   <section id="product">
     <h2>See the real product</h2>
     <p class="sub">Not mockups — the actual Counterrow dashboard, running live with demo data. Click any screenshot to view it full size.</p>
-    <p class="sub">Try it yourself — <a href="https://app.counterrow.com" target="_blank" rel="noopener">live demo</a> (login demo / demo1234).</p>
+    <p class="sub">Try it yourself — open the <a href="https://demo.counterrow.com" target="_blank" rel="noopener">live demo shop</a>, or the <a href="https://app.counterrow.com" target="_blank" rel="noopener">demo dashboard</a> (login demo / demo1234).</p>
     <div class="shots">
       <figure>
         <a href="img/demo-dashboard.png" target="_blank" rel="noopener"><img src="img/demo-dashboard.png" alt="Counterrow dashboard — profit today PKR 19,800, money to receive PKR 9,200, cash and bank PKR 10,600" loading="lazy"></a>
-        <figcaption>Your shop at a glance: profit today PKR 19,800, money to receive PKR 9,200, cash &amp; bank PKR 10,600 — one briefing instead of ten tools.</figcaption>
+        <figcaption>Your shop at a glance — profit, money to receive, cash &amp; bank in one briefing instead of ten tools. (Demo data.)</figcaption>
       </figure>
       <figure>
         <a href="img/demo-pos.png" target="_blank" rel="noopener"><img src="img/demo-pos.png" alt="Counterrow Point of Sale — catalogue with prices and stock, current bill panel" loading="lazy"></a>
@@ -143,11 +163,11 @@
       </figure>
       <figure>
         <a href="img/demo-inventory.png" target="_blank" rel="noopener"><img src="img/demo-inventory.png" alt="Counterrow inventory — 121 pieces in stock, PKR 191,500 stock value, 8 products" loading="lazy"></a>
-        <figcaption>Inventory: 121 pieces in stock, PKR 191,500 stock value, 8 products — every piece accounted for, live.</figcaption>
+        <figcaption>Inventory: pieces in stock and stock value, live — every piece accounted for. (Demo data.)</figcaption>
       </figure>
       <figure>
-        <a href="img/demo-khata.png" target="_blank" rel="noopener"><img src="img/demo-khata.png" alt="Counterrow customers and khata — Ahmed Raza PKR 5,600, Fatima Bibi PKR 3,600" loading="lazy"></a>
-        <figcaption>Khata (credit): who owes what, since when. Ahmed Raza PKR 5,600, Fatima Bibi PKR 3,600 — with reminders that bring the money back.</figcaption>
+        <a href="img/demo-khata.png" target="_blank" rel="noopener"><img src="img/demo-khata.png" alt="Counterrow customers and khata — who owes what, with amounts and due dates" loading="lazy"></a>
+        <figcaption>Khata (credit): who owes what, since when — with reminders ready to send that bring the money back. (Demo data.)</figcaption>
       </figure>
       <figure>
         <a href="img/demo-variant-board.png" target="_blank" rel="noopener"><img src="img/demo-variant-board.png" alt="Counterrow quality comparison — two sock qualities side by side with sizes, rates and stock, the cheapest marked" loading="lazy"></a>
@@ -157,28 +177,30 @@
   </section>
 
   <section>
-    <h2>Built in our own shop, for our own shop.</h2>
-    <p class="sub">Counterrow started in our family cloth shop in Kabirwala. Every day the same four jobs ate the day: making marketing material by hand, counting stock by hand, no answer to "how much did I really earn?", and nobody to answer questions from the shop's own data. So we built one system that does all of it — billing and stock in one ledger, customer credit (khata), profit you can see, your own website, marketing content from real product photos, an agent that drafts the day's work, a phone app, and real accounting. The shopkeeper decides everything. The system does the work.</p>
-    <p class="sub">Built for cloth shops first — and for any shop that bills, stocks and gives credit.</p>
-    <p class="sub">Bills and screens in Urdu or English — the shopkeeper picks per device.</p>
-    <p class="sub"><i>"I run the cloth shop Counterrow was built in. It runs billing, stock, khata, website and marketing in one system — built and tested in my own shop, not in a lab. Now onboarding our first pilot shops (30 days free). Funding scales it from a few shops to hundreds, with cloud hosting, onboarding, and the courier and FBR modules." — Maaz, Founder</i></p>
+    <h2>Built in a real shop. By the shopkeeper who runs it.</h2>
+    <div class="founder">
+      <p class="who"><b>Maaz Sultan</b> — founder of Counterrow, and the shopkeeper behind <b>Sundus Cloth Center</b>, a family cloth shop in Kabirwala, Pakistan.</p>
+      <p class="sub" style="margin-top:12px">Counterrow started in that shop. Every day the same jobs ate the day: counting stock by hand, credit written in a notebook, no clear answer to "how much did I really earn?", and marketing made by hand. So Maaz built one system that does all of it — billing and stock in one ledger, customer credit (khata), profit you can see, the shop's own website with online orders, marketing drafts from real product photos, an assistant that answers from the shop's own numbers, a phone app, and real accounting. It is built and tested in the real shop, on real stock and real counter pressure — not in a lab. The shopkeeper decides everything; the system does the work.</p>
+      <p class="sub">Built for cloth shops first — and for any shop that bills, stocks and gives credit, in any country. Bills and screens in Urdu or English; the shopkeeper picks per device.</p>
+      <blockquote>"I run the cloth shop Counterrow was built in. It runs billing, stock, khata, website and marketing in one system — built and tested in my own shop, not in a lab. We are now onboarding our first pilot shops, 30 days free." — Maaz Sultan, Founder</blockquote>
+    </div>
   </section>
 
   <section id="features">
     <h2>The problems are money problems</h2>
-    <p class="sub">Dead stock locks up cash. Credit written in a notebook quietly disappears. Unconfirmed parcels come back as losses. Counterrow was built to stop the leaks — and to bring sales in.</p>
+    <p class="sub">Stock that doesn't sell locks up cash. Credit written in a notebook quietly disappears. Unconfirmed parcels come back as losses. Counterrow was built to stop the leaks — and to bring sales in.</p>
     <div class="grid">
       <div class="card"><h3>POS Billing + Offline Sales</h3><p>Barcode billing that keeps working when the internet dies, with automatic stock deduction and a daily sales report.</p></div>
       <div class="card"><h3>Smart Inventory</h3><p>Every purchase, sale, return, adjustment and transfer recorded — “where did the stock go?” always has an answer.</p></div>
       <div class="card"><h3>Real Profit + Cash Flow</h3><p>Sales against cost, gross profit, expenses, credit and cash position. Know how much money actually stayed.</p></div>
-      <div class="card"><h3>Attention Center + AI Assistant</h3><p>Low stock, falling sales, unusual losses and overdue payments are flagged — with an actionable solution attached. The AI answers from real business data.</p></div>
+      <div class="card"><h3>Attention Center + Assistant</h3><p>Low stock, falling sales and overdue payments are flagged on the home screen — with the next action attached. The assistant answers questions from your shop's own numbers.</p></div>
       <div class="card"><h3>Khata + Recovery Alerts</h3><p>Customer credit, payment history and due dates — plus recovery reminders that help bring trapped money back.</p></div>
-      <div class="card"><h3>Dead Stock Detection</h3><p>What is not selling, how much cash is trapped in it, and how to clear it without destroying the margin.</p></div>
+      <div class="card"><h3>Stock that isn't moving</h3><p>See what has not sold and how much cash is tied up in it — then put it on sale when you decide, at the counter and on your website together.</p></div>
       <div class="card"><h3>Online Store</h3><p>Your own website and catalogue with wholesale and retail prices, customer confirmation and verification before dispatch. Built for online sales, not decoration. WhatsApp ordering is coming soon.</p></div>
       <div class="card"><h3>Variant Board</h3><p>Every quality and size on one screen — photo, rate and stock together, with side-by-side quality comparison. The customer picks on your website, you pick the order from your phone. No memorised price lists, no wrong-rate bills.</p></div>
       <div class="card"><h3>Marketing + Content</h3><p>Draft posts and captions from real product photos — published only after the owner approves. Less marketing time, better reach.</p></div>
-      <div class="card"><h3>Alerts + Failure Monitoring</h3><p>If an order fails, a sync stops or a backup breaks, the owner is notified immediately — with the way to recover.</p></div>
-      <div class="card"><h3>Secure Multi-Shop Foundation</h3><p>Every shop's data fully separate, staff permissions, audit logs and reliable backups. Safe to hand to the next shop.</p></div>
+      <div class="card"><h3>Alerts that surface early</h3><p>Low stock, overdue payments and sync problems appear on the home screen the same day — with the next action attached, not buried in a report.</p></div>
+      <div class="card"><h3>Separate data for every shop</h3><p>Every shop's data is fully separate, with staff permissions and audit logs. Your products, sales and khata export to CSV anytime — your data stays yours.</p></div>
     </div>
   </section>
 
@@ -191,10 +213,10 @@
       <div class="card"><h3>Stock</h3><p>Know where every piece went.</p></div>
       <div class="card"><h3>Khata</h3><p>Who owes what, since when — and a reminder that brings the money back.</p></div>
       <div class="card"><h3>Wholesale</h3><p>Retail price and wholesale price — both, on every product, with wholesale's own terms.</p></div>
-      <div class="card"><h3>Marketing</h3><p>One photo becomes a post, a price and a WhatsApp message — you approve, and the draft is ready to publish, the discount starts and ends itself.</p></div>
+      <div class="card"><h3>Marketing</h3><p>One photo becomes a post draft and a WhatsApp message draft — you approve before anything is published, and discounts start and end on their own dates.</p></div>
       <div class="card"><h3>Closing</h3><p>"Did I earn today?" — money tiles, the zero-check badge, the day-close summary.</p></div>
       <div class="card"><h3>On the go</h3><p>The shopkeeper app, same login as your PC — billing, stock, khata, day closing and settings. Built and tested; final phone test with our pilot shops is next.</p></div>
-      <div class="card"><h3>Your data is safe</h3><p>Backups you can restore from, tested end to end.</p></div>
+      <div class="card"><h3>Your data stays yours</h3><p>Every shop's data is separate, and products, sales and khata export to CSV whenever you want them.</p></div>
       <div class="card"><h3>New shop</h3><p>Sign up in three steps — we approve your shop, then you start billing.</p></div>
       <div class="card"><h3>Bring your old data</h3><p>Your products and old khata come in by CSV import — no typing 2,000 products one by one.</p></div>
     </div>
@@ -202,7 +224,7 @@
 
   <section>
     <h2>Much already here. Many more coming.</h2>
-    <p class="sub">Counterrow already runs billing, stock, khata, profit, your own website, marketing and the agent — in one system, hosted in the cloud. And more is coming: WhatsApp orders, the full phone app, FBR e-invoicing, courier booking, and selling on Daraz and Amazon.</p>
+    <p class="sub">Counterrow already runs billing, stock, khata, profit, your own website, marketing drafts and the assistant — in one system, hosted in the cloud. And more is coming: WhatsApp ordering, FBR e-invoicing, courier booking, and selling on Daraz and Amazon.</p>
   </section>
 
   <section>
@@ -211,11 +233,11 @@
             <div class="card"><h3>Variant board — every quality and size, in order</h3><p>One item, many qualities, many sizes, close prices — the counter confusion every shopkeeper knows. Counterrow shows every variant on one board: quality × size, each with its real photo and its rate. Customers can compare qualities side by side first — pick a category, tap Compare, and every quality shows its sizes, rates and stock together, the cheapest marked. Choose one and the board opens with that quality ready: tap a variant and its big photo comes up top, tick what the customer takes, change quantities with − / +, and the total builds itself. The order lands in your Orders list, ready to pick from your phone. Works for every shop — cloth by quality and size, grocery by brand and pack. Sold-out variants show as sold out, low stock is flagged, and everything follows your shop's settings: language, currency and business type are set once, the board follows. <a href="https://demo.counterrow.com/shop">Try the compare + board on the live demo</a>.</p></div>
       <div class="card"><h3>Payment tabs + Remind</h3><p>Orders now split into Pending, Overdue and Paid, with counts. Every overdue order carries a Remind button: one tap opens WhatsApp with the reminder already written — amount, shop name, all ready. The system sends nothing itself; the owner decides.</p></div>
       <div class="card"><h3>Shop wall + front/back photos</h3><p>Your online shop can open like a real shop wall: products standing on shelves by category, name and rate below, tap to choose. And every product photo can carry its back view too — front and back — so a customer sees both sides before ordering.</p></div>
-      <div class="card"><h3>Sign up yourself</h3><p>A shop signs itself up in three steps, with its WhatsApp number as login — we approve the shop, then billing starts. Clothing presets, live bill preview, up to ten bill phones.</p></div>
+      <div class="card"><h3>Sign up yourself</h3><p>A shop signs itself up in three steps — we approve the shop, the owner sets a password, and billing starts. Clothing presets and a live bill preview included.</p></div>
       <div class="card"><h3>The ledger is provably correct</h3><p>One sale moves stock, accounts and posting together — or not at all. If the power cuts mid-bill, nothing is half-saved.</p></div>
-      <div class="card"><h3>Photo-to-Sale</h3><p>One product photo becomes a listing, a price suggestion, a WhatsApp message and a social post — all drafts, the owner approves.</p></div>
+      <div class="card"><h3>Photo-to-Sale</h3><p>One product photo becomes a draft listing, a WhatsApp message draft and a social post draft — the owner checks the price and approves.</p></div>
       <div class="card"><h3>POS Quick Add</h3><p>Add a product at the till in seconds, and sell it in the same step.</p></div>
-      <div class="card"><h3>Backup, tested</h3><p>Restore your whole shop from backup — tested end to end, restored in seconds.</p></div>
+      <div class="card"><h3>Your data, exportable</h3><p>Products, sales and khata export to CSV in one tap — and every shop's data stays fully separate from every other shop.</p></div>
       <div class="card"><h3>SEO checklist</h3><p>Ten checks that help a shop's website show up on Google, each with a one-line fix.</p></div>
       <div class="card"><h3>Website builder</h3><p>Builds a shop's storefront from its Setup Hub answers.</p></div>
       <div class="card"><h3>Shipping quote at checkout</h3><p>Delivery charges shown before the customer orders.</p></div>
@@ -229,7 +251,7 @@
 
   <section>
     <h2>The agent drafts. The owner decides.</h2>
-    <p class="sub">Counterrow's agent layer reads the shop's own ledger — stock, sales, khata, profit — and drafts the day's work: a low-stock purchase order, a clearance post for dead stock, a WhatsApp reply, the day-closing summary, a cart reminder. Nothing is sent, posted or paid until the owner approves it in one queue. No decision is ever taken without the owner.</p>
+    <p class="sub">Counterrow's agent layer reads the shop's own ledger — stock, sales, khata, profit — and drafts the day's work: a low-stock purchase order, a sale post for slow-moving stock, a WhatsApp reply, the day-closing summary, a cart reminder. Nothing is sent, posted or paid until the owner approves it in one queue. No decision is ever taken without the owner.</p>
     <p class="sub">And the shop's pages are written so AI assistants can read and quote them — when a customer asks an AI where to buy, the shop can be the answer. That is the next step of search, built into every Counterrow shop from the start.</p>
   </section>
 
@@ -273,7 +295,7 @@
       <div class="card"><h3>One entry, everywhere</h3><p>Add the product once, and it shows on the website and the counter.</p></div>
       <div class="card"><h3>Stock always true</h3><p>Sold at the counter means gone on the website too. No customer ever orders what the shop does not have.</p></div>
       <div class="card"><h3>Your words, no code</h3><p>Timings and notices in a plain box. If you can write a WhatsApp message, you can run your website.</p></div>
-      <div class="card"><h3>Slow stock? One tap, on sale everywhere</h3><p>Counterrow suggests which slow-moving items to put on sale, and at what discount. One tap from the owner, and the sale is live on the website and at the shop counter — same price, both places.</p></div>
+      <div class="card"><h3>Slow stock? One tap, on sale everywhere</h3><p>Pick the slow-moving items, set the discount, and one tap puts the sale live on the website and at the shop counter — same price, both places.</p></div>
       <div class="card"><h3>Discounts with an end date</h3><p>Approve a discount and the second price appears by itself — no manual work. Every offer has its own end date and time: the discount price shows until then, and when the offer ends, only the normal price shows.</p></div>
     </div>
     <p class="sub" style="margin-top:16px">Every product carries two prices: its normal rate, and its discount rate when it is on sale. Wholesale rates are there too — for shops that sell wholesale.</p>
@@ -287,9 +309,40 @@
   </section>
 
   <section>
-    <h2>Try it free for 30 days</h2>
-    <p class="sub">Try it free for 30 days — full product, no card, we set it up with you. Then Basic Rs 5,499 (~$20) a month or Pro Rs 7,999 (~$28) a month, website hosting included. Yearly: pay for 10 months, use for 12.</p>
-    <p class="sub">Joining as a pilot shop? See the <a href="pilot.html">Pilot program — 30 days free</a>.</p>
+    <h2>Pricing — simple, hosting included</h2>
+    <p class="sub">Every plan starts with a <b>30-day free pilot</b>: full product, no card, and setup is free for pilot shops — we set it up with you. After the pilot, pick a plan. Website hosting and domain are included in both prices — no separate hosting bill.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Basic</h3>
+        <div class="price">Rs 5,499<span class="per"> /month (~$20)</span></div>
+        <ul>
+          <li>POS billing — works offline</li>
+          <li>Stock and inventory</li>
+          <li>Khata (credit book) with reminders</li>
+          <li>Day closing and profit reports</li>
+          <li>Shopkeeper phone app</li>
+          <li>Cloud hosting included</li>
+        </ul>
+        <p class="per">Yearly: Rs 54,990 — pay for 10 months, use for 12.</p>
+        <a class="cta" href="pilot.html">Start free pilot</a>
+      </div>
+      <div class="plan hot">
+        <h3>Pro</h3>
+        <div class="price">Rs 7,999<span class="per"> /month (~$28)</span></div>
+        <ul>
+          <li>Everything in Basic</li>
+          <li>Your own website and online store</li>
+          <li>Online orders from your shop's stock</li>
+          <li>Variant board — quality × size, with comparison</li>
+          <li>Marketing drafts from real product photos</li>
+          <li>Wholesale prices alongside retail</li>
+          <li>Assistant that answers from your numbers</li>
+        </ul>
+        <p class="per">Yearly: Rs 79,990 — pay for 10 months, use for 12.</p>
+        <a class="cta" href="pilot.html">Start free pilot</a>
+      </div>
+    </div>
+    <p class="sub" style="margin-top:16px">Not sure yet? <a href="https://demo.counterrow.com" target="_blank" rel="noopener">See the live demo</a> first — or read the <a href="pilot.html">Pilot program — 30 days free</a>.</p>
   </section>
 
   <section>
@@ -304,7 +357,7 @@
       <ul>
         <li>Low-stock alerts</li>
         <li>Godown / multi-location stock</li>
-        <li>Connects to your existing software (ERPNext, CSV)</li>
+        <li>CSV import for products and khata</li>
         <li>FBR e-invoice pack — Pakistan (coming soon)</li>
         <li>Mobile app</li>
         <li>Bank, JazzCash, Easypaisa, Stripe, PayPal</li>
@@ -312,11 +365,11 @@
         <li>Daraz, Amazon, eBay, Shopify, WooCommerce (coming soon)</li>
         <li>WhatsApp AI replies and broadcasts (coming soon)</li>
         <li>Facebook / Instagram post drafts — the owner approves, then publishes</li>
-        <li>Photo enhancement and video generation</li>
+        <li>Photo enhancement from real product photos</li>
         <li>Full accounting, trial balance, tax reports</li>
         <li>Restaurant management</li>
         <li>Tailoring, salon and service billing</li>
-        <li>Email / SMS alert channels</li>
+        <li>Staff roles, permissions and audit logs</li>
         <li>Custom domain and secure credential vault</li>
       </ul>
     </div>
@@ -332,7 +385,7 @@
     <h2>Built inside a real shop</h2>
     <p class="sub">Counterrow was not designed in a lab. It was built and tested end-to-end inside our own family retail shop in Pakistan — real stock, real customers, real daily pressure. Now we are preparing pilot shops: independent retailers first, then the region.</p>
     <div class="proof">
-      <div><div class="num">10</div><div class="lbl">core systems in one platform</div></div>
+      <div><div class="num">30</div><div class="lbl">days free pilot — full product, no card</div></div>
       <div><div class="num">1</div><div class="lbl">real shop proving ground</div></div>
       <div><div class="num">0</div><div class="lbl">decisions taken without the owner</div></div>
     </div>
@@ -340,14 +393,18 @@
 
   <section>
     <div class="contact">
-      <h2>Talk to the founder</h2>
-      <p>Running a shop and want Counterrow to run it with you — or backing the people who build for the world's smallest retailers? Talk directly to the founder.</p>
-      <a class="cta" href="https://wa.me/923008653797" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <h2>Start free — or talk to the founder</h2>
+      <p>Running a shop and want Counterrow to run it with you? Start with the free 30-day pilot, look at the live demo first, or talk directly to the founder.</p>
+      <div class="endctas">
+        <a class="cta" href="pilot.html">Start your free 30-day pilot</a>
+        <a class="cta ghost" href="https://demo.counterrow.com" target="_blank" rel="noopener">See the live demo</a>
+        <a class="cta ghost" href="https://wa.me/923008653797" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
     </div>
   </section>
 
   <footer>
-    Counterrow · Founded by Maaz · Kabirwala, Pakistan · Starting with Pakistan's independent retailers, expanding across Asia &amp; the Middle East.
+    Counterrow · Founded by Maaz Sultan · Kabirwala, Pakistan · Starting with Pakistan's independent retailers, expanding across Asia &amp; the Middle East.
   </footer>
 </div>
 <script>
