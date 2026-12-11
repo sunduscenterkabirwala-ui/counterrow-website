@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roadmap — where Counterrow is going</title>
+<meta name="description" content="The honest Counterrow roadmap: what is in testing now, what we are building next, and our longer-term vision — no fake dates, no guarantees.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#5b6b72;--line:#e3ddd0;--amberbg:#fef3c7;--amber:#92400e;--bluebg:#e8eef7;--blue:#2b4c7e;--greenbg:#e6f4ea;--green:#137333}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--sand);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  header{padding:26px 0 8px;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:22px;font-weight:bold;letter-spacing:.4px}
+  .tag{font-size:13px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
+  .nav{display:flex;gap:20px;padding:12px 0 0;font-family:Helvetica,Arial,sans-serif;font-size:14px;flex-wrap:wrap}
+  .nav a{color:var(--teal);text-decoration:none}.nav a:hover{text-decoration:underline}.nav a.on{font-weight:bold;color:var(--teal2)}
+  .hero{padding:44px 0 20px}
+  .hero h1{font-size:40px;line-height:1.15}.hero h1 em{color:var(--teal);font-style:normal}
+  .hero p{margin-top:16px;font-size:17px;color:var(--muted);max-width:780px;font-family:Helvetica,Arial,sans-serif}
+  .honesty{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:16px 18px;margin:20px 0;font-family:Helvetica,Arial,sans-serif;font-size:14.5px;color:var(--muted)}
+  .honesty b{color:var(--ink)}
+  section{padding:24px 0 4px}
+  h2{font-size:25px;margin-bottom:6px}
+  .sub{color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:15px;margin-bottom:18px;max-width:760px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card h3{font-size:17px;margin-bottom:6px;font-family:Helvetica,Arial,sans-serif}
+  .card p{font-size:14.5px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
+  .badge{display:inline-block;font-family:Helvetica,Arial,sans-serif;font-size:11.5px;font-weight:bold;border-radius:999px;padding:3px 10px;margin:0 6px 8px 0}
+  .badge.testing{background:var(--amberbg);color:var(--amber)}
+  .badge.next{background:#e8eef7;color:var(--blue)}
+  .badge.vision{background:#efe9f7;color:#5b3e8a}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:14px 0 4px}
+  .flow b{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:normal}
+  .flow i{color:var(--teal);font-style:normal;font-weight:bold}
+  .cta{display:inline-block;margin-top:22px;background:var(--teal);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:15px}
+  .cta:hover{background:var(--teal2)}
+  footer{padding:30px 0 46px;color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:13.5px;border-top:1px solid var(--line);margin-top:22px}
+  @media(max-width:640px){.hero h1{font-size:30px}.nav{gap:12px}.nav a{padding:6px 2px}.grid{grid-template-columns:1fr}.cta{display:block;text-align:center;padding:14px 20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Counterrow</div>
+    <div class="tag">One system for the whole shop</div>
+  </header>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="whats-new.html">What's New</a>
+    <a href="roadmap.html" class="on">Roadmap</a>
+    <a href="pilot.html">Pilot Program</a>
+    <a href="https://app.counterrow.com" target="_blank" rel="noopener">Dashboard Demo</a>
+    <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Demo Shop</a>
+    <a href="https://wa.me/923008653797" target="_blank" rel="noopener">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h1>One operating system for your <em>entire retail business.</em></h1>
+    <p>Counterrow is being built so an independent retailer can run the whole business — counter, stockroom, credit book, bank, website and marketing — without stitching together disconnected tools. The direction is one connected record for the whole life of a sale:</p>
+    <div class="flow"><b>Source</b><i>→</i><b>Stock</b><i>→</i><b>Sell</b><i>→</i><b>Collect</b><i>→</i><b>Understand</b><i>→</i><b>Grow</b></div>
+    <div class="honesty"><b>No fake dates.</b> This page separates what is <b>in testing</b> (built, being proven), what we are <b>building next</b> (committed work, in order), and our <b>longer-term vision</b> (direction, not a promise). When something ships, it moves to <a href="whats-new.html">What's New</a> with its real date. Counterrow is pre-pilot today: pilot shops come first, and their feedback decides the order of everything after.</div>
+  </div>
+
+  <section>
+    <h2>In testing now</h2>
+    <p class="sub">Built and working in our test environment — being proven before pilot shops rely on them at a real counter.</p>
+    <div class="grid">
+      <div class="card"><span class="badge testing">In testing</span><h3>Shopkeeper phone app — final pilot test</h3><p>Billing, stock, khata, closing and settings on the phone, same login as the PC. Built and tested; the last step is the founder's own phone test, then pilot shops.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><h3>Supplier directory, quotations &amp; scorecards</h3><p>Suppliers, their quotes and delivery promises in one place — who delivers on time, who doesn't, and which quote is actually cheapest.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><h3>Customer history &amp; segments</h3><p>Buying history per customer and segments such as repeat buyers — so offers go to the right people, with consent respected.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><h3>Consent-based campaigns</h3><p>Reminders and offers only to customers who agreed, with quiet hours, rate limits and instant opt-out. The consent policy is under independent review before any sending opens — safety first, sending second.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><h3>Fiscal periods &amp; tax adapters</h3><p>Clean period closing and country tax adapters, proven market by market. No tax filing or compliance is claimed until an adapter is shipped and verified.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><h3>Warehouse mobile polish</h3><p>Godown counts and transfers are live in the demo; the phone experience is being polished before pilot shops lean on it.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><h3>Food shops: QR menu &amp; kitchen stations</h3><p>Table ordering by QR code and per-station kitchen queues, being proven alongside the retail core.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Building next</h2>
+    <p class="sub">Committed work, in the order pilot feedback demands. Each item ships only after it passes the same checks as everything on the <a href="features.html">Features</a> page.</p>
+    <div class="grid">
+      <div class="card"><span class="badge next">Building next</span><h3>WhatsApp ordering</h3><p>Customers order through WhatsApp against live stock and prices, confirmed by the shop before dispatch. Opens only behind the consent policy above and the owner's approval — never automatic spam.</p></div>
+      <div class="card"><span class="badge next">Building next</span><h3>Forecasting &amp; reorder suggestions</h3><p>"You will run out of this in about nine days" — from your own sales history, with the reasoning shown. Suggestions stay suggestions; you place the order.</p></div>
+      <div class="card"><span class="badge next">Building next</span><h3>Customer retention tools</h3><p>Bring customers back without discounting blindly: who hasn't visited, who owes, who always buys the new season — each with a ready, owner-approved next step.</p></div>
+      <div class="card"><span class="badge next">Building next</span><h3>Deeper reporting</h3><p>More ways to read the same honest ledger: product, customer and period views that always tie back to the trial balance.</p></div>
+      <div class="card"><span class="badge next">Building next</span><h3>FBR e-invoicing pack (Pakistan)</h3><p>Tax-compliant e-invoices inside the same ledger for Pakistani shops. Listed as planned — compliance will be claimed only when shipped and verified.</p></div>
+      <div class="card"><span class="badge next">Building next</span><h3>Courier booking &amp; tracking</h3><p>Book, track and handle returns without leaving Counterrow — starting with the couriers Pakistani shops actually use.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Our longer-term vision</h2>
+    <p class="sub">Where the one-record core can go once the single-shop loop is proven with paying pilot shops. Direction only — no dates, no guarantees.</p>
+    <div class="grid">
+      <div class="card"><span class="badge vision">Vision</span><h3>A connected B2B network</h3><p>Retailers and wholesalers ordering, confirming and settling inside Counterrow — the shop's purchase becomes the wholesaler's sale in one record, with negotiated prices and shared delivery status.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><h3>AI shopping, grounded in real shops</h3><p>Opt-in AI help for customers that answers only from a shop's real products, prices and stock — never invented garments, never invented reviews. Experiments start with pilot shops that choose to join.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><h3>Marketplace selling</h3><p>Sell on the marketplaces customers already use, from the same stock count — so a marketplace sale and a counter sale can never promise the same last piece twice.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><h3>Multi-shop workspace</h3><p>One owner, several shops: stock, money and people in one view, each shop's data still separate.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><h3>More countries, more languages</h3><p>Counterrow starts in Pakistan and is built settings-first — language, currency, tax and season follow the shop's country. New markets open one verified pack at a time.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><h3>Owner avatar marketing</h3><p>Shopkeepers who don't want to face a camera record once; their avatar presents real product photos in short videos. Drafts only — the owner approves every video before it posts.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Help decide the order</h2>
+    <p class="sub">Pilot shops get the full product free for 30 days — and their feedback decides what ships next. If you run a shop, your counter is the roadmap meeting.</p>
+    <a class="cta" href="pilot.html">Start your free 30-day pilot</a>
+  </section>
+
+  <footer>
+    Counterrow · Founded by Maaz Sultan · Kabirwala, Pakistan · Starting with Pakistan's independent retailers, expanding across Asia &amp; the Middle East.
+  </footer>
+</div>
+</body>
+</html>
