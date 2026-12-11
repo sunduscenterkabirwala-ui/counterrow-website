@@ -446,3 +446,71 @@ footer{margin-top:80px;background:var(--dark);color:#b9d2c6}
 .fhow p{margin-top:8px;color:var(--muted);font-size:15px}
 .fhow summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
 @media(max-width:760px){.flist{grid-template-columns:1fr}.legend{padding:18px}.legend-list{font-size:16px}.frow.best h3{font-size:19px}}
+
+/* TASK DB roadmap story */
+.legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:20px;font-size:15px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.story{display:grid;gap:18px}
+.scene{display:grid;grid-template-columns:170px 1fr;gap:18px;background:var(--card,#fff);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 10px 30px rgba(11,32,27,.06)}
+.scene-time{display:flex;flex-direction:column;gap:8px;font-weight:800;color:var(--ink);font-size:15px}
+.scene-ic{width:44px;height:44px;border-radius:14px;background:var(--greenbg);color:var(--green);display:flex;align-items:center;justify-content:center}
+.scene-ic svg{width:24px;height:24px}
+.scene-body h3{margin:2px 0 8px;font-size:20px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.scene-st{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#5b6b64)}
+.scene-body p{margin:0 0 12px;line-height:1.65}
+.scene-note{color:var(--muted,#5b6b64);font-size:14px}
+.scene-img{max-width:300px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 12px 28px rgba(11,32,27,.12)}
+.scene-img img{width:100%;display:block}
+.road{position:relative;display:grid;gap:16px;padding-left:8px}
+.road::before{content:"";position:absolute;left:23px;top:10px;bottom:10px;width:3px;border-radius:3px;background:linear-gradient(180deg,#067647,#0f766e 55%,#c9d4ce)}
+.stage{display:grid;grid-template-columns:34px 1fr;gap:14px;position:relative}
+.stage-dot{display:flex;justify-content:center;padding-top:22px}
+.stage-dot .fdot{width:16px;height:16px;box-shadow:0 0 0 4px var(--bg,#faf8f2)}
+.stage-card{background:var(--card,#fff);border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:0 10px 30px rgba(11,32,27,.06)}
+.stage-when{margin:0 0 4px;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--green)}
+.stage-card h3{margin:0 0 8px;font-size:20px}
+.stage-card p{margin:0 0 6px;line-height:1.6}
+.stage-link{font-weight:800;color:var(--green);text-decoration:none}
+.stage-link:hover{text-decoration:underline}
+.chart{display:flex;align-items:flex-end;gap:14px;background:var(--card,#fff);border:1px solid var(--line);border-radius:20px;padding:26px 22px 18px;box-shadow:0 10px 30px rgba(11,32,27,.06);overflow-x:auto}
+.bar{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;min-width:52px}
+.bar-col{width:100%;max-width:64px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,#0f766e,#067647)}
+.bar-v{font-weight:900;font-size:18px;color:var(--ink)}
+.bar-l{font-size:12.5px;font-weight:700;color:var(--muted,#5b6b64);text-align:center}
+.ease-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.ease{display:flex;gap:10px;background:var(--greenbg);border:1px solid #bfe3cb;border-radius:16px;padding:16px}
+.ease svg{width:22px;height:22px;color:var(--green);flex:none;margin-top:2px}
+.ease p{margin:0;line-height:1.55}
+.next-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.next-col{background:var(--card,#fff);border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:0 10px 30px rgba(11,32,27,.06)}
+.next-col h3{margin:0 0 8px;font-size:17px;display:flex;align-items:center;gap:8px}
+.next-col p{margin:0;line-height:1.65;color:var(--muted,#5b6b64)}
+@media (max-width:760px){
+ .scene{grid-template-columns:1fr;gap:10px;padding:16px}
+ .scene-time{flex-direction:row;align-items:center}
+ .scene-img{max-width:100%}
+ .ease-grid,.next-strip{grid-template-columns:1fr}
+ .chart{gap:8px;padding:20px 12px 14px}
+ .bar{min-width:44px}
+}
+
+/* TASK DC: feature chips under roadmap story scenes */
+.scene-chips{list-style:none;margin:4px 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.scene-chips li{margin:0}
+.fchip{display:inline-flex;align-items:center;gap:7px;background:var(--bg,#faf8f2);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;line-height:1.25}
+.fchip:hover{border-color:var(--green);color:var(--green)}
+.fchip .fdot{width:10px;height:10px}
+.fchip-st{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#5b6b64)}
+
+/* TASK DC addition: differentiator strip + included chip tag */
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.dcard{background:var(--card,#fff);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:18px;padding:18px;box-shadow:0 10px 30px rgba(11,32,27,.06);display:flex;flex-direction:column;gap:8px}
+.dcard-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dcard-top h3{margin:0;font-size:17px}
+.dcard-st{margin-left:auto;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#5b6b64)}
+.dcard p{margin:0;line-height:1.6;color:var(--muted,#5b6b64)}
+.dcard-link{margin-top:auto;font-weight:800;color:var(--green);text-decoration:none}
+.dcard-link:hover{text-decoration:underline}
+.fchip-inc{background:var(--greenbg);color:var(--green);border-radius:999px;padding:2px 8px;font-size:11px;font-weight:800;letter-spacing:.03em}
+@media (max-width:900px){.dgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.dgrid{grid-template-columns:1fr}}
