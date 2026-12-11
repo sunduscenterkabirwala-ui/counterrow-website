@@ -82,7 +82,7 @@ section.tight{padding:44px 0}
 .icon.blue{background:linear-gradient(140deg,#eaf1fb,#dbe8f9);border-color:#c3d4ec;color:#2b4c7e}
 .icon.violet{background:linear-gradient(140deg,#f2ecfb,#e6dbf7);border-color:#dccdf0;color:#5b3e8a}
 /* ---------- hero ---------- */
-.hero{position:relative;padding:84px 0 64px;text-align:center}
+.hero{position:relative;padding:64px 0 64px;text-align:center}
 .hero::before{content:"";position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);width:100vw;background:radial-gradient(720px 380px at 18% -6%,rgba(16,185,129,.20),transparent 60%),radial-gradient(760px 420px at 84% -10%,rgba(13,148,136,.16),transparent 60%),radial-gradient(560px 300px at 50% 108%,rgba(11,138,95,.10),transparent 65%);pointer-events:none}
 .hero>*{position:relative;z-index:1}
 .hero .eyebrow{background:#fff;border:1px solid #cde9da;border-radius:999px;padding:8px 16px;box-shadow:var(--sh)}
@@ -328,11 +328,11 @@ footer{margin-top:80px;background:var(--dark);color:#b9d2c6}
 @media(max-width:640px){
   body{font-size:16px}
   section{padding:52px 0}
-  .hero{padding:36px 0 44px}
+  .hero{padding:26px 0 44px}
   .hero h1{font-size:clamp(2rem,8.5vw,2.6rem);margin-top:16px}
   .hero .lede{margin-top:14px;font-size:1.02rem}
   .hero .cta-row{margin-top:20px}
-  .hero .frame-wrap{margin-top:26px}
+  .hero .frame-wrap{margin-top:22px}
   .hero .demo-links{margin-top:16px}
   .cta-row{flex-direction:column;align-items:stretch}
   .cta-row .cta{width:100%}
