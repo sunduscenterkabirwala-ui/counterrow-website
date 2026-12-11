@@ -5,162 +5,116 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Roadmap — where Counterrow is going</title>
 <meta name="description" content="The honest Counterrow roadmap: what is in testing now, what is planned next, and our longer-term vision — no fake dates, no guarantees.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
-<style>
-  :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#5b6b72;--line:#e3ddd0;--amberbg:#fef3c7;--amber:#92400e;--bluebg:#e8eef7;--blue:#2b4c7e;--greenbg:#e6f4ea;--green:#137333}
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:Georgia,'Times New Roman',serif;background:var(--sand);color:var(--ink);line-height:1.55}
-  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
-  header{padding:26px 0 8px;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-size:22px;font-weight:bold;letter-spacing:.4px}
-  .tag{font-size:13px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
-  .nav{display:flex;gap:20px;padding:12px 0 0;font-family:Helvetica,Arial,sans-serif;font-size:14px;flex-wrap:wrap}
-  .nav a{color:var(--teal);text-decoration:none}.nav a:hover{text-decoration:underline}.nav a.on{font-weight:bold;color:var(--teal2)}
-  .hero{padding:44px 0 20px}
-  .hero h1{font-size:40px;line-height:1.15}.hero h1 em{color:var(--teal);font-style:normal}
-  .hero p{margin-top:16px;font-size:17px;color:var(--muted);max-width:780px;font-family:Helvetica,Arial,sans-serif}
-  .honesty{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:16px 18px;margin:20px 0;font-family:Helvetica,Arial,sans-serif;font-size:14.5px;color:var(--muted)}
-  .honesty b{color:var(--ink)}
-  section{padding:24px 0 4px}
-  h2{font-size:25px;margin-bottom:6px}
-  .sub{color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:15px;margin-bottom:18px;max-width:760px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
-  .card h3{font-size:17px;margin-bottom:6px;font-family:Helvetica,Arial,sans-serif}
-  .card p{font-size:14.5px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
-  .badge{display:inline-block;font-family:Helvetica,Arial,sans-serif;font-size:11.5px;font-weight:bold;border-radius:999px;padding:3px 10px;margin:0 6px 8px 0}
-  .badge.testing{background:var(--amberbg);color:var(--amber)}
-  .badge.next{background:#e8eef7;color:var(--blue)}
-  .badge.vision{background:#efe9f7;color:#5b3e8a}
-  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:Helvetica,Arial,sans-serif;font-size:14px;margin:14px 0 4px}
-  .flow b{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:normal}
-  .flow i{color:var(--teal);font-style:normal;font-weight:bold}
-  .cta{display:inline-block;margin-top:22px;background:var(--teal);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:15px}
-  .cta:hover{background:var(--teal2)}
-  footer{padding:30px 0 46px;color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:13.5px;border-top:1px solid var(--line);margin-top:22px}
-  @media(max-width:640px){.hero h1{font-size:30px}.nav{gap:12px}.nav a{padding:6px 2px}.grid{grid-template-columns:1fr}.cta{display:block;text-align:center;padding:14px 20px}}
-
-  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:50}
-  .skip:focus{left:0}
-  a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}
-  .navrow{display:flex;align-items:center;gap:16px;padding:10px 0 0}
-  .menu-btn{display:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:15px;cursor:pointer;min-height:44px}
-  .nav a{min-height:44px;display:inline-flex;align-items:center;padding:10px 12px;border-radius:8px}
-  @media(max-width:760px){.menu-btn{display:inline-flex;align-items:center}.nav{display:none;width:100%;flex-direction:column}.nav.open{display:flex}.nav a{width:100%}.navrow{flex-wrap:wrap}}
-  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230b8a5f'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<div class="wrap">
-  <header>
-    <div class="logo">Counterrow</div>
-    <div class="tag">One system from wholesale to checkout</div>
-  </header>
-  <div class="navrow">
-    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
-    <nav class="nav" id="main-nav" aria-label="Main">
-      <a href="index.html#inside-system">Product</a>
-      <a href="features.html">Features</a>
-      <a href="roadmap.html" class="on">Roadmap</a>
-      <a href="index.html#investors">Investors</a>
-      <a href="whats-new.html">What's New</a>
-      <a href="pilot.html">Pilot Program</a>
-    </nav>
-  </div>
-  <main id="main">
+<div class="topbar"><div class="pillnav">
+    <a class="logo" href="index.html"><span class="mark">C</span><span class="word">Counter<span>row</span></span></a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg> Menu</button>
+    <nav class="nav" id="main-nav" aria-label="Main"><a href="index.html#inside-system">Product</a><a href="features.html">Features</a><a href="roadmap.html" class="on" aria-current="page">Roadmap</a><a href="index.html#investors">Investors</a><a href="whats-new.html">What's New</a><a href="pilot.html">Pilot Program</a><a class="nav-cta" href="pilot.html">Start free pilot</a></nav>
+  </div></div>
 
-  <div class="hero">
-    <h1>Building one system from <em>wholesale to checkout.</em></h1>
-    <p>Counterrow brings a retailer's stock, sales, customer balances and online store into one workspace, and is expanding that foundation to connect wholesalers, retailers and customers. In plain terms: the retailer runs the whole business — counter, stockroom, credit book, bank, website and marketing — the customer buys from the same live record, and wholesalers and manufacturers connect to it with catalogues, purchase orders and shared delivery status. The direction is one connected record for the whole life of a sale, for every side of the counter:</p>
-    <div class="flow"><b>Source</b><i>→</i><b>Stock</b><i>→</i><b>Sell</b><i>→</i><b>Collect</b><i>→</i><b>Understand</b><i>→</i><b>Grow</b></div>
+<main id="main"><div class="wrap">
+  <div class="hero" style="text-align:left;padding-bottom:36px">
+    <p class="eyebrow">Roadmap</p>
+    <h1 style="margin-left:0;margin-right:0">Building one system from <em>wholesale to checkout.</em></h1>
+    <p class="lede" style="margin-left:0;margin-right:0">Counterrow brings a retailer's stock, sales, customer balances and online store into one workspace, and is expanding that foundation to connect wholesalers, retailers and customers. In plain terms: the retailer runs the whole business — counter, stockroom, credit book, bank, website and marketing — the customer buys from the same live record, and wholesalers and manufacturers connect to it with catalogues, purchase orders and shared delivery status. The direction is one connected record for the whole life of a sale, for every side of the counter:</p>
+    <div class="flow" style="justify-content:flex-start;margin-top:26px">
+      <span class="step future"><b>1</b>Source</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13.5 5.5L20 12l-6.5 6.5"/></svg></span>
+      <span class="step"><b>2</b>Stock</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13.5 5.5L20 12l-6.5 6.5"/></svg></span>
+      <span class="step"><b>3</b>Sell</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13.5 5.5L20 12l-6.5 6.5"/></svg></span>
+      <span class="step"><b>4</b>Collect</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13.5 5.5L20 12l-6.5 6.5"/></svg></span>
+      <span class="step"><b>5</b>Understand</span><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13.5 5.5L20 12l-6.5 6.5"/></svg></span>
+      <span class="step"><b>6</b>Grow</span>
+    </div>
     <div class="honesty"><b>No fake dates.</b> This page separates what is <b>in testing</b> (built, being proven), what is <b>planned next</b> (committed scope, in order), and our <b>longer-term vision</b> (direction, not a promise). When something ships, it moves to <a href="whats-new.html">What's New</a> with its real date. Counterrow is pre-pilot today: pilot shops come first, and their feedback decides the order of everything after.</div>
   </div>
 
-  <section>
-    <h2>In testing now</h2>
-    <p class="sub">Built and working in our test environment — being proven before pilot shops rely on them at a real counter.</p>
+  <div class="tl">
+  <div class="tl-sec amber">
+    <div class="shead" style="margin-bottom:22px"><p class="eyebrow">Stage one</p><h2>In testing now</h2>
+    <p class="sub">Built and working in our test environment — being proven before pilot shops rely on them at a real counter.</p></div>
     <div class="grid">
-      <div class="card"><span class="badge testing">In testing</span><h3>Shopkeeper phone app — final pilot test</h3><p>Billing, stock, khata, closing and settings on the phone, same login as the PC. Built and tested; the last step is the founder's own phone test, then pilot shops.</p></div>
-      <div class="card"><span class="badge testing">In testing</span><h3>Supplier directory, quotations &amp; scorecards</h3><p>Suppliers, their quotes and delivery promises in one place — who delivers on time, who doesn't, and which quote is actually cheapest.</p></div>
-      <div class="card"><span class="badge testing">In testing</span><h3>Customer history &amp; segments</h3><p>Buying history per customer and segments such as repeat buyers — so offers go to the right people, with consent respected.</p></div>
-      
-      <div class="card"><span class="badge testing">In testing</span><h3>Fiscal periods &amp; tax adapters</h3><p>Clean period closing and country tax adapters, proven market by market. No tax filing or compliance is claimed until an adapter is shipped and verified.</p></div>
-      
-      
-      <div class="card"><span class="badge testing">In testing</span><h3>Food shops: QR menu &amp; kitchen stations</h3><p>Table ordering by QR code and per-station kitchen queues, being proven alongside the retail core.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6"/><path d="M10.8 18.4h2.4"/></svg></div><h3>Shopkeeper phone app — final pilot test</h3><p>Billing, stock, khata, closing and settings on the phone, same login as the PC. Built and tested; the last step is the founder's own phone test, then pilot shops.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h10.5v9H3z"/><path d="M13.5 10.5h3.8l3.2 3.2V16h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="16.8" cy="18" r="1.8"/><path d="M8.8 18h6.2"/></svg></div><h3>Supplier directory, quotations &amp; scorecards</h3><p>Suppliers, their quotes and delivery promises in one place — who delivers on time, who doesn't, and which quote is actually cheapest.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.4"/><path d="M3 20c.4-3.2 2.9-4.9 6-4.9s5.6 1.7 6 4.9"/><circle cx="17.4" cy="9" r="2.5"/><path d="M16.2 15.3c2.6.4 4.4 2 4.8 4.7"/></svg></div><h3>Customer history &amp; segments</h3><p>Buying history per customer and segments such as repeat buyers — so offers go to the right people, with consent respected.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.4L14 21l-2-1.4L10 21l-2-1.4L6 21z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div><h3>Fiscal periods &amp; tax adapters</h3><p>Clean period closing and country tax adapters, proven market by market. No tax filing or compliance is claimed until an adapter is shipped and verified.</p></div>
+      <div class="card"><span class="badge testing">In testing</span><div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7L6 3.5h12L19.5 7"/><path d="M4.5 7h15v2.6a2.9 2.9 0 0 1-2.9 2.9 2.9 2.9 0 0 1-2.9-2.9 2.9 2.9 0 0 1-2.9 2.9 2.9 2.9 0 0 1-2.9-2.9A2.9 2.9 0 0 1 4.5 9.6z"/><path d="M5.5 14v6.5h13V14"/><path d="M9.8 20.5v-4.7h4.4v4.7"/></svg></div><h3>Food shops: QR menu &amp; kitchen stations</h3><p>Table ordering by QR code and per-station kitchen queues, being proven alongside the retail core.</p></div>
+    </div>
+  </div>
+
+  <div class="tl-sec blue">
+    <div class="shead" style="margin-bottom:22px"><p class="eyebrow">Stage two</p><h2>Planned next</h2>
+    <p class="sub">Committed work, in the order pilot feedback demands. Each item ships only after it passes the same checks as everything on the <a href="features.html">Features</a> page.</p></div>
+    <div class="grid">
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5v3.2l4 .5v-4.2z"/><path d="M7.5 10L18 4.8v13.4L7.5 14.2"/><path d="M7.5 14.2v3.6a2 2 0 0 0 4 0v-2.6"/><path d="M20.5 9.5a3.5 3.5 0 0 1 0 5"/></svg></div><h3>WhatsApp ordering</h3><p>Customers order through WhatsApp against live stock and prices, confirmed by the shop before dispatch. Opens only behind the consent policy above and the owner's approval — never automatic spam. Consent-based WhatsApp campaigns follow the same rule, with a delivery view that never calls a simulation 'sent'.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.4v9.2L12 21l-8-4.4V7.4z"/><path d="M4.2 7.5L12 12l7.8-4.5"/><path d="M12 12v8.8"/></svg></div><h3>Warehouse phone polish</h3><p>Godown counts and transfers are live in the demo; a phone-layout fix is planned next, before pilot shops lean on it.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5l1.7 4.8 4.8 1.7-4.8 1.7L11 16.5l-1.7-4.8L4.5 10l4.8-1.7z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div><h3>Owner avatar marketing videos</h3><p>Record once; your avatar presents real product photos in short videos, every video a draft until you approve it. The free quality test comes first — we will claim a working experience only after that test passes.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.8v5.4c0 4.4-2.9 7.7-7 9.8-4.1-2.1-7-5.4-7-9.8V5.8z"/><path d="M9 11.8l2.2 2.2 3.8-4"/></svg></div><h3>Consent-based campaigns</h3><p>Reminders and offers only to customers who agreed, with quiet hours, rate limits and instant opt-out. The consent policy is under independent review now; campaign sending itself opens only after that policy passes and durability checks are proven — safety first, sending second.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.4L14 21l-2-1.4L10 21l-2-1.4L6 21z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div><h3>Purchases, properly controlled</h3><p>Supplier scorecards are in review; next come purchase approvals, partial receiving, and invoice-photo drafts — a supplier invoice photo becomes a draft purchase, with mismatches flagged for your decision.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16"/><path d="M8.5 16v-4.5M12.5 16V7.5M16.5 16v-6.5"/></svg></div><h3>Forecasting &amp; replenishment</h3><p>“You will run out of this in about nine days” — from your own sales history, with the reasoning shown, plus stock-aging clearance and bundle drafts. Suggestions stay suggestions; you place the order.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7A2.5 2.5 0 0 1 6 4.5h12.5V7"/><path d="M3.5 7v10A2.5 2.5 0 0 0 6 19.5h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 19 7.5H6"/><circle cx="16.6" cy="13.5" r="1.1" fill="currentColor" stroke="none"/></svg></div><h3>Cash forecast &amp; break-even</h3><p>Next month's cash before it arrives, the sales level that keeps you safe, and what-if scenarios — all from your own ledger, assumptions shown.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.4"/><path d="M3 20c.4-3.2 2.9-4.9 6-4.9s5.6 1.7 6 4.9"/><circle cx="17.4" cy="9" r="2.5"/><path d="M16.2 15.3c2.6.4 4.4 2 4.8 4.7"/></svg></div><h3>Customers who come back</h3><p>Retention, referral and winback drafts; leads and abandoned-cart follow-up; local discovery with QR codes and verified-buyer reviews only.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5v3.2l4 .5v-4.2z"/><path d="M7.5 10L18 4.8v13.4L7.5 14.2"/><path d="M7.5 14.2v3.6a2 2 0 0 0 4 0v-2.6"/><path d="M20.5 9.5a3.5 3.5 0 0 1 0 5"/></svg></div><h3>Marketing, organised</h3><p>Social scheduling and one inbox, campaigns in your language, a strategy calendar with budgets, a brand kit, honest campaign experiments — and paid-campaign guardrails before any ad spend.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5l1.7 4.8 4.8 1.7-4.8 1.7L11 16.5l-1.7-4.8L4.5 10l4.8-1.7z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div><h3>A sharper assistant</h3><p>Basket suggestions grounded in real stock and margins, market and seasonality intelligence, decision briefings that learn — and a private workspace with a receipt for every agent action, plus a shop-wide pause switch.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5v-9l5.5 3.2V11l5.5 3.2V5.5h6v15z"/><path d="M7 17h1.8M11.5 17h1.8M16 17h1.8"/></svg></div><h3>Supplier portal &amp; landed cost</h3><p>Suppliers confirm orders and deliveries inside Counterrow, and landed cost (freight, duty, terms) makes margins and stock value use real costs.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16"/><path d="M8.5 16v-4.5M12.5 16V7.5M16.5 16v-6.5"/></svg></div><h3>Deeper reporting</h3><p>More ways to read the same honest ledger: product, customer and period views that always tie back to the trial balance.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.4L14 21l-2-1.4L10 21l-2-1.4L6 21z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div><h3>FBR e-invoicing pack (Pakistan)</h3><p>Tax-compliant e-invoices inside the same ledger for Pakistani shops. Listed as planned — compliance will be claimed only when shipped and verified.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h10.5v9H3z"/><path d="M13.5 10.5h3.8l3.2 3.2V16h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="16.8" cy="18" r="1.8"/><path d="M8.8 18h6.2"/></svg></div><h3>Courier booking &amp; tracking</h3><p>Book, track and handle returns without leaving Counterrow — starting with the couriers Pakistani shops actually use.</p></div>
+    </div>
+  </div>
+
+  <div class="tl-sec violet">
+    <div class="shead" style="margin-bottom:22px"><p class="eyebrow">Stage three</p><h2>Our longer-term vision</h2>
+    <p class="sub">Where the one-record core can go once the single-shop loop is proven with paying pilot shops. Direction only — no dates, no guarantees.</p></div>
+    <div class="grid">
+      <div class="card"><span class="badge vision">Vision</span><div class="icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5v-9l5.5 3.2V11l5.5 3.2V5.5h6v15z"/><path d="M7 17h1.8M11.5 17h1.8M16 17h1.8"/></svg></div><h3>A connected B2B network</h3><p>Retailers and wholesalers ordering, confirming and settling inside Counterrow — the shop's purchase becomes the wholesaler's sale in one record, with negotiated prices and shared delivery status.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><div class="icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5l1.7 4.8 4.8 1.7-4.8 1.7L11 16.5l-1.7-4.8L4.5 10l4.8-1.7z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div><h3>Counterrow Labs: grounded shopping assistant</h3><p>Opt-in AI help for customers that answers only from a shop's real products, prices and stock — never invented garments, never invented reviews.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><div class="icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9 4.5-9 4.5-9-4.5z"/><path d="M3.8 12.5L12 16.6l8.2-4.1"/><path d="M3.8 16.8L12 20.9l8.2-4.1"/></svg></div><h3>Look Builder &amp; Style Report</h3><p>A whole look assembled from original product photos, and personal style suggestions with reasons — drawn only from what the shop actually holds.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><div class="icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Virtual try-on, fidelity-gated</h3><p>See it on you before you buy — shipped only if it passes fidelity checks against the real garment; otherwise it stays off.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><div class="icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Smart mirror &amp; colour intelligence</h3><p>An in-shop display fed by live stock, and product colours detected from photos — accuracy tested and published before it is ever relied on.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><div class="icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7L6 3.5h12L19.5 7"/><path d="M4.5 7h15v2.6a2.9 2.9 0 0 1-2.9 2.9 2.9 2.9 0 0 1-2.9-2.9 2.9 2.9 0 0 1-2.9 2.9 2.9 2.9 0 0 1-2.9-2.9A2.9 2.9 0 0 1 4.5 9.6z"/><path d="M5.5 14v6.5h13V14"/><path d="M9.8 20.5v-4.7h4.4v4.7"/></svg></div><h3>Marketplace selling</h3><p>Sell on the marketplaces customers already use, from the same stock count — so a marketplace sale and a counter sale can never promise the same last piece twice.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><div class="icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9 4.5-9 4.5-9-4.5z"/><path d="M3.8 12.5L12 16.6l8.2-4.1"/><path d="M3.8 16.8L12 20.9l8.2-4.1"/></svg></div><h3>Multi-shop workspace</h3><p>One owner, several shops: stock, money and people in one view, each shop's data still separate.</p></div>
+      <div class="card"><span class="badge vision">Vision</span><div class="icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.5 3.7 5.6 3.7 9s-1.3 6.5-3.7 9c-2.4-2.5-3.7-5.6-3.7-9S9.6 5.5 12 3z"/></svg></div><h3>More countries, more languages</h3><p>Counterrow is a global product from day one; Pakistan is the first market. It is built settings-first — language, currency, tax and season follow the shop's country — and new markets open one verified pack at a time.</p></div>
+    </div>
+  </div>
+  </div>
+
+  <section id="experience" style="padding-top:20px">
+    <div class="shead"><p class="eyebrow">Experience</p><h2>Counterrow System experience roadmap</h2>
+    <p class="sub">How the merchant workspace itself is being improved — around the jobs merchants do every day: clearer navigation, faster access to common actions, and consistent workflows across desktop and mobile. <a href="index.html#inside-system" style="font-weight:700">See the current System</a>.</p></div>
+    <div class="grid">
+      <div class="card"><span class="badge next">Design planning</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-1.8 5.2-5.2 1.8 1.8-5.2z"/></svg></div><h3>Daily-work navigation</h3><p>Task-based navigation around selling, orders and customers, stock, money, growth and assistance — related actions together, frequent tasks easier to find, adjusted to the shop's business type, role and plan.</p></div>
+      <div class="card"><span class="badge testing">Built — verification pending</span><div class="icon amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.8" width="10" height="18.4" rx="2.6"/><path d="M10.8 18.4h2.4"/></svg></div><h3>Mobile app</h3><p>The shopkeeper app is built; real-device and reconnect journeys are being verified with pilot shops before wider release.</p></div>
+      <div class="card"><span class="badge next">Planned / in review</span><div class="icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9 4.5-9 4.5-9-4.5z"/><path d="M3.8 12.5L12 16.6l8.2-4.1"/><path d="M3.8 16.8L12 20.9l8.2-4.1"/></svg></div><h3>Guided workspaces</h3><p>Clearer setup, permissions, loading, empty, error and offline states, consistent across desktop and mobile.</p></div>
+      <div class="card"><span class="badge vision">Planned</span><div class="icon violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.8v5.4c0 4.4-2.9 7.7-7 9.8-4.1-2.1-7-5.4-7-9.8V5.8z"/><path d="M9 11.8l2.2 2.2 3.8-4"/></svg></div><h3>Private assistant workspace</h3><p>Review the assistant's suggestions, approve a plan, inspect its result — with receipts, recovery and a shop-wide pause switch.</p></div>
     </div>
   </section>
 
-  <section>
-    <h2>Planned next</h2>
-    <p class="sub">Committed work, in the order pilot feedback demands. Each item ships only after it passes the same checks as everything on the <a href="features.html">Features</a> page.</p>
-    <div class="grid">
-      <div class="card"><span class="badge next">Planned next</span><h3>WhatsApp ordering</h3><p>Customers order through WhatsApp against live stock and prices, confirmed by the shop before dispatch. Opens only behind the consent policy above and the owner's approval — never automatic spam. Consent-based WhatsApp campaigns follow the same rule, with a delivery view that never calls a simulation 'sent'.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Warehouse phone polish</h3><p>Godown counts and transfers are live in the demo; a phone-layout fix is planned next, before pilot shops lean on it.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Owner avatar marketing videos</h3><p>Record once; your avatar presents real product photos in short videos, every video a draft until you approve it. The free quality test comes first — we will claim a working experience only after that test passes.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Consent-based campaigns</h3><p>Reminders and offers only to customers who agreed, with quiet hours, rate limits and instant opt-out. The consent policy is under independent review now; campaign sending itself opens only after that policy passes and durability checks are proven — safety first, sending second.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Purchases, properly controlled</h3><p>Supplier scorecards are in final checks; next come purchase approvals, partial receiving, and invoice-photo drafts — a supplier invoice photo becomes a draft purchase, with mismatches flagged for your decision.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Forecasting &amp; replenishment</h3><p>"You will run out of this in about nine days" — from your own sales history, with the reasoning shown, plus stock-aging clearance and bundle drafts. Suggestions stay suggestions; you place the order.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Cash forecast &amp; break-even</h3><p>Next month's cash before it arrives, the sales level that keeps you safe, and what-if scenarios — all from your own ledger, assumptions shown.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Customers who come back</h3><p>Retention, referral and winback drafts; leads and abandoned-cart follow-up; local discovery with QR codes and verified-buyer reviews only.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Marketing, organised</h3><p>Social scheduling and one inbox, campaigns in your language, a strategy calendar with budgets, a brand kit, honest campaign experiments — and paid-campaign guardrails before any ad spend.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>A sharper assistant</h3><p>Basket suggestions grounded in real stock and margins, market and seasonality intelligence, decision briefings that learn — and a private workspace with a receipt for every agent action, plus a shop-wide pause switch.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Supplier portal &amp; landed cost</h3><p>Suppliers confirm orders and deliveries inside Counterrow, and landed cost (freight, duty, terms) makes margins and stock value use real costs.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Deeper reporting</h3><p>More ways to read the same honest ledger: product, customer and period views that always tie back to the trial balance.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>FBR e-invoicing pack (Pakistan)</h3><p>Tax-compliant e-invoices inside the same ledger for Pakistani shops. Listed as planned — compliance will be claimed only when shipped and verified.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Courier booking &amp; tracking</h3><p>Book, track and handle returns without leaving Counterrow — starting with the couriers Pakistani shops actually use.</p></div>
+  <section style="padding-top:8px">
+    <div class="contact">
+      <p class="eyebrow" style="color:#5eead4">Shape the order</p>
+      <h2 style="margin-top:12px">Help decide the order</h2>
+      <p>Pilot shops get the full product free for 30 days — and their feedback decides what ships next. If you run a shop, your counter is the roadmap meeting.</p>
+      <div class="cta-row"><a class="cta" href="pilot.html">Start your free 30-day pilot <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13.5 5.5L20 12l-6.5 6.5"/></svg></a></div>
     </div>
   </section>
+</div></main>
 
-  <section>
-    <h2>Our longer-term vision</h2>
-    <p class="sub">Where the one-record core can go once the single-shop loop is proven with paying pilot shops. Direction only — no dates, no guarantees.</p>
-    <div class="grid">
-      <div class="card"><span class="badge vision">Vision</span><h3>A connected B2B network</h3><p>Retailers and wholesalers ordering, confirming and settling inside Counterrow — the shop's purchase becomes the wholesaler's sale in one record, with negotiated prices and shared delivery status.</p></div>
-      <div class="card"><span class="badge vision">Vision</span><h3>Counterrow Labs: grounded shopping assistant</h3><p>Opt-in AI help for customers that answers only from a shop's real products, prices and stock — never invented garments, never invented reviews.</p></div>
-      <div class="card"><span class="badge vision">Vision</span><h3>Look Builder &amp; Style Report</h3><p>A whole look assembled from original product photos, and personal style suggestions with reasons — drawn only from what the shop actually holds.</p></div>
-      <div class="card"><span class="badge vision">Vision</span><h3>Virtual try-on, fidelity-gated</h3><p>See it on you before you buy — shipped only if it passes fidelity checks against the real garment; otherwise it stays off.</p></div>
-      <div class="card"><span class="badge vision">Vision</span><h3>Smart mirror &amp; colour intelligence</h3><p>An in-shop display fed by live stock, and product colours detected from photos — accuracy tested and published before it is ever relied on.</p></div>
-      <div class="card"><span class="badge vision">Vision</span><h3>Marketplace selling</h3><p>Sell on the marketplaces customers already use, from the same stock count — so a marketplace sale and a counter sale can never promise the same last piece twice.</p></div>
-      <div class="card"><span class="badge vision">Vision</span><h3>Multi-shop workspace</h3><p>One owner, several shops: stock, money and people in one view, each shop's data still separate.</p></div>
-      <div class="card"><span class="badge vision">Vision</span><h3>More countries, more languages</h3><p>Counterrow is a global product from day one; Pakistan is the first market. It is built settings-first — language, currency, tax and season follow the shop's country — and new markets open one verified pack at a time.</p></div>
-    </div>
-  </section>
+<footer><div class="foot-in">
+  <div class="foot-grid">
+    <div class="foot-brand"><a class="foot-logo" href="index.html"><span class="mark">C</span><span class="word">Counter<span>row</span></span></a>
+    <p>One system from wholesale to checkout — a global commerce ecosystem, first market Pakistan.</p></div>
+    <div><h4>Product</h4><a href="index.html#inside-system">Inside Counterrow System</a><a href="features.html">Features</a><a href="whats-new.html">What's New</a><a href="roadmap.html">Roadmap</a></div>
+    <div><h4>Try it</h4><a href="https://app.counterrow.com" target="_blank" rel="noopener">Counterrow System</a><a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Customer storefront demo</a><a href="pilot.html">Pilot Program</a></div>
+    <div><h4>Company</h4><a href="index.html#investors">Investors</a><a href="https://wa.me/923008653797" target="_blank" rel="noopener">Contact the founder</a></div>
+  </div>
+  <div class="foot-bottom"><span>Counterrow Website · Founded by Maaz Sultan</span><span>Built for retailers, their customers, and the suppliers behind them, worldwide. Counterrow is pre-pilot: no paying customers yet.</span></div>
+</div></footer>
+<script>(function(){var b=document.getElementById('menu-btn'),n=document.getElementById('main-nav');if(!b||!n)return;var mq=window.matchMedia('(max-width: 920px)');function setMenu(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o))}b.addEventListener('click',function(){setMenu(b.getAttribute('aria-expanded')!=='true')});b.parentElement.addEventListener('keydown',function(e){if(e.key==='Escape'&&mq.matches&&n.classList.contains('open')){setMenu(false);b.focus()}});n.addEventListener('click',function(e){var link=e.target.closest('a');if(!mq.matches||!link)return;setMenu(false);var t=link.hash&&link.pathname===location.pathname&&document.getElementById(link.hash.slice(1));if(t){t.tabIndex=-1;t.focus({preventScroll:true})}else{b.focus()}});function reset(){if(mq.matches&&n.contains(document.activeElement))b.focus();else if(!mq.matches&&document.activeElement===b){var f=n.querySelector('a');if(f)f.focus()}setMenu(false)}if(mq.addEventListener)mq.addEventListener('change',reset);else if(mq.addListener)mq.addListener(reset);})();</script>
+<script>(function(){document.documentElement.classList.add('js');var els=[].slice.call(document.querySelectorAll('section .card,section .shead,.darkband .dcard,.plan,.inv,.trust>div,.tl-sec,.founder,.contact,.price-panel,.frame-wrap'));els.forEach(function(e){e.classList.add('reveal');});function check(){var vh=window.innerHeight;els.forEach(function(e){if(!e.classList.contains('in')){var r=e.getBoundingClientRect();if(r.top<vh*1.12&&r.bottom>-40){e.classList.add('in');}}});}window.addEventListener('scroll',check,{passive:true});window.addEventListener('resize',check);check();setTimeout(check,400);setTimeout(function(){els.forEach(function(e){e.classList.add('in');});},1200);})();</script>
 
-  <section>
-    <h2>Help decide the order</h2>
-    <p class="sub">Pilot shops get the full product free for 30 days — and their feedback decides what ships next. If you run a shop, your counter is the roadmap meeting.</p>
-    <a class="cta" href="pilot.html">Start your free 30-day pilot</a>
-  </section>
-
-  
-  <section id="experience">
-    <h2>Counterrow System experience roadmap</h2>
-    <p class="sub">How the merchant workspace itself is being improved — around the jobs merchants do every day: clearer navigation, faster access to common actions, and consistent workflows across desktop and mobile. <a href="index.html#inside-system">See the current System</a>.</p>
-    <div class="grid">
-      <div class="card"><span class="badge next">Design planning</span><h3>Daily-work navigation</h3><p>Task-based navigation around selling, orders and customers, stock, money, growth and assistance — related actions together, frequent tasks easier to find, adjusted to the shop's business type, role and plan.</p></div>
-      <div class="card"><span class="badge testing">Built — verification pending</span><h3>Mobile app</h3><p>The shopkeeper app is built; real-device and reconnect journeys are being verified with pilot shops before wider release.</p></div>
-      <div class="card"><span class="badge next">Planned / in review</span><h3>Guided workspaces</h3><p>Clearer setup, permissions, loading, empty, error and offline states, consistent across desktop and mobile.</p></div>
-      <div class="card"><span class="badge vision">Planned</span><h3>Private assistant workspace</h3><p>Review the assistant's suggestions, approve a plan, inspect its result — with receipts, recovery and a shop-wide pause switch.</p></div>
-    </div>
-  </section>
-</main>
-  <footer>
-    <nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">
-      <a href="features.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Features</a>
-      <a href="whats-new.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">What's New</a>
-      <a href="roadmap.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Roadmap</a>
-      <a href="pilot.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Pilot Program</a>
-      <a href="https://app.counterrow.com" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Counterrow System</a>
-      <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Customer storefront demo</a>
-      <a href="https://wa.me/923008653797" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Contact</a>
-    </nav>
-    Counterrow Website · Founded by Maaz Sultan · A global commerce ecosystem — first market Pakistan, built for retailers, their customers, and the suppliers behind them, worldwide. Counterrow is pre-pilot: no paying customers yet.
-  </footer>
-</div>
-<script>
-(function(){var b=document.getElementById('menu-btn'),n=document.getElementById('main-nav');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}})();
-</script>
 </body>
 </html>

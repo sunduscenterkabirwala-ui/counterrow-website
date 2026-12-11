@@ -1,11 +1,11 @@
 {
   "features": [
     {
-      "benefit": "Keep billing when the internet dies; bills sync when it returns.",
+      "benefit": "Keep billing during a connection drop and sync queued bills on reconnect.",
       "group": "Sell",
-      "how": "Bill at the counter as usual — offline bills are saved on the device and sync to your shop's record on reconnect.",
+      "how": "Built for the counter. Offline replay has been tested with fixtures; physical Android reconnect and pilot verification are pending.",
       "name": "POS billing that works offline",
-      "status": "live",
+      "status": "testing",
       "tier": "Basic"
     },
     {
@@ -19,7 +19,7 @@
     {
       "benefit": "See at a glance who still owes you, with counts.",
       "group": "Sell",
-      "how": "Orders split into tabs; every overdue order carries a Remind button that opens WhatsApp with the reminder already written — you press send.",
+      "how": "Filter orders by payment state. Eligible overdue orders can open a prepared reminder in WhatsApp for you to send manually.",
       "name": "Payment tabs: Pending / Overdue / Paid",
       "status": "live",
       "tier": "Basic"
@@ -27,23 +27,23 @@
     {
       "benefit": "A return puts stock and money back in step, every time.",
       "group": "Sell",
-      "how": "Record the return against the sale; stock, cash and khata adjust together.",
+      "how": "Returns and reversals are built and being proven end-to-end — stock, cash and khata together — before pilot shops rely on them.",
       "name": "Returns that keep the books straight",
-      "status": "live",
+      "status": "testing",
       "tier": "Basic"
     },
     {
       "benefit": "Sale prices start and stop on their own dates — at the counter and on your website.",
       "group": "Sell",
-      "how": "Set the discount rate and end date once; after the date only the normal price shows.",
+      "how": "Discounts with expiry dates are built; deployed expiry and displayed-price checks are being completed.",
       "name": "Discounts with an end date",
-      "status": "live",
+      "status": "testing",
       "tier": "Basic"
     },
     {
       "benefit": "Both prices on every product, with wholesale's own terms.",
       "group": "Sell",
-      "how": "Set retail and wholesale rates per product; the counter and website use the right one.",
+      "how": "Set retail and wholesale prices per product. Where a wholesale price is configured, the storefront can show it alongside the retail price.",
       "name": "Retail + wholesale prices",
       "status": "live",
       "tier": "Pro"
@@ -75,9 +75,9 @@
     {
       "benefit": "Stock in, money out — both recorded together.",
       "group": "Stock",
-      "how": "Enter the purchase; stock rises and the payable appears in your accounts.",
+      "how": "Purchase and receiving flows are built; the live receiving-to-payable trace is being proven.",
       "name": "Purchases recorded against stock",
-      "status": "live",
+      "status": "testing",
       "tier": "Basic"
     },
     {
@@ -131,7 +131,7 @@
     {
       "benefit": "See what isn't moving, slowest first, with the cash tied up in it.",
       "group": "Stock",
-      "how": "The list ranks slow sellers from your sales records; clearance offers stay drafts until you approve them. If a cost is not set, Counterrow says so instead of guessing.",
+      "how": "Slow sellers are ranked with the money stuck in them; clearance math uses real cost × quantity, and a missing cost shows as unknown instead of a guess.",
       "name": "Slow-stock ranking + clearance cost basis",
       "status": "live",
       "tier": "Pro"
@@ -203,9 +203,9 @@
     {
       "benefit": "Your notebook khata and product list come in by file — no typing thousands of rows.",
       "group": "Khata & credit",
-      "how": "Import products and khata balances from a CSV; check the preview, then confirm.",
+      "how": "CSV import with preview and confirmation is built and being proven with real product and credit records.",
       "name": "Bring your old khata in by CSV",
-      "status": "live",
+      "status": "testing",
       "tier": "Basic"
     },
     {
@@ -227,7 +227,7 @@
     {
       "benefit": "Your day closing and your ledger agree — and any mismatch opens the real entry behind it.",
       "group": "Money & accounts",
-      "how": "Reconciliation compares closing and ledger across cash, credit, refunds and transfers; drafts stay balanced and read-only until you act.",
+      "how": "Review ledger exceptions and differences across cash, credit, refunds and transfers before making adjustments.",
       "name": "Ledger reconciliation",
       "status": "live",
       "tier": "Pro"
@@ -235,7 +235,7 @@
     {
       "benefit": "Trial balance, profit & loss and balance sheet from your own ledger — readable on a phone.",
       "group": "Money & accounts",
-      "how": "Open Statements: debits equal credits, accrual profit stays separate from drawer cash, and missing costs show as unknown.",
+      "how": "Review trial balance, accrual profit and cash separately. Reports show unknown costs explicitly.",
       "name": "Financial statements",
       "status": "live",
       "tier": "Pro"
@@ -307,7 +307,7 @@
     {
       "benefit": "Rent, salaries and daily costs sit beside sales, so profit means profit.",
       "group": "Money & accounts",
-      "how": "Record an expense in seconds; it flows into profit and cash position at once.",
+      "how": "Expenses post to the same ledger and appear in profit & loss and cash position with everything else.",
       "name": "Expenses in the same books",
       "status": "live",
       "tier": "Basic"
@@ -315,7 +315,7 @@
     {
       "benefit": "A real shop website selling from the same stock count as your counter — no second shop to run.",
       "group": "Online store",
-      "how": "Add a product once and it appears online; a counter sale deducts the same stock the website sells from.",
+      "how": "Add a product once; it appears on your storefront selling from the same stock record as the counter.",
       "name": "Your own online store",
       "status": "live",
       "tier": "Pro"
@@ -363,25 +363,25 @@
     {
       "benefit": "Your shop opens like a real shop wall; products can show front and back.",
       "group": "Online store",
-      "how": "Products stand on shelves by category with name and rate below; tap to choose.",
+      "how": "Shop-wall shelves and front/back product photos are built; deployed shelf and photo checks are being completed.",
       "name": "Shop wall + front/back photos",
-      "status": "live",
+      "status": "testing",
       "tier": "Pro"
     },
     {
       "benefit": "Your storefront is built from your setup answers, with ten checks that help Google find it.",
       "group": "Online store",
-      "how": "Answer the Setup Hub questions; the builder drafts your pages and the checklist gives one-line fixes.",
+      "how": "The guided builder and SEO checklist are built; deployed draft and checklist checks are being completed.",
       "name": "Website builder + SEO checklist",
-      "status": "live",
+      "status": "testing",
       "tier": "Pro"
     },
     {
-      "benefit": "Your shop's own web address, with hosting included in the plan price.",
+      "benefit": "Use your shop’s own web address when custom-domain onboarding is available.",
       "group": "Online store",
-      "how": "Included with Pro hosting — no separate hosting bill.",
-      "name": "Custom domain included",
-      "status": "live",
+      "how": "The System has domain settings. Custom-domain onboarding and plan entitlement are pending confirmation; hosting is included in the stated plans.",
+      "name": "Custom domain setup",
+      "status": "next",
       "tier": "Pro"
     },
     {
@@ -395,15 +395,15 @@
     {
       "benefit": "One real product photo becomes post and reel drafts — never AI-invented garments.",
       "group": "Marketing",
-      "how": "Upload a photo; Counterrow builds the campaign assets. Builds run in the background without slowing your counter.",
+      "how": "Upload a product photo; Counterrow builds campaign assets in a background job.",
       "name": "Post Studio — campaigns from real photos",
       "status": "live",
       "tier": "Pro"
     },
     {
-      "benefit": "See what a campaign actually brought: linked orders, collected and net collected.",
+      "benefit": "See tracked orders and net collections linked to a campaign.",
       "group": "Marketing",
-      "how": "Orders carry their campaign reference; attribution reads your ledger, and unknown costs stay unknown.",
+      "how": "Orders with a campaign reference can be attributed to ledger collections and refunds. Unknown costs stay unknown.",
       "name": "Campaign results you can trust",
       "status": "live",
       "tier": "Pro"
@@ -411,9 +411,9 @@
     {
       "benefit": "One photo becomes a draft listing, a WhatsApp message draft and a post draft.",
       "group": "Marketing",
-      "how": "You check the price and approve — nothing is published without you.",
+      "how": "Photo-to-Sale drafting is built; all three outputs — listing, WhatsApp draft and post draft — are being proven in the deployed demo.",
       "name": "Photo-to-Sale drafts",
-      "status": "live",
+      "status": "testing",
       "tier": "Pro"
     },
     {
@@ -427,15 +427,15 @@
     {
       "benefit": "Turn stuck stock into a sale offer, prepared for your review.",
       "group": "Marketing",
-      "how": "Pick from the slow-stock list, set the discount; Counterrow prepares the storefront and post drafts.",
+      "how": "Clearance offer drafting with honest cost checks is built; storefront and post-draft proof is being completed.",
       "name": "Slow-stock offer drafts",
-      "status": "live",
+      "status": "testing",
       "tier": "Pro"
     },
     {
-      "benefit": "When a customer asks an AI where to buy, your shop can be the answer.",
+      "benefit": "Publish structured shop and product information that search tools can read.",
       "group": "Marketing",
-      "how": "Shop pages are written so AI assistants can read and quote them, using only real, verified shop information.",
+      "how": "Storefront data and structured metadata help tools find published information. Whether an assistant cites it depends on that service.",
       "name": "Pages AI assistants can quote",
       "status": "live",
       "tier": "Pro"
@@ -515,7 +515,7 @@
     {
       "benefit": "Ask your shop a question and get an answer from your own numbers — in English or Roman Urdu.",
       "group": "Assistant",
-      "how": "This is the current merchant assistant, live today: ask about profit, khata or stock and it answers from your ledger, with the numbers shown. It is separate from the planned private C control workspace below and from the customer shopping guide in Counterrow Labs.",
+      "how": "The current merchant assistant can answer supported questions about profit, khata and stock using shop records. The separate C control workspace and customer shopping guide are planned.",
       "name": "Owner assistant",
       "status": "live",
       "tier": "Pro"
@@ -523,15 +523,15 @@
     {
       "benefit": "Low stock, overdue payments and falling sales flagged the same day — with the next action attached.",
       "group": "Assistant",
-      "how": "Open the home screen; each flag links to the record behind it.",
+      "how": "Attention cards are built; deployed alert-to-record drilldown is being proven.",
       "name": "Attention Center",
-      "status": "live",
+      "status": "testing",
       "tier": "Basic"
     },
     {
       "benefit": "The system drafts the day's work — purchase orders, posts, replies, closing summary. You approve in one queue.",
       "group": "Assistant",
-      "how": "Nothing is sent, posted or paid until the owner approves it. The agent drafts; the owner decides.",
+      "how": "Nothing is sent, posted or paid until the owner approves it, and approved actions are audit-logged. The agent drafts; the owner decides.",
       "name": "Agent drafts, owner approvals",
       "status": "live",
       "tier": "Pro"
@@ -603,7 +603,7 @@
     {
       "benefit": "Products, sales and khata export to CSV whenever you want them.",
       "group": "Platform",
-      "how": "One tap in Settings — your data stays yours.",
+      "how": "Owners can request an export of supported shop records from the System settings.",
       "name": "Your data, exportable",
       "status": "live",
       "tier": "Basic"
@@ -611,7 +611,7 @@
     {
       "benefit": "Screens and bills follow your shop's language and currency settings.",
       "group": "Platform",
-      "how": "Set language and currency once; the counter, website and board follow.",
+      "how": "Set supported language and currency preferences in the System. Available labels and formats depend on the workspace.",
       "name": "Urdu / English, per shop settings",
       "status": "live",
       "tier": "Basic"
@@ -724,5 +724,5 @@
     "Assistant",
     "Platform"
   ],
-  "note": "Counterrow feature manifest. Statuses: Live now = running in the cloud demo and verified; In testing = built, being proven; Planned next = planned work in order — not yet built, and not claimed as in active build unless an entry says so with evidence; Vision = longer-term direction, no dates. Counterrow is a global commerce ecosystem for retailers, their customers, and wholesalers/manufacturers; Pakistan is the first market. Pre-pilot: no paying customers yet."
+  "note": "Counterrow feature manifest. Statuses: Live now = running in the cloud demo and verified; In testing = built, being proven; Planned next = planned work in order — not yet built, and not claimed as in active build unless an entry says so with evidence; Vision = longer-term direction, no dates. Counts: 35 Live now, 15 In testing, 29 Planned next, 10 Vision (89 total). Availability can vary by plan and workspace."
 }
