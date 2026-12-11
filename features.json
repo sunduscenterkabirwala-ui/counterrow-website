@@ -147,7 +147,7 @@
     },
     {
       "benefit": "Turn aging stock into a sale offer, prepared for your review.",
-      "group": "Stock",
+      "group": "Marketing",
       "how": "Planned next: items ranked by how long they have sat, with clearance and bundle drafts ready for your approval — prices never change without you.",
       "name": "Stock-aging clearance & bundle drafts",
       "status": "next",
@@ -163,7 +163,7 @@
     },
     {
       "benefit": "Who owes what, since when — written from the bill itself, not a notebook.",
-      "group": "Khata & credit",
+      "group": "Credit",
       "how": "Sell on credit at the counter; the khata entry, balance and due date are created with the bill.",
       "name": "Khata — the credit book",
       "status": "live",
@@ -171,7 +171,7 @@
     },
     {
       "benefit": "Take a khata payment from the Khata screen; reminders are written ready for you to send.",
-      "group": "Khata & credit",
+      "group": "Credit",
       "how": "Record the payment from the Khata screen; the reminder text is written for you — you decide when to send.",
       "name": "Khata payments + recovery reminders",
       "status": "live",
@@ -179,7 +179,7 @@
     },
     {
       "benefit": "Sell in installments with a clear schedule — principal only, no interest, no late fees.",
-      "group": "Khata & credit",
+      "group": "Credit",
       "how": "Split the amount into installments; each payment posts exactly once, and aging stays separate from principal.",
       "name": "Qist (installments) workspace",
       "status": "live",
@@ -187,7 +187,7 @@
     },
     {
       "benefit": "See how old your outstanding money is, customer by customer.",
-      "group": "Khata & credit",
+      "group": "Credit",
       "how": "Aging buckets update from real payments, so old dues stand out early.",
       "name": "Receivables aging",
       "status": "live",
@@ -195,7 +195,7 @@
     },
     {
       "benefit": "Buying history and repeat-customer segments from your own sales.",
-      "group": "Khata & credit",
+      "group": "Marketing",
       "how": "Built and in final checks: history per customer and segments such as repeat buyers, with consent respected before any message. Shops below the plan see exactly what it offers and how to unlock it.",
       "name": "Customer history & segments",
       "status": "testing",
@@ -203,7 +203,7 @@
     },
     {
       "benefit": "Bring your old customers in by CSV, with a preview before anything is saved.",
-      "group": "Khata & credit",
+      "group": "Credit",
       "how": "CSV import creates customer records after a preview you confirm. Opening khata balances from CSV are in testing — balances are entered and verified in the System today.",
       "name": "Bring your old khata in by CSV",
       "status": "testing",
@@ -575,7 +575,7 @@
     },
     {
       "benefit": "One switch pauses all automated activity; limits keep every action inside bounds you set.",
-      "group": "Platform",
+      "group": "Assistant",
       "how": "Planned next: a shop-wide pause, cancellation and execution limits so automation can always be stopped instantly by the owner.",
       "name": "Shop-wide pause & safety limits",
       "status": "next",
@@ -639,7 +639,7 @@
     },
     {
       "benefit": "A future connection between shops and wholesalers — order, confirm and settle inside Counterrow, with each business keeping control of its own books.",
-      "group": "Platform",
+      "group": "Stock",
       "how": "Longer-term vision, built after the single-shop loop is proven with pilot shops — not available today. The direction: businesses connect by permission (a business QR ID the other side accepts), each wholesaler shares a private catalogue only with connected retailers, with minimum quantities and negotiated price lists per retailer. Orders and invoices would flow app-to-app: the retailer's purchase becomes the wholesaler's sale in one shared record, and product photos, descriptions and barcodes can be reused only through authorized reuse granted by the owning business. On arrival, the retailer receives and inspects goods before anything posts as sellable stock. Each business keeps its own independent ledger, and returns and credit notes reconcile on both sides. 'One shared record' means the shared order and invoice history both sides agreed to — never open access: every business keeps full control of its private costs, quantities, prices, customers and books.",
       "name": "B2B supplier–retailer network",
       "status": "vision",
@@ -655,7 +655,7 @@
     },
     {
       "benefit": "Customers ask; the assistant answers only from your real products, prices and stock.",
-      "group": "Platform",
+      "group": "Online store",
       "how": "Longer-term vision (Counterrow Labs): a customer-facing shopping guide, separate from the merchant assistant — customers ask, and it answers only from your real products, prices and stock, with budgets and availability from the live record. Never invented products or prices. Future/discovery work until its gates are passed.",
       "name": "Grounded shopping assistant",
       "status": "vision",
@@ -663,7 +663,7 @@
     },
     {
       "benefit": "A whole look assembled from your original product photos — nothing AI-invented.",
-      "group": "Platform",
+      "group": "Online store",
       "how": "Longer-term vision (Counterrow Labs): customers build a complete look from real items you stock, priced from the same record.",
       "name": "Look Builder",
       "status": "vision",
@@ -671,7 +671,7 @@
     },
     {
       "benefit": "Personal suggestions with reasons, drawn only from what your shop holds.",
-      "group": "Platform",
+      "group": "Online store",
       "how": "Longer-term vision (Counterrow Labs): a short style report per customer, every suggestion explained and tied to real stock.",
       "name": "Style Report",
       "status": "vision",
@@ -679,7 +679,7 @@
     },
     {
       "benefit": "See it on you before you buy — only when the result is faithful to the real garment.",
-      "group": "Platform",
+      "group": "Online store",
       "how": "Longer-term vision (Counterrow Labs): experimental try-on that ships only if it passes fidelity checks against the original product; otherwise it stays off.",
       "name": "Virtual try-on (fidelity-gated)",
       "status": "vision",
@@ -687,7 +687,7 @@
     },
     {
       "benefit": "An in-shop display that shows sizes, colours and alternatives from live stock.",
-      "group": "Platform",
+      "group": "Sell",
       "how": "Longer-term vision (Counterrow Labs): a display mode for a tablet or mirror in the shop, fed by the same stock count.",
       "name": "Smart mirror & tablet display",
       "status": "vision",
@@ -695,7 +695,7 @@
     },
     {
       "benefit": "Colours understood from your product photos — for finding stock, showing alternatives and seeing which colours actually sell.",
-      "group": "Platform",
+      "group": "Stock",
       "how": "Longer-term vision, in discovery: detect a product's colours from its photos so customers can filter by the colour they want — and beyond filters: search your stock by a photo's colour (image-to-stock search, proposed), handle multicolour fabrics as several colours rather than one, offer similar-colour options when a colour is out of stock, and support the WhatsApp-image workflows shops already use where they are supported. Detection would be calibrated per shop with manual correction, and colour-level analysis would show which colours move and which sit. Accuracy will be tested and published before it is ever relied on, and no screen can promise perfect physical-colour reproduction — fabric in hand always wins.",
       "name": "Colour intelligence from photos",
       "status": "vision",
@@ -703,7 +703,7 @@
     },
     {
       "benefit": "Sell where customers already are, from the same stock count as your counter.",
-      "group": "Platform",
+      "group": "Online store",
       "how": "Longer-term vision: marketplace orders would draw on the same stock, so the last piece can never be promised twice.",
       "name": "Marketplace selling",
       "status": "vision",
@@ -711,7 +711,7 @@
     },
     {
       "benefit": "Tax-compliant e-invoices inside the same ledger — a market pack, starting with Pakistan's FBR.",
-      "group": "Platform",
+      "group": "Money & accounts",
       "how": "Planned next as a country market pack inside the same ledger. No compliance is claimed until it is shipped and verified.",
       "name": "FBR e-invoicing (Pakistan)",
       "status": "next",
