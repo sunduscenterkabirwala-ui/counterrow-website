@@ -25,17 +25,17 @@
       "tier": "Basic"
     },
     {
-      "benefit": "A return puts stock and money back in step, every time.",
+      "benefit": "A cash-sale return puts stock and money back in step.",
       "group": "Sell",
-      "how": "Return a delivered sale from the bill: stock goes back, cash and revenue reverse together, and the journal shows the reversal.",
+      "how": "Return a delivered cash sale from the bill: stock goes back, cash and revenue reverse together, and the journal shows the reversal. Proven on the live demo for cash sales.",
       "name": "Returns that keep the books straight",
       "status": "live",
       "tier": "Basic"
     },
     {
-      "benefit": "Sale prices start and stop on their own dates — at the counter and on your website.",
+      "benefit": "Sale prices stop on their end date — the regular price returns on its own.",
       "group": "Sell",
-      "how": "Set a discount with an end date; when it expires, the regular price returns automatically.",
+      "how": "Set a discount with an end date; when it expires, the regular price returns automatically. Proven on the live demo: the price dropped for the sale, then returned after expiry.",
       "name": "Discounts with an end date",
       "status": "live",
       "tier": "Basic"
@@ -75,7 +75,7 @@
     {
       "benefit": "Receiving a traced purchase updates stock and records the supplier payable.",
       "group": "Stock",
-      "how": "Purchase and receiving flows are built; the live receiving-to-payable trace is being proven.",
+      "how": "Receive against a purchase order: stock goes up, the supplier payable is recorded, and duplicate receiving is refused.",
       "name": "Purchases recorded against stock",
       "status": "live",
       "tier": "Basic",
@@ -204,7 +204,7 @@
     {
       "benefit": "Bring your old customers in by CSV, with a preview before anything is saved.",
       "group": "Khata & credit",
-      "how": "CSV import with preview and confirmation is built and being proven with real product and credit records.",
+      "how": "CSV import creates customer records after a preview you confirm. Opening khata balances from CSV are in testing — balances are entered and verified in the System today.",
       "name": "Bring your old khata in by CSV",
       "status": "testing",
       "tier": "Basic",
@@ -317,15 +317,15 @@
     {
       "benefit": "A real shop website selling from the same stock count as your counter — no second shop to run.",
       "group": "Online store",
-      "how": "Add a product once; it appears on your storefront selling from the same stock record as the counter.",
+      "how": "Your storefront sells from the same stock record as the counter: sell at the counter and the website count drops too. Your catalogue products show on the storefront with live stock and prices.",
       "name": "Your own online store",
       "status": "live",
       "tier": "Pro"
     },
     {
-      "benefit": "Every quality and size on one board — photo, rate and stock together.",
+      "benefit": "Qualities and sizes on one board — photo, rate and stock together.",
       "group": "Online store",
-      "how": "Customers compare qualities side by side, tick variants, set quantities; the order lands ready to pick from your phone.",
+      "how": "Customers compare qualities side by side, tick variants, set quantities; the order lands in your Orders list ready to pick.",
       "name": "Variant board + quality comparison",
       "status": "live",
       "tier": "Pro",
@@ -526,9 +526,9 @@
       "detail": "The merchant assistant is built to answer supported questions about profit, khata and stock from shop records. Live answer quality is in testing; the separate C control workspace and customer shopping guide are planned."
     },
     {
-      "benefit": "Low stock, overdue payments and falling sales flagged the same day — with the next action attached.",
+      "benefit": "Shop alerts gathered in one place, each with the record behind it.",
       "group": "Assistant",
-      "how": "Low-stock, overdue and sales alerts gather in one place; each alert opens the record behind it.",
+      "how": "Alerts (such as low stock and overdue payments) gather in one list; open an alert to see the record behind it and act.",
       "name": "Attention Center",
       "status": "live",
       "tier": "Basic"
@@ -536,7 +536,7 @@
     {
       "benefit": "The system drafts work for the day and queues it for your approval — one queue, your decision.",
       "group": "Assistant",
-      "how": "Nothing is sent, posted or paid until the owner approves it, and approved actions are audit-logged. The agent drafts; the owner decides.",
+      "how": "Drafts wait in one queue for the owner's approval. In the tested workflow, an unapproved draft could not execute; approved actions are audit-logged. The agent drafts; the owner decides.",
       "name": "Agent drafts, owner approvals",
       "status": "live",
       "tier": "Pro"
@@ -568,7 +568,7 @@
     {
       "benefit": "Your private control room for the assistant: what it remembers, what it plans, what you approved, and what actually happened.",
       "group": "Assistant",
-      "how": "Planned next: a private workspace where you control the merchant assistant's longer-running work — memory you can inspect and correct, scheduled and event-triggered work, and input by voice, image or document. Its tools stay scoped to your shop, sensitive actions always require your approval, and every finished job leaves a verified outcome with a receipt you can check. If something fails it recovers visibly instead of failing silently, and pause and budget controls let you stop or cap the work at any time. This is planned — the live assistant today answers questions and drafts work for approval; it does not yet run this control workspace.",
+      "how": "Planned next: a private workspace where you control the merchant assistant's longer-running work — memory you can inspect and correct, scheduled and event-triggered work, and input by voice, image or document. Its tools stay scoped to your shop, sensitive actions always require your approval, and every finished job leaves a verified outcome with a receipt you can check. If something fails it recovers visibly instead of failing silently, and pause and budget controls let you stop or cap the work at any time. This is planned — the assistant itself is in testing today (its live answers are being proven on the demo); it does not yet run this control workspace.",
       "name": "Private C control workspace & receipts",
       "status": "next",
       "tier": "Pro"
@@ -606,7 +606,7 @@
       "tier": "Basic"
     },
     {
-      "benefit": "Your shop records export in one file — products, sales, customers and the full journal, khata included.",
+      "benefit": "Your shop records export in one file — products, sales, customers and journal entries, khata included. Very large sections are capped at 10,000 rows and flagged if trimmed.",
       "group": "Platform",
       "how": "Owners can request an export of supported shop records from the System settings.",
       "name": "Your data, exportable",

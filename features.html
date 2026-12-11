@@ -181,8 +181,9 @@
     c.appendChild(el("h3",null,f.name));
     c.appendChild(el("p",null,f.benefit));
     var howId = "how-"+idx;
-    var how = el("p","how"); how.id = howId;
-    var hb = el("b",null,"How it works: "); how.appendChild(hb); how.appendChild(document.createTextNode(f.how));
+    var how = el("div","how"); how.id = howId;
+    var hp = el("p"); var hb = el("b",null,"How it works: "); hp.appendChild(hb); hp.appendChild(document.createTextNode(f.how)); how.appendChild(hp);
+    if(f.detail){ var dp = el("p","detail"); var db = el("b",null,"Detail: "); dp.appendChild(db); dp.appendChild(document.createTextNode(f.detail)); how.appendChild(dp); }
     var open = expandAll || !!expanded[f.name];
     how.hidden = !open;
     var btn = el("button","detailbtn");
