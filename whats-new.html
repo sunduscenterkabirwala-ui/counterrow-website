@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What's New — Counterrow release history</title>
+<meta name="description" content="Dated Counterrow release history: what shipped, when, and where it is available — cloud demo, pilot, or coming next. Real dates only.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#5b6b72;--line:#e3ddd0;--greenbg:#e6f4ea;--green:#137333;--amberbg:#fef3c7;--amber:#92400e}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--sand);color:var(--ink);line-height:1.55}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  header{padding:26px 0 8px;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:22px;font-weight:bold;letter-spacing:.4px}
+  .tag{font-size:13px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
+  .nav{display:flex;gap:20px;padding:12px 0 0;font-family:Helvetica,Arial,sans-serif;font-size:14px;flex-wrap:wrap}
+  .nav a{color:var(--teal);text-decoration:none}.nav a:hover{text-decoration:underline}.nav a.on{font-weight:bold;color:var(--teal2)}
+  .hero{padding:44px 0 20px}
+  .hero h1{font-size:40px;line-height:1.15}.hero h1 em{color:var(--teal);font-style:normal}
+  .hero p{margin-top:16px;font-size:17px;color:var(--muted);max-width:780px;font-family:Helvetica,Arial,sans-serif}
+  .honesty{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:16px 18px;margin:20px 0;font-family:Helvetica,Arial,sans-serif;font-size:14.5px;color:var(--muted)}
+  .honesty b{color:var(--ink)}
+  section{padding:24px 0 4px}
+  .date{font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:var(--teal2);margin-bottom:4px}
+  h2{font-size:25px;margin-bottom:6px}
+  .sub{color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:15px;margin-bottom:18px;max-width:760px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .card h3{font-size:17px;margin-bottom:6px;font-family:Helvetica,Arial,sans-serif}
+  .card p{font-size:14.5px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
+  .badge{display:inline-block;font-family:Helvetica,Arial,sans-serif;font-size:11.5px;font-weight:bold;border-radius:999px;padding:3px 10px;margin:0 6px 8px 0}
+  .badge.new{background:var(--greenbg);color:var(--green)}
+  .badge.improved{background:#e8eef7;color:#2b4c7e}
+  .badge.fixed{background:var(--amberbg);color:var(--amber)}
+  .badge.env{background:#f1ece0;color:var(--muted)}
+  .cta{display:inline-block;margin-top:22px;background:var(--teal);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:15px}
+  .cta:hover{background:var(--teal2)}
+  footer{padding:30px 0 46px;color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:13.5px;border-top:1px solid var(--line);margin-top:22px}
+  @media(max-width:640px){.hero h1{font-size:30px}.nav{gap:12px}.nav a{padding:6px 2px}.grid{grid-template-columns:1fr}.cta{display:block;text-align:center;padding:14px 20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Counterrow</div>
+    <div class="tag">One system for the whole shop</div>
+  </header>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+    <a href="whats-new.html" class="on">What's New</a>
+    <a href="roadmap.html">Roadmap</a>
+    <a href="pilot.html">Pilot Program</a>
+    <a href="https://app.counterrow.com" target="_blank" rel="noopener">Dashboard Demo</a>
+    <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Demo Shop</a>
+    <a href="https://wa.me/923008653797" target="_blank" rel="noopener">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h1>What's new, <em>with real dates.</em></h1>
+    <p>Every entry below shipped on the date shown, and says where it is available. Counterrow is pre-pilot: most releases are live in our cloud demo first and reach pilot shops after their final checks. We never back-date, and we never call a demo result a customer result.</p>
+    <div class="honesty"><b>How to read the labels:</b> <b>New</b> = a capability that did not exist before. <b>Improved</b> = an existing capability made better. <b>Fixed</b> = a defect corrected. <b>Cloud demo</b> = running and verified in the public demo; pilot shops receive it after setup checks.</div>
+  </div>
+
+  <section>
+    <p class="date">11 December 2026</p>
+    <h2>Day closing belongs to the owner</h2>
+    <p class="sub">Two hardening releases, both live in the cloud demo.</p>
+    <div class="grid">
+      <div class="card"><span class="badge improved">Improved</span><span class="badge env">Cloud demo</span><h3>Owner-only day closing</h3><p>Only the owner can now close the shop's day — enforced on the server, not just hidden in the app. Staff can still read the day's summary to count the drawer. Before: any signed-in staff member could close the day. After: staff get a clear "owner access required" and nothing is created.</p></div>
+      <div class="card"><span class="badge fixed">Fixed</span><span class="badge env">Cloud demo</span><h3>Stock-out pause works again</h3><p>When an item's stock reaches zero, its scheduled selling activity pauses itself. A counting defect had quietly disabled the pause at exactly zero; it is fixed and verified live — sell the last piece and the item pauses.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="date">10 December 2026</p>
+    <h2>The money release: statements, Qist, bank matching — and one sale counted once</h2>
+    <p class="sub">The largest single release so far. Every item below was verified in the cloud demo with real numbers before it shipped.</p>
+    <div class="grid">
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Financial statements</h3><p>Trial balance, profit &amp; loss and balance sheet from your own ledger — debits equal credits, and profit stays separate from drawer cash. Fully readable on a phone: every account shows its debit and credit in stacked rows.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Qist (installments) workspace</h3><p>Sell in installments with a clear schedule — principal only, no interest, no late fees. Each installment payment posts exactly once, even if tapped twice.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Capital &amp; drawings</h3><p>Owner money in and out recorded properly: add 100,000, draw 10,000, and net owner funding reads 90,000 — drawings never inflate expenses, contributions never inflate revenue.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Bank reconciliation matching</h3><p>Import a bank statement and match it to your books: exact amounts pair up, duplicates are caught, and anything unmatched is named with the difference shown.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Multi-currency postings &amp; fiscal periods</h3><p>Dollar and euro amounts post at your rate and reconcile exactly. Fiscal period closing and country tax adapters are in testing — no tax filing is claimed yet.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Warehouse counts &amp; transfers</h3><p>Count a godown, transfer stock between locations, and reconcile adjustments with the ledger — quantities are conserved end to end. Mobile polish is in progress.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Product IDs, packs &amp; traceability</h3><p>GTIN barcodes resolve to the right product, a pack of three sells as three units with money exact, and traced items carry serial history that other shops can never see.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Ledger reconciliation</h3><p>Day closing and ledger are compared across cash, credit, refunds and transfers. Any mismatch opens the real entry behind it, with a balanced draft ready — reading never posts anything.</p></div>
+      <div class="card"><span class="badge fixed">Fixed</span><span class="badge env">Cloud demo</span><h3>One sale, counted once</h3><p>A posting-order defect could count the same money twice. Fixed and proven: both posting orders now count Rs 5,000 exactly once.</p></div>
+      <div class="card"><span class="badge improved">Improved</span><span class="badge env">Cloud demo</span><h3>Stock valuation &amp; clearance cost basis</h3><p>Stock value follows real costs, and clearance math uses cost × quantity — when a cost is not set, Counterrow says "cost not set" instead of guessing.</p></div>
+      <div class="card"><span class="badge improved">Improved</span><span class="badge env">Cloud demo</span><h3>Campaign results you can trust</h3><p>Studio campaigns now report linked orders, collected and net collected from the ledger itself — a verified example: 1 linked order, Rs 900 collected, Rs 900 net, retained cost honestly shown as unknown.</p></div>
+      <div class="card"><span class="badge improved">Improved</span><span class="badge env">Cloud demo</span><h3>Post Studio builds, safely</h3><p>Campaign builds from real product photos now run in the background on their own processor core — two campaigns can build while the counter stays fast. Verified live: shop screens answered in milliseconds throughout.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="date">9 December 2026</p>
+    <h2>Stronger shop separation</h2>
+    <div class="grid">
+      <div class="card"><span class="badge improved">Improved</span><span class="badge env">Cloud demo</span><h3>Each shop sees only its own data</h3><p>Shop separation was independently audited and hardened: signed-out visitors get nothing, one shop can never read another's products, sales or khata, and simulated message sends are never counted as real sends.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="date">8 December 2026</p>
+    <h2>Honest numbers</h2>
+    <div class="grid">
+      <div class="card"><span class="badge improved">Improved</span><span class="badge env">Cloud demo</span><h3>Profit that admits what it doesn't know</h3><p>If a product's cost is missing, profit for it shows as unknown instead of a confident wrong number. One closing equation now ties cash sales, khata cash, advances and COD cash together.</p></div>
+      <div class="card"><span class="badge improved">Improved</span><span class="badge env">Cloud demo</span><h3>Khata payment from the Khata screen</h3><p>Take a credit payment where you see the balance — no detour through another screen. The assistant also began answering with real numbers in Roman Urdu.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="date">1 December 2026</p>
+    <h2>The variant board</h2>
+    <div class="grid">
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Quality × size, in order</h3><p>One item, many qualities, many sizes, close prices — shown on one board with real photos and rates. Customers compare qualities side by side (cheapest marked), tick what they take, and the order lands ready to pick from your phone. Try it on the <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">live demo shop</a>.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="date">December 2026</p>
+    <h2>Also shipped this month</h2>
+    <div class="grid">
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Payment tabs + Remind</h3><p>Orders split into Pending, Overdue and Paid with counts; overdue orders carry a Remind button that opens WhatsApp with the reminder already written. The system sends nothing itself.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Shop wall + front/back photos</h3><p>Your online shop can open like a real shop wall — products on shelves by category — and a product photo can carry its back view too.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Sign up yourself</h3><p>A shop signs itself up in three steps; we approve the shop, the owner sets a password, and billing starts.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Photo-to-Sale</h3><p>One product photo becomes a draft listing, a WhatsApp message draft and a social post draft — the owner checks the price and approves.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>POS Quick Add</h3><p>Add a product at the till in seconds, and sell it in the same step.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Your data, exportable</h3><p>Products, sales and khata export to CSV in one tap — and each shop sees only its own data.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>SEO checklist + website builder</h3><p>Ten checks that help a shop's website show up on Google, each with a one-line fix; the builder drafts your storefront from your setup answers.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">Cloud demo</span><h3>Shipping quote at checkout</h3><p>Delivery charges shown before the customer orders — no surprises after.</p></div>
+      <div class="card"><span class="badge new">New</span><span class="badge env">In testing</span><h3>For food shops: QR menu + kitchen stations</h3><p>Customers order from the table by QR code; each kitchen station sees only its own work. In testing alongside the retail core.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>See it running</h2>
+    <p class="sub">Everything above is in the live demo — demo data, clearly labelled, never presented as customer results.</p>
+    <a class="cta" href="https://app.counterrow.com" target="_blank" rel="noopener">Open the dashboard demo</a>
+  </section>
+
+  <footer>
+    Counterrow · Founded by Maaz Sultan · Kabirwala, Pakistan · Starting with Pakistan's independent retailers, expanding across Asia &amp; the Middle East.
+  </footer>
+</div>
+</body>
+</html>
