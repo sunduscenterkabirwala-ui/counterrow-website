@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Counterrow Features — One connected ecosystem for the future of commerce</title>
+<meta name="description" content="Every Counterrow feature in one directory: sell, stock, khata, money, online store, marketing and assistant — sorted into three honest buckets: built and live today, building now (in testing), and planned.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230b8a5f'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="topbar"><div class="pillnav">
+    <a class="logo" href="index.html"><span class="mark">C</span><span class="word">Counter<span>row</span></span></a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg> Menu</button>
+    <nav class="nav" id="main-nav" aria-label="Main"><a href="index.html#inside-system">Product</a><a href="features.html" class="on" aria-current="page">Features</a><a href="roadmap.html">Roadmap</a><a href="index.html#investors">Investors</a><a href="whats-new.html">What's New</a><a href="pilot.html">Pilot Program</a><a class="nav-cta" href="pilot.html">Start free pilot</a></nav>
+  </div></div>
+
+<main id="main" tabindex="-1"><div class="wrap">
+  <div class="hero" style="text-align:left;padding-bottom:30px">
+    <p class="eyebrow">Feature directory</p>
+    <h1 style="margin-left:0;margin-right:0">One ecosystem. <em>Every capability, honestly labelled.</em></h1>
+    <p class="lede" style="margin-left:0;margin-right:0">Counterrow brings the whole life of a sale — source, stock, sell, collect, understand, grow — into one connected record for the retailer running the shop and the customers buying from it: bill at the counter and stock, khata, profit and your website move together. Connecting the wholesalers and manufacturers who supply the shop into that same record is the longer-term direction — you will find it below, labelled Vision, not claimed as available today.</p>
+    <div class="honesty"><b>Three buckets, honestly labelled.</b> <b>Built</b> (badge: Live now) means the feature is running in our cloud demo and verified. <b>Building now</b> (badge: In testing) means it is built and being proven before pilot shops rely on it. <b>Planned</b> means the plan, in order: <b>Planned next</b> is committed scope not yet built — never presented as already under way until it truly is — and <b>Vision</b> is longer-term direction, no dates, no guarantees. Counterrow is pre-pilot: we have no paying customers yet, and we say so plainly. Pilot shops get the full product free for 30 days. Availability can vary by plan and workspace.
+      <div class="counts" id="counts">
+        <div class="cstat"><div class="cnum">89</div><div class="clbl">Features total</div></div>
+        <div class="cstat"><div class="cnum" style="color:var(--green)">38</div><div class="clbl">Built — live now</div></div>
+        <div class="cstat"><div class="cnum" style="color:var(--amber)">12</div><div class="clbl">Building now — in testing</div></div>
+        <div class="cstat"><div class="cnum" style="color:var(--blue)">39</div><div class="clbl">Planned — 29 next + 10 vision</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tools">
+    <div class="searchrow">
+      <input class="search" id="q" type="search" placeholder="Search features — try “khata”, “bank”, “website”, “qist”…" aria-label="Search features" disabled>
+      <button class="clearbtn" id="clear" type="button" disabled>Clear filters</button>
+    </div>
+    <p class="chiplabel" id="status-label">Built · Building now · Planned</p>
+    <div class="chips" id="status-chips" role="group" aria-labelledby="status-label"></div>
+    <p class="chiplabel" id="group-label">Job</p>
+    <div class="chips" id="group-chips" role="group" aria-labelledby="group-label"></div>
+    <div class="toolrow"><button class="expandbtn" id="expandall" type="button" aria-pressed="false" disabled>Expand all details</button></div>
+  </div>
+
+  <p class="count" id="count" role="status" aria-live="polite">Loading features…</p>
+  <div class="statebox" id="loading">Loading the feature directory…</div>
+  <div class="statebox" id="error" hidden>
+    <p><b>The feature directory could not load.</b> Check your connection and try again.</p>
+    <button class="retry" id="retry" type="button">Try again</button>
+  </div>
+  <div class="statebox" id="empty" hidden>
+    <p>No feature matches that search and filter combination. Try a shorter word, clear the filters — or <a href="roadmap.html">see what's coming next</a>.</p>
+    <button class="retry" id="empty-clear" type="button">Clear search and filters</button>
+  </div>
+  <div id="directory"></div>
+
+  <section>
+    <div class="contact">
+      <p class="eyebrow" style="color:#5eead4">Get started</p>
+      <h2 style="margin-top:12px">Start with the whole system, free</h2>
+      <p>Pilot shops get the available pilot workspace for 30 days free — full product, no card, setup done with you. After the pilot: Basic Rs 5,499/month (~$20) or Pro Rs 7,999/month (~$28), hosting included.</p>
+      <div class="cta-row"><a class="cta" href="pilot.html">Start your free 30-day pilot <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13.5 5.5L20 12l-6.5 6.5"/></svg></a></div>
+    </div>
+  </section>
+</div></main>
+
+<footer><div class="foot-in">
+  <div class="foot-grid">
+    <div class="foot-brand"><a class="foot-logo" href="index.html"><span class="mark">C</span><span class="word">Counter<span>row</span></span></a>
+    <p>One system from wholesale to checkout — a global commerce ecosystem, first market Pakistan.</p></div>
+    <div><h4>Product</h4><a href="index.html#inside-system">Inside Counterrow System</a><a href="features.html">Features</a><a href="whats-new.html">What's New</a><a href="roadmap.html">Roadmap</a></div>
+    <div><h4>Try it</h4><a href="https://app.counterrow.com" target="_blank" rel="noopener">Counterrow System</a><a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Customer storefront demo</a><a href="pilot.html">Pilot Program</a></div>
+    <div><h4>Company</h4><a href="index.html#investors">Investors</a><a href="https://wa.me/923008653797" target="_blank" rel="noopener">Contact the founder</a></div>
+  </div>
+  <div class="foot-bottom"><span>Counterrow Website · Founded by Maaz Sultan</span><span>Built for retailers, their customers, and the suppliers behind them, worldwide. Counterrow is pre-pilot: no paying customers yet.</span></div>
+</div></footer>
+<script>(function(){var b=document.getElementById('menu-btn'),n=document.getElementById('main-nav');if(!b||!n)return;var mq=window.matchMedia('(max-width: 920px)');function setMenu(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o))}b.addEventListener('click',function(){setMenu(b.getAttribute('aria-expanded')!=='true')});b.parentElement.addEventListener('keydown',function(e){if(e.key==='Escape'&&mq.matches&&n.classList.contains('open')){setMenu(false);b.focus()}});n.addEventListener('click',function(e){var link=e.target.closest('a');if(!mq.matches||!link)return;setMenu(false);var t=link.hash&&link.pathname===location.pathname&&document.getElementById(link.hash.slice(1));if(t){t.tabIndex=-1;t.focus({preventScroll:true})}else{b.focus()}});function reset(){if(mq.matches&&n.contains(document.activeElement))b.focus();else if(!mq.matches&&document.activeElement===b){var f=n.querySelector('a');if(f)f.focus()}setMenu(false)}if(mq.addEventListener)mq.addEventListener('change',reset);else if(mq.addListener)mq.addListener(reset);})();</script>
+<script>(function(){document.documentElement.classList.add('js');var els=[].slice.call(document.querySelectorAll('section .card,section .shead,.darkband .dcard,.plan,.inv,.trust>div,.tl-sec,.founder,.contact,.price-panel,.frame-wrap'));els.forEach(function(e){e.classList.add('reveal');});function check(){var vh=window.innerHeight;els.forEach(function(e){if(!e.classList.contains('in')){var r=e.getBoundingClientRect();if(r.top<vh*1.12&&r.bottom>-40){e.classList.add('in');}}});}window.addEventListener('scroll',check,{passive:true});window.addEventListener('resize',check);check();setTimeout(check,400);setTimeout(function(){els.forEach(function(e){e.classList.add('in');});},1200);})();</script>
+<script>
+(function(){
+  "use strict";
+  var STATUS = {
+    live:{label:"Live now", cls:"live"},
+    testing:{label:"In testing", cls:"testing"},
+    next:{label:"Planned next", cls:"next"},
+    vision:{label:"Vision", cls:"vision"}
+  };
+  var CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg>';
+  var state = {q:"", status:"all", group:"all"};
+  var data = null;
+  var expanded = {};
+  var expandAll = false;
+  var qInput = document.getElementById("q");
+  var clearBtn = document.getElementById("clear");
+  var expandBtn = document.getElementById("expandall");
+  var countEl = document.getElementById("count");
+  var loadingEl = document.getElementById("loading");
+  var errorEl = document.getElementById("error");
+  var emptyEl = document.getElementById("empty");
+  var dirEl = document.getElementById("directory");
+  var statusChipsEl = document.getElementById("status-chips");
+  var groupChipsEl = document.getElementById("group-chips");
+  function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
+  function readHash(){
+    var h = window.location.hash.replace(/^#/, "");
+    var p = new URLSearchParams(h);
+    state.q = (p.get("q") || "").trim().toLowerCase();
+    var s = p.get("status");
+    state.status = (s && (STATUS[s] || s==="planned")) ? s : "all";
+    state.group = p.get("group") || "all";
+    if(data && state.group!=="all" && data.groups.indexOf(state.group)===-1) state.group="all";
+    qInput.value = state.q;
+  }
+  function writeHash(){
+    var p = new URLSearchParams();
+    if(state.q) p.set("q", state.q);
+    if(state.status!=="all") p.set("status", state.status);
+    if(state.group!=="all") p.set("group", state.group);
+    var h = p.toString();
+    var url = window.location.pathname + window.location.search + (h ? "#"+h : "");
+    history.replaceState(null, "", url);
+  }
+  function buildChips(){
+    statusChipsEl.innerHTML = "";
+    groupChipsEl.innerHTML = "";
+    var counts = {all:data.features.length};
+    data.features.forEach(function(f){ counts[f.status]=(counts[f.status]||0)+1; });
+    var sAll = el("button","chip","All · "+counts.all);
+    sAll.type="button"; sAll.dataset.kind="status"; sAll.dataset.value="all";
+    statusChipsEl.appendChild(sAll);
+    function chip(label, value){ var b = el("button","chip",label); b.type="button"; b.dataset.kind="status"; b.dataset.value=value; statusChipsEl.appendChild(b); }
+    function blabel(t){ statusChipsEl.appendChild(el("span","bucketlbl",t)); }
+    blabel("Built"); chip("Live now · "+(counts.live||0), "live");
+    blabel("Building now"); chip("In testing · "+(counts.testing||0), "testing");
+    blabel("Planned"); chip("Planned (all) · "+((counts.next||0)+(counts.vision||0)), "planned"); chip("Planned next · "+(counts.next||0), "next"); chip("Vision · "+(counts.vision||0), "vision");
+    var gAll = el("button","chip","All jobs");
+    gAll.type="button"; gAll.dataset.kind="group"; gAll.dataset.value="all";
+    groupChipsEl.appendChild(gAll);
+    data.groups.forEach(function(g){
+      var b = el("button","chip",g);
+      b.type="button"; b.dataset.kind="group"; b.dataset.value=g;
+      groupChipsEl.appendChild(b);
+    });
+    [statusChipsEl, groupChipsEl].forEach(function(box){
+      box.addEventListener("click", function(e){
+        var b = e.target.closest("button.chip");
+        if(!b || !data) return;
+        if(b.dataset.kind==="status") state.status = b.dataset.value;
+        else state.group = b.dataset.value;
+        writeHash();
+        render();
+      });
+    });
+  }
+  function syncChips(){
+    statusChipsEl.querySelectorAll("button.chip").forEach(function(b){
+      b.setAttribute("aria-pressed", state.status===b.dataset.value ? "true" : "false");
+    });
+    groupChipsEl.querySelectorAll("button.chip").forEach(function(b){
+      b.setAttribute("aria-pressed", state.group===b.dataset.value ? "true" : "false");
+    });
+  }
+  function matches(f){
+    if(state.status==="planned"){ if(f.status!=="next" && f.status!=="vision") return false; }
+    else if(state.status!=="all" && f.status!==state.status) return false;
+    if(state.group!=="all" && f.group!==state.group) return false;
+    if(state.q){
+      var bucket = f.status==="live" ? "built" : (f.status==="testing" ? "building now" : "planned");
+      var hay = (f.name+" "+f.benefit+" "+f.how+" "+f.group+" "+STATUS[f.status].label+" "+bucket).toLowerCase();
+      if(hay.indexOf(state.q)===-1) return false;
+    }
+    return true;
+  }
+  function card(f, idx){
+    var c = el("article","card fcard st-"+f.status);
+    var badges = el("div","badges");
+    badges.appendChild(el("span","badge "+STATUS[f.status].cls, STATUS[f.status].label));
+    badges.appendChild(el("span","badge tier", f.tier==="Basic" ? "Basic & Pro" : "Pro"));
+    c.appendChild(badges);
+    c.appendChild(el("h3",null,f.name));
+    c.appendChild(el("p",null,f.benefit));
+    var howId = "how-"+idx;
+    var how = el("div","how"); how.id = howId;
+    var hp = el("p"); var hb = el("b",null,"How it works: "); hp.appendChild(hb); hp.appendChild(document.createTextNode(f.how)); how.appendChild(hp);
+    if(f.detail){ var dp = el("p","detail"); var db = el("b",null,"Detail: "); dp.appendChild(db); dp.appendChild(document.createTextNode(f.detail)); how.appendChild(dp); }
+    var open = expandAll || !!expanded[f.name];
+    how.hidden = !open;
+    var btn = el("button","detailbtn");
+    btn.type = "button";
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.setAttribute("aria-controls", howId);
+    function setBtn(o){ btn.innerHTML = (o ? "Hide details" : "Show details") + CHEV; btn.setAttribute("aria-expanded", o ? "true" : "false"); }
+    setBtn(open);
+    btn.addEventListener("click", function(){
+      var nowOpen = how.hidden;
+      how.hidden = !nowOpen;
+      setBtn(nowOpen);
+      if(nowOpen) expanded[f.name]=true; else delete expanded[f.name];
+    });
+    c.appendChild(btn);
+    c.appendChild(how);
+    return c;
+  }
+  function render(){
+    if(!data) return;
+    syncChips();
+    dirEl.innerHTML = "";
+    var shown = 0, idx = 0;
+    data.groups.forEach(function(g){
+      var items = data.features.filter(function(f){ return f.group===g && matches(f); });
+      if(!items.length) return;
+      shown += items.length;
+      var sec = el("section");
+      sec.style.padding = "34px 0 6px";
+      sec.setAttribute("aria-label", g);
+      var gh = el("div","ghead");
+      gh.appendChild(el("h2",null,g));
+      gh.appendChild(el("span","gcount", items.length + (items.length===1 ? " feature" : " features")));
+      sec.appendChild(gh);
+      var grid = el("div","grid");
+      items.forEach(function(f){ grid.appendChild(card(f, idx++)); });
+      sec.appendChild(grid);
+      dirEl.appendChild(sec);
+    });
+    var total = data.features.length;
+    var msg = "Showing " + shown + " of " + total + " features";
+    if(state.status!=="all") msg += " · " + (state.status==="planned" ? "Planned (planned next + vision)" : STATUS[state.status].label);
+    if(state.group!=="all") msg += " · job: " + state.group;
+    if(state.q) msg += " · search: “" + state.q + "”";
+    countEl.textContent = msg;
+    emptyEl.hidden = shown !== 0;
+  }
+  function clearAll(){
+    state.q = ""; state.status = "all"; state.group = "all";
+    qInput.value = "";
+    writeHash();
+    render();
+  }
+  qInput.addEventListener("input", function(){
+    if(!data) return;
+    state.q = qInput.value.trim().toLowerCase();
+    writeHash();
+    render();
+  });
+  clearBtn.addEventListener("click", clearAll);
+  document.getElementById("empty-clear").addEventListener("click", clearAll);
+  expandBtn.addEventListener("click", function(){
+    expandAll = !expandAll;
+    expandBtn.setAttribute("aria-pressed", expandAll ? "true" : "false");
+    expandBtn.textContent = expandAll ? "Collapse all details" : "Expand all details";
+    render();
+  });
+  window.addEventListener("hashchange", function(){
+    if(!data) return;
+    readHash();
+    render();
+  });
+  function setControlsEnabled(on){
+    qInput.disabled = !on;
+    clearBtn.disabled = !on;
+    expandBtn.disabled = !on;
+  }
+  function load(){
+    loadingEl.hidden = false;
+    errorEl.hidden = true;
+    countEl.textContent = "Loading features…";
+    setControlsEnabled(false);
+    fetch("features.json")
+      .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+      .then(function(j){
+        data = j;
+        loadingEl.hidden = true;
+        setControlsEnabled(true);
+        buildChips();
+        readHash();
+        render();
+      })
+      .catch(function(){
+        loadingEl.hidden = true;
+        errorEl.hidden = false;
+        countEl.textContent = "The feature directory could not load.";
+      });
+  }
+  document.getElementById("retry").addEventListener("click", load);
+  load();
+})();
+</script>
+</body>
+</html>

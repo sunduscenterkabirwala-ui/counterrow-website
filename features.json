@@ -1,0 +1,733 @@
+{
+  "features": [
+    {
+      "benefit": "Keep billing during a connection drop and sync queued bills on reconnect.",
+      "group": "Sell",
+      "how": "Built for the counter. Offline replay has been tested with fixtures; physical Android reconnect and pilot verification are pending.",
+      "name": "POS billing that works offline",
+      "status": "testing",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Bill fast at the counter; add a new product at the till and sell it in the same step.",
+      "group": "Sell",
+      "how": "Scan or search, set the price, sell. Quick Add creates the product without leaving the bill.",
+      "name": "Barcode billing + Quick Add",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "See at a glance who still owes you, with counts.",
+      "group": "Sell",
+      "how": "Filter orders by payment state. Eligible overdue orders can open a prepared reminder in WhatsApp for you to send manually.",
+      "name": "Payment tabs: Pending / Overdue / Paid",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "A cash-sale return puts stock and money back in step.",
+      "group": "Sell",
+      "how": "Return a delivered cash sale from the bill: stock goes back, cash and revenue reverse together, and the journal shows the reversal. Proven on the live demo for cash sales.",
+      "name": "Returns that keep the books straight",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Sale prices stop on their end date — the regular price returns on its own.",
+      "group": "Sell",
+      "how": "Set a discount with an end date; when it expires, the regular price returns automatically. Proven on the live demo: the price dropped for the sale, then returned after expiry.",
+      "name": "Discounts with an end date",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Retail and wholesale prices side by side, where you set them.",
+      "group": "Sell",
+      "how": "Set retail and wholesale prices per product. Where a wholesale price is configured, the storefront can show it alongside the retail price.",
+      "name": "Retail + wholesale prices",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Each cashier's turn is recorded separately from the shop's day.",
+      "group": "Sell",
+      "how": "Open and close a shift per person; the day-close stays the owner's action.",
+      "name": "Shifts",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Only the owner can close the shop's day — staff can read the summary, never freeze it.",
+      "group": "Sell",
+      "how": "Close the day from the dashboard; the closing equation shows cash sale + khata cash + advances + COD cash in one number.",
+      "name": "Owner-only day closing",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Know what you hold and what it is worth, kept counted as you sell.",
+      "group": "Stock",
+      "how": "Purchases, sales, returns and adjustments move one stock count; valuation follows your costs.",
+      "name": "Inventory counts + stock value",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Receiving a traced purchase updates stock and records the supplier payable.",
+      "group": "Stock",
+      "how": "Receive against a purchase order: stock goes up, the supplier payable is recorded, and duplicate receiving is refused.",
+      "name": "Purchases recorded against stock",
+      "status": "live",
+      "tier": "Basic",
+      "detail": "Receive against a purchase order: stock goes up, the supplier payable is recorded, and duplicate receiving is refused."
+    },
+    {
+      "benefit": "Know which supplier delivers on time and which quote is actually cheapest.",
+      "group": "Stock",
+      "how": "Built and in final checks: suppliers, quotes and delivery promises in one place, with late and partial deliveries labelled honestly and unknown reliability shown as unknown.",
+      "name": "Supplier directory, quotations & scorecards",
+      "status": "testing",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Approve a purchase before money leaves, and receive part deliveries without losing count.",
+      "group": "Stock",
+      "how": "Planned next: approval steps on purchases, partial receiving against the order, and matching what arrived to what was billed.",
+      "name": "Purchase approvals & partial receiving",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "A supplier invoice photo becomes a draft purchase — you check, not type.",
+      "group": "Stock",
+      "how": "Planned next: photograph the invoice and Counterrow drafts the purchase lines; anything that doesn't match the order is flagged for your decision.",
+      "name": "Invoice & photo drafts",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Suppliers confirm orders and deliveries inside Counterrow, not over scattered chats.",
+      "group": "Stock",
+      "how": "Planned next: a supplier-facing view for order confirmation and delivery status, so promises and arrivals sit in the same record as your stock.",
+      "name": "Supplier portal & delivery tracking",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "GTIN barcodes, pack sizes and serial traces — the right product, the right quantity, every time.",
+      "group": "Stock",
+      "how": "Scan a barcode to find the product; sell a pack and the unit count stays exact; traced items carry their serial history.",
+      "name": "Product IDs, barcodes, packs & traceability",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Count a godown and move stock between locations without losing a piece.",
+      "group": "Stock",
+      "how": "Run a count, record transfers; quantities are conserved and adjustments reconcile with the ledger. A phone table-layout fix for this view is planned.",
+      "name": "Warehouse counts & transfers",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "See what isn't moving, slowest first, with the cash tied up in it.",
+      "group": "Stock",
+      "how": "Slow sellers are ranked with the money stuck in them; clearance math uses real cost × quantity, and a missing cost shows as unknown instead of a guess.",
+      "name": "Slow-stock ranking + clearance cost basis",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "\"You will run out of this in about nine days\" — before it happens, not after.",
+      "group": "Stock",
+      "how": "Planned next: reorder suggestions from your own sales history, with the reasoning shown and overstock guarded. Suggestions stay suggestions; you place the order.",
+      "name": "Replenishment & forecasting",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Turn aging stock into a sale offer, prepared for your review.",
+      "group": "Stock",
+      "how": "Planned next: items ranked by how long they have sat, with clearance and bundle drafts ready for your approval — prices never change without you.",
+      "name": "Stock-aging clearance & bundle drafts",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "When stock hits zero, scheduled selling activity for that item pauses itself.",
+      "group": "Stock",
+      "how": "Automatic — sell the last piece and the item's scheduled posts pause until you restock.",
+      "name": "Stock-out pause",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Who owes what, since when — written from the bill itself, not a notebook.",
+      "group": "Khata & credit",
+      "how": "Sell on credit at the counter; the khata entry, balance and due date are created with the bill.",
+      "name": "Khata — the credit book",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Take a khata payment from the Khata screen; reminders are written ready for you to send.",
+      "group": "Khata & credit",
+      "how": "Record the payment from the Khata screen; the reminder text is written for you — you decide when to send.",
+      "name": "Khata payments + recovery reminders",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Sell in installments with a clear schedule — principal only, no interest, no late fees.",
+      "group": "Khata & credit",
+      "how": "Split the amount into installments; each payment posts exactly once, and aging stays separate from principal.",
+      "name": "Qist (installments) workspace",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "See how old your outstanding money is, customer by customer.",
+      "group": "Khata & credit",
+      "how": "Aging buckets update from real payments, so old dues stand out early.",
+      "name": "Receivables aging",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Buying history and repeat-customer segments from your own sales.",
+      "group": "Khata & credit",
+      "how": "Built and in final checks: history per customer and segments such as repeat buyers, with consent respected before any message. Shops below the plan see exactly what it offers and how to unlock it.",
+      "name": "Customer history & segments",
+      "status": "testing",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Bring your old customers in by CSV, with a preview before anything is saved.",
+      "group": "Khata & credit",
+      "how": "CSV import creates customer records after a preview you confirm. Opening khata balances from CSV are in testing — balances are entered and verified in the System today.",
+      "name": "Bring your old khata in by CSV",
+      "status": "testing",
+      "tier": "Basic",
+      "detail": "CSV import creates customer records after a preview you confirm. Opening khata balances from CSV are in testing — balances are entered and verified in the System today."
+    },
+    {
+      "benefit": "Profit you can trust: if a cost is not set, Counterrow says 'unknown' instead of inventing a number.",
+      "group": "Money & accounts",
+      "how": "Sales against cost, expenses and cash position on the home screen, updated with every bill.",
+      "name": "Real profit — honest when cost is missing",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Cash, credit and refunds post to one ledger — replays and retries land once, not twice.",
+      "group": "Money & accounts",
+      "how": "Automatic: every posting order is checked so the same money lands once.",
+      "name": "One sale, counted once",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Your day closing and your ledger are checked against each other — mismatches surface as exceptions you can open and inspect.",
+      "group": "Money & accounts",
+      "how": "Review ledger exceptions and differences across cash, credit, refunds and transfers before making adjustments.",
+      "name": "Ledger reconciliation",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Trial balance, profit & loss and balance sheet from your own ledger — readable on a phone.",
+      "group": "Money & accounts",
+      "how": "Review trial balance, accrual profit and cash separately. Reports show unknown costs explicitly.",
+      "name": "Financial statements",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Which products actually earn, and which only look busy.",
+      "group": "Money & accounts",
+      "how": "Contribution per product from real costs; products without a cost are marked unknown, never guessed.",
+      "name": "Profitability by product",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Owner money in and out, recorded properly — drawings are never counted as expenses.",
+      "group": "Money & accounts",
+      "how": "Add capital or record a drawing; equity updates and the trial balance stays balanced. Staff can prepare, only the owner approves — and a drawing larger than the cash in hand is flagged before it posts.",
+      "name": "Capital & drawings",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Match your bank statement to your books line by line, with differences shown honestly.",
+      "group": "Money & accounts",
+      "how": "Import the statement; exact matches are suggested, duplicates are caught, and unmatched items are named on both sides with the arithmetic shown.",
+      "name": "Bank reconciliation matching",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Dollar or euro amounts post at your rate and reconcile to the paisa.",
+      "group": "Money & accounts",
+      "how": "Enter the foreign amount and rate; the journal balances and replays safely without double-posting.",
+      "name": "Multi-currency (FX) postings",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Know the true cost of goods after freight, duty and supplier terms.",
+      "group": "Money & accounts",
+      "how": "Planned next: landed-cost calculation per purchase and trade-terms records, so margins and stock value use real costs.",
+      "name": "Trade terms & landed cost",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "See next month's cash before it arrives — and the sales level that keeps you safe.",
+      "group": "Money & accounts",
+      "how": "Planned next: cash-flow forecasts, break-even and what-if scenarios from your own ledger, with assumptions shown, never hidden.",
+      "name": "Cash forecast & break-even",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "More ways to read the same honest ledger — product, customer and period views.",
+      "group": "Money & accounts",
+      "how": "Planned next: a reporting workspace whose every number ties back to the trial balance.",
+      "name": "Performance reporting workspace",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Close a period cleanly; country tax adapters are being proven market by market.",
+      "group": "Money & accounts",
+      "how": "In testing: period close plus adapter states (test / disabled / unsupported) shown honestly per market. No tax filing is claimed yet.",
+      "name": "Fiscal periods & tax adapters",
+      "status": "testing",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Rent, salaries and daily costs sit beside sales, so profit means profit.",
+      "group": "Money & accounts",
+      "how": "Expenses post to the same ledger and appear in profit & loss and cash position with everything else.",
+      "name": "Expenses in the same books",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "A real shop website selling from the same stock count as your counter — no second shop to run.",
+      "group": "Online store",
+      "how": "Your storefront sells from the same stock record as the counter: sell at the counter and the website count drops too. Your catalogue products show on the storefront with live stock and prices.",
+      "name": "Your own online store",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Qualities and sizes on one board — photo, rate and stock together.",
+      "group": "Online store",
+      "how": "Customers compare qualities side by side, tick variants, set quantities; the order lands in your Orders list ready to pick.",
+      "name": "Variant board + quality comparison",
+      "status": "live",
+      "tier": "Pro",
+      "detail": "Customers compare qualities side by side, tick variants, set quantities; the order lands in your Orders list ready to pick."
+    },
+    {
+      "benefit": "Orders arrive in your Orders list to confirm before dispatch.",
+      "group": "Online store",
+      "how": "The order arrives in your Orders list; confirm, then dispatch. Shipping charges show at checkout before the customer orders.",
+      "name": "Online orders with confirmation",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "A customer who left a cart half-full gets one polite, consented nudge — not silence, not spam.",
+      "group": "Online store",
+      "how": "Planned next: enquiries and abandoned carts in one follow-up list, with owner-approved messages and consent respected.",
+      "name": "Leads & abandoned-cart follow-up",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Customers nearby find your shop, scan, and read reviews from real buyers only.",
+      "group": "Online store",
+      "how": "Planned next: shop QR codes, local discovery pages and a review flow that only accepts verified purchases — the same real information AI assistants can quote.",
+      "name": "Local discovery, QR & verified reviews",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Book, track and handle returns without leaving Counterrow.",
+      "group": "Online store",
+      "how": "Planned next: courier booking and tracking, starting with the couriers our first-market shops actually use, then market by market.",
+      "name": "Courier booking & tracking",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Your shop opens like a real shop wall; products can show front and back.",
+      "group": "Online store",
+      "how": "Shop-wall shelves and front/back product photos are built; deployed shelf and photo checks are being completed.",
+      "name": "Shop wall + front/back photos",
+      "status": "testing",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Your storefront is built from your setup answers, with ten checks that help Google find it.",
+      "group": "Online store",
+      "how": "The guided builder and SEO checklist are built; deployed draft and checklist checks are being completed.",
+      "name": "Website builder + SEO checklist",
+      "status": "testing",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Use your shop’s own web address when custom-domain onboarding is available.",
+      "group": "Online store",
+      "how": "The System has domain settings. Custom-domain onboarding and plan entitlement are pending confirmation; hosting is included in the stated plans.",
+      "name": "Custom domain setup",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Customers order through WhatsApp, confirmed against live stock.",
+      "group": "Online store",
+      "how": "Planned next (coming soon), consent-first: the consent policy is under independent review and the reliable-sending layer is built right after it. No message is ever sent without the customer's permission and the owner's approval.",
+      "name": "WhatsApp ordering",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "One real product photo becomes post and reel drafts — never AI-invented garments.",
+      "group": "Marketing",
+      "how": "Upload a product photo; Counterrow builds campaign assets in a background job.",
+      "name": "Post Studio — campaigns from real photos",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "See tracked orders and net collections linked to a campaign.",
+      "group": "Marketing",
+      "how": "Orders with a campaign reference can be attributed to ledger collections and refunds. Unknown costs stay unknown.",
+      "name": "Campaign results you can trust",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "One photo becomes a draft listing, a WhatsApp message draft and a post draft.",
+      "group": "Marketing",
+      "how": "Photo-to-Sale drafting is built; all three outputs — listing, WhatsApp draft and post draft — are being proven in the deployed demo.",
+      "name": "Photo-to-Sale drafts",
+      "status": "testing",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Present your products on video without facing a camera every time.",
+      "group": "Marketing",
+      "how": "Planned next — quality test pending: the plan is to record once and let your avatar present real product photos in short videos, every video a draft until you approve it. The free quality test (real Urdu output, checked before any paid use) has not been run yet, so no built testing experience is claimed.",
+      "name": "Owner avatar marketing videos",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Turn stuck stock into a sale offer, prepared for your review.",
+      "group": "Marketing",
+      "how": "Clearance offer drafting with honest cost checks is built; storefront and post-draft proof is being completed.",
+      "name": "Slow-stock offer drafts",
+      "status": "testing",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Publish structured shop information that search tools can read.",
+      "group": "Marketing",
+      "how": "Storefront data and structured metadata help tools find published information. Whether an assistant cites it depends on that service.",
+      "name": "Pages AI assistants can quote",
+      "status": "live",
+      "tier": "Pro",
+      "detail": "Storefront pages carry structured shop data (WebSite and LocalBusiness) that tools can read; product-level structured data is being verified. Whether an assistant cites it depends on that service."
+    },
+    {
+      "benefit": "Reminders and offers only to customers who agreed — with quiet hours and opt-out respected.",
+      "group": "Marketing",
+      "how": "Planned next: the consent, pause and revocation policy is under independent review. That review is not a sending product — no campaign sending is built or in testing yet. Sending opens only after the policy passes review and the reliable-sending layer is proven.",
+      "name": "Consent-based campaigns",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Offers on WhatsApp only to customers who said yes — with quiet hours and instant opt-out.",
+      "group": "Marketing",
+      "how": "Planned next, behind the consent policy now under review: campaign drafts and a delivery view that never calls a simulation 'sent' come first. Actual WhatsApp sending is not built yet; it opens only after the consent policy passes and the reliability layer is proven.",
+      "name": "WhatsApp campaigns with consent",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Plan the week's posts once; answer customers from one inbox.",
+      "group": "Marketing",
+      "how": "Planned next: schedule approved posts and handle social messages in one place. Drafts first, owner approval always.",
+      "name": "Social scheduling & inbox",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Campaigns drafted in Urdu, Roman Urdu or English — your shop's language, your words.",
+      "group": "Marketing",
+      "how": "Planned next: the content studio carries a draft from idea to approved campaign in the language your customers read.",
+      "name": "Content studio in your language",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "See the season coming: planned campaigns, budgets and what each one must earn back.",
+      "group": "Marketing",
+      "how": "Planned next: a strategy calendar with per-campaign budgets, tied to the same ledger-true results you already see.",
+      "name": "Campaign calendar & budgets",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Your colours, logo and tone on every post — set once, used everywhere.",
+      "group": "Marketing",
+      "how": "Planned next: a brand kit and shared templates so every draft already looks like your shop.",
+      "name": "Brand kit & shared templates",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Bring customers back without discounting blindly.",
+      "group": "Marketing",
+      "how": "Planned next: who hasn't visited, who always buys the new season, who can refer a friend — each with a ready, owner-approved next step.",
+      "name": "Retention, referral & winback drafts",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Test two offers honestly and keep the one that actually earned.",
+      "group": "Marketing",
+      "how": "Planned next: small experiments with contribution reporting from the ledger — collected money, not clicks.",
+      "name": "Campaign experiments & contribution",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "If you ever pay for ads, the guardrails come first: caps, approvals, honest returns.",
+      "group": "Marketing",
+      "how": "Planned next: spending caps and approval gates for paid campaigns, judged on collected revenue.",
+      "name": "Paid campaign safety",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Ask your shop a question and get an answer from your own numbers — being proven on the live demo.",
+      "group": "Assistant",
+      "how": "Ask about profit, khata or stock; answers come from shop records. Live answer quality is in testing.",
+      "name": "Owner assistant",
+      "status": "testing",
+      "tier": "Pro",
+      "detail": "The merchant assistant is built to answer supported questions about profit, khata and stock from shop records. Live answer quality is in testing; the separate C control workspace and customer shopping guide are planned."
+    },
+    {
+      "benefit": "Shop alerts gathered in one place, each with the record behind it.",
+      "group": "Assistant",
+      "how": "Alerts (such as low stock and overdue payments) gather in one list; open an alert to see the record behind it and act.",
+      "name": "Attention Center",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "The system drafts work for the day and queues it for your approval — one queue, your decision.",
+      "group": "Assistant",
+      "how": "Drafts wait in one queue for the owner's approval. In the tested workflow, an unapproved draft could not execute; approved actions are audit-logged. The agent drafts; the owner decides.",
+      "name": "Agent drafts, owner approvals",
+      "status": "live",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Helpful suggestions at the counter and online — from your real stock and margins.",
+      "group": "Assistant",
+      "how": "Planned next: basket suggestions grounded in what the customer is buying and what you actually hold. The owner sets the rules; nothing pushes itself.",
+      "name": "AI salesman & basket suggestions",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Know your season before it starts: what sells, when, and what to stock.",
+      "group": "Assistant",
+      "how": "Planned next: seasonality from your own sales history, market signals labelled with their source, and stocking suggestions you can question.",
+      "name": "Market & seasonality intelligence",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "A short morning briefing that gets sharper as it learns your shop.",
+      "group": "Assistant",
+      "how": "Planned next: decision briefings and alerts that remember what worked, always showing the numbers behind the advice.",
+      "name": "Decision briefings that learn",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Your private control room for the assistant: what it remembers, what it plans, what you approved, and what actually happened.",
+      "group": "Assistant",
+      "how": "Planned next: a private workspace where you control the merchant assistant's longer-running work — memory you can inspect and correct, scheduled and event-triggered work, and input by voice, image or document. Its tools stay scoped to your shop, sensitive actions always require your approval, and every finished job leaves a verified outcome with a receipt you can check. If something fails it recovers visibly instead of failing silently, and pause and budget controls let you stop or cap the work at any time. This is planned — the assistant itself is in testing today (its live answers are being proven on the demo); it does not yet run this control workspace.",
+      "name": "Private C control workspace & receipts",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "One switch pauses all automated activity; limits keep every action inside bounds you set.",
+      "group": "Platform",
+      "how": "Planned next: a shop-wide pause, cancellation and execution limits so automation can always be stopped instantly by the owner.",
+      "name": "Shop-wide pause & safety limits",
+      "status": "next",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Billing, stock, khata, closing and settings on your phone, same login as your PC.",
+      "group": "Platform",
+      "how": "Built and tested; the final phone test with pilot shops is the next step before it is relied on at a real counter.",
+      "name": "Shopkeeper phone app",
+      "status": "testing",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Your shop sees only its own products, sales and khata.",
+      "group": "Platform",
+      "how": "Every record is scoped to your shop; staff roles and audit logs keep changes accountable.",
+      "name": "Separate data per shop",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Cashiers bill; only the owner closes the day, approves capital and changes prices.",
+      "group": "Platform",
+      "how": "Set each person's role once; the system enforces it on the server, not just on screen.",
+      "name": "Staff roles & permissions",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Your shop records export in one file — products, sales, customers and journal entries, khata included. Very large sections are capped at 10,000 rows and flagged if trimmed.",
+      "group": "Platform",
+      "how": "Owners can request an export of supported shop records from the System settings.",
+      "name": "Your data, exportable",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Shop language and currency settings follow your shop — Urdu or English where supported.",
+      "group": "Platform",
+      "how": "Set supported language and currency preferences in the System. Available labels and formats depend on the workspace.",
+      "name": "Urdu / English, per shop settings",
+      "status": "live",
+      "tier": "Basic"
+    },
+    {
+      "benefit": "Customers order from the table by QR; each kitchen station sees only its own work.",
+      "group": "Platform",
+      "how": "In testing for food businesses alongside the retail core.",
+      "name": "Food shops: QR menu + kitchen stations",
+      "status": "testing",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "One owner, several shops — stock, money and people in one view.",
+      "group": "Platform",
+      "how": "Longer-term vision: being designed on the same one-record core. No date is promised.",
+      "name": "Multi-shop workspace",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "A future connection between shops and wholesalers — order, confirm and settle inside Counterrow, with each business keeping control of its own books.",
+      "group": "Platform",
+      "how": "Longer-term vision, built after the single-shop loop is proven with pilot shops — not available today. The direction: businesses connect by permission (a business QR ID the other side accepts), each wholesaler shares a private catalogue only with connected retailers, with minimum quantities and negotiated price lists per retailer. Orders and invoices would flow app-to-app: the retailer's purchase becomes the wholesaler's sale in one shared record, and product photos, descriptions and barcodes can be reused only through authorized reuse granted by the owning business. On arrival, the retailer receives and inspects goods before anything posts as sellable stock. Each business keeps its own independent ledger, and returns and credit notes reconcile on both sides. 'One shared record' means the shared order and invoice history both sides agreed to — never open access: every business keeps full control of its private costs, quantities, prices, customers and books.",
+      "name": "B2B supplier–retailer network",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Opt-in AI shopping help for customers — grounded in your real products and prices.",
+      "group": "Platform",
+      "how": "Longer-term vision: an opt-in experimental workspace where new shopping ideas — grounded shopping assistance, the original-image Look Builder, Style Report, fidelity-gated try-on and tablet/mirror display — are tried only with pilot shops that choose to join, and only with real product photos, prices and stock. Each stage stays future/discovery work until its own gates are passed.",
+      "name": "Counterrow Labs — opt-in experiments",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Customers ask; the assistant answers only from your real products, prices and stock.",
+      "group": "Platform",
+      "how": "Longer-term vision (Counterrow Labs): a customer-facing shopping guide, separate from the merchant assistant — customers ask, and it answers only from your real products, prices and stock, with budgets and availability from the live record. Never invented products or prices. Future/discovery work until its gates are passed.",
+      "name": "Grounded shopping assistant",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "A whole look assembled from your original product photos — nothing AI-invented.",
+      "group": "Platform",
+      "how": "Longer-term vision (Counterrow Labs): customers build a complete look from real items you stock, priced from the same record.",
+      "name": "Look Builder",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Personal suggestions with reasons, drawn only from what your shop holds.",
+      "group": "Platform",
+      "how": "Longer-term vision (Counterrow Labs): a short style report per customer, every suggestion explained and tied to real stock.",
+      "name": "Style Report",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "See it on you before you buy — only when the result is faithful to the real garment.",
+      "group": "Platform",
+      "how": "Longer-term vision (Counterrow Labs): experimental try-on that ships only if it passes fidelity checks against the original product; otherwise it stays off.",
+      "name": "Virtual try-on (fidelity-gated)",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "An in-shop display that shows sizes, colours and alternatives from live stock.",
+      "group": "Platform",
+      "how": "Longer-term vision (Counterrow Labs): a display mode for a tablet or mirror in the shop, fed by the same stock count.",
+      "name": "Smart mirror & tablet display",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Colours understood from your product photos — for finding stock, showing alternatives and seeing which colours actually sell.",
+      "group": "Platform",
+      "how": "Longer-term vision, in discovery: detect a product's colours from its photos so customers can filter by the colour they want — and beyond filters: search your stock by a photo's colour (image-to-stock search, proposed), handle multicolour fabrics as several colours rather than one, offer similar-colour options when a colour is out of stock, and support the WhatsApp-image workflows shops already use where they are supported. Detection would be calibrated per shop with manual correction, and colour-level analysis would show which colours move and which sit. Accuracy will be tested and published before it is ever relied on, and no screen can promise perfect physical-colour reproduction — fabric in hand always wins.",
+      "name": "Colour intelligence from photos",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Sell where customers already are, from the same stock count as your counter.",
+      "group": "Platform",
+      "how": "Longer-term vision: marketplace orders would draw on the same stock, so the last piece can never be promised twice.",
+      "name": "Marketplace selling",
+      "status": "vision",
+      "tier": "Pro"
+    },
+    {
+      "benefit": "Tax-compliant e-invoices inside the same ledger — a market pack, starting with Pakistan's FBR.",
+      "group": "Platform",
+      "how": "Planned next as a country market pack inside the same ledger. No compliance is claimed until it is shipped and verified.",
+      "name": "FBR e-invoicing (Pakistan)",
+      "status": "next",
+      "tier": "Pro"
+    }
+  ],
+  "generated": "2026-12-11",
+  "groups": [
+    "Sell",
+    "Stock",
+    "Khata & credit",
+    "Money & accounts",
+    "Online store",
+    "Marketing",
+    "Assistant",
+    "Platform"
+  ],
+  "note": "Counterrow feature manifest, in three buckets. Built (status live = Live now): running in the cloud demo and verified — 38. Building now (status testing = In testing): built, being proven — 12. Planned (status next = Planned next, 29; status vision = Vision, 10): the plan in order — 39 total; Planned next is not yet built and not claimed as in active build unless an entry says so with evidence; Vision is longer-term direction, no dates. 89 total = 38 + 12 + 39. Availability can vary by plan and workspace."
+}
