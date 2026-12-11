@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Counterrow Features — One operating system for your entire retail business</title>
-<meta name="description" content="Every Counterrow feature in one directory: sell, stock, khata, money, online store, marketing and assistant — with honest statuses: live now, in testing, or longer-term vision.">
+<meta name="description" content="Every Counterrow feature in one directory: sell, stock, khata, money, online store, marketing and assistant — with honest statuses: live now, in testing, building next, or longer-term vision.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
 <style>
   :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#5b6b72;--line:#e3ddd0;--amber:#92400e;--amberbg:#fef3c7;--greenbg:#e6f4ea;--green:#137333;--bluebg:#e8eef7;--blue:#2b4c7e}
@@ -42,6 +42,7 @@
   .badge.live{background:var(--greenbg);color:var(--green)}
   .badge.testing{background:var(--amberbg);color:var(--amber)}
   .badge.vision{background:var(--bluebg);color:var(--blue)}
+  .badge.next{background:#e8eef7;color:#2b4c7e}
   .badge.tier{background:#f1ece0;color:var(--muted)}
   .empty{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;font-family:Helvetica,Arial,sans-serif;color:var(--muted);margin:18px 0}
   .cta{display:inline-block;margin-top:22px;background:var(--teal);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:15px}
@@ -70,7 +71,7 @@
   <div class="hero">
     <h1>Everything your shop does, <em>in one place.</em></h1>
     <p>Counterrow connects the whole life of a sale — source, stock, sell, collect, understand, grow — in one connected record. One product, one customer, one transaction history: bill at the counter and stock, khata, profit and your website move together.</p>
-    <div class="honesty"><b>Honest statuses, always.</b> <b>Live now</b> means the feature is running in our cloud demo and verified. <b>In testing</b> means it is built and being proven before pilot shops rely on it. <b>Vision</b> means longer-term direction — no dates, no guarantees. Counterrow is pre-pilot: we have no paying customers yet, and we say so plainly. Pilot shops get the full product free for 30 days.</div>
+    <div class="honesty"><b>Honest statuses, always.</b> <b>Live now</b> means the feature is running in our cloud demo and verified. <b>In testing</b> means it is built and being proven before pilot shops rely on it. <b>Building next</b> is committed work, in order — what our team is building now. <b>Vision</b> means longer-term direction — no dates, no guarantees. Counterrow is pre-pilot: we have no paying customers yet, and we say so plainly. Pilot shops get the full product free for 30 days.</div>
   </div>
 
   <div class="tools">
@@ -94,7 +95,7 @@
 </div>
 <script>
 (function(){
-  var STATUS = {live:{label:"Live now", cls:"live"}, testing:{label:"In testing", cls:"testing"}, vision:{label:"Vision", cls:"vision"}};
+  var STATUS = {live:{label:"Live now", cls:"live"}, testing:{label:"In testing", cls:"testing"}, next:{label:"Building next", cls:"next"}, vision:{label:"Vision", cls:"vision"}};
   var state = {q:"", status:"all", group:"all"};
   var data = null;
   function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
