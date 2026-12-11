@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pilot Program — 30 Days Free — Counterrow</title>
 <meta name="description" content="Join Counterrow as a pilot shop: 30 days free, no card, we set it up with you. One system for billing, stock, credit and your own website.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pilot Program — 30 Days Free — Counterrow">
 <meta property="og:description" content="Join Counterrow as a pilot shop: 30 days free, no card, we set it up with you. One system for billing, stock, credit and your own website.">
@@ -37,7 +37,7 @@
   h2{font-size:27px;margin-bottom:8px}
   .sub{color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:15px;margin-bottom:22px;max-width:760px}
   .sub a{color:var(--teal)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
   .card h3{font-size:17px;margin-bottom:6px;font-family:Helvetica,Arial,sans-serif}
   .card p{font-size:14.5px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
@@ -49,31 +49,43 @@
   .cta.ghost{background:transparent;color:var(--teal);border:1px solid var(--teal);margin-left:10px}
   .cta.ghost:hover{background:#e6f2f0}
   @media(max-width:640px){.hero h1{font-size:32px}.cta{display:block;text-align:center;padding:14px 20px}.cta.ghost{margin-left:0;margin-top:10px}.nav{flex-wrap:wrap;gap:12px}.nav a{padding:6px 2px}}
+
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:50}
+  .skip:focus{left:0}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}
+  .navrow{display:flex;align-items:center;gap:16px;padding:10px 0 0}
+  .menu-btn{display:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:15px;cursor:pointer;min-height:44px}
+  .nav a{min-height:44px;display:inline-flex;align-items:center;padding:10px 12px;border-radius:8px}
+  @media(max-width:760px){.menu-btn{display:inline-flex;align-items:center}.nav{display:none;width:100%;flex-direction:column}.nav.open{display:flex}.nav a{width:100%}.navrow{flex-wrap:wrap}}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <div class="wrap">
   <header>
     <div class="logo">Counterrow</div>
-    <div class="tag">One connected ecosystem for commerce</div>
+    <div class="tag">One system from wholesale to checkout</div>
   </header>
-  <nav class="nav">
-    <a href="index.html">Home</a>
-    <a href="features.html">Features</a>
-    <a href="whats-new.html">What's New</a>
-    <a href="roadmap.html">Roadmap</a>
-    <a href="pilot.html">Pilot Program</a>
-    <a href="https://app.counterrow.com" target="_blank" rel="noopener">Dashboard Demo</a>
-    <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Demo Shop</a>
-    <a href="https://wa.me/923008653797" target="_blank" rel="noopener">Contact</a>
-  </nav>
+  <div class="navrow">
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+    <nav class="nav" id="main-nav" aria-label="Main">
+      <a href="index.html#inside-system">Product</a>
+      <a href="features.html">Features</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="index.html#investors">Investors</a>
+      <a href="whats-new.html">What's New</a>
+      <a href="pilot.html" class="on">Pilot Program</a>
+    </nav>
+  </div>
+  <main id="main">
 
   <div class="hero">
     <h1>Pilot program — <em>30 days free.</em></h1>
     <p>Try Counterrow in your own shop for 30 days — full product, no card, and we set it up with you. Here is exactly what you get, what you need to do, and what it costs after the trial.</p>
     <a class="cta" href="https://wa.me/923008653797" target="_blank" rel="noopener">Start your pilot — chat on WhatsApp</a>
-    <a class="cta ghost" href="https://app.counterrow.com" target="_blank" rel="noopener">See the dashboard demo first</a>
-    <a class="cta ghost" href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">See a demo shop</a>
+    <a class="cta ghost" href="https://app.counterrow.com" target="_blank" rel="noopener">Explore Counterrow System first</a>
+    <a class="cta ghost" href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Explore the customer storefront demo</a>
   </div>
 
   <section>
@@ -115,9 +127,22 @@
     <p class="sub" style="margin-top:18px"><i>— Maaz Sultan, founder of Counterrow (Sundus Cloth Center, Kabirwala, Pakistan)</i></p>
   </section>
 
+  </main>
   <footer>
-    Counterrow · Founded by Maaz Sultan · A global commerce ecosystem — first market Pakistan, built for retailers, their customers, and the suppliers behind them, worldwide.
+    <nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">
+      <a href="features.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Features</a>
+      <a href="whats-new.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">What's New</a>
+      <a href="roadmap.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Roadmap</a>
+      <a href="pilot.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Pilot Program</a>
+      <a href="https://app.counterrow.com" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Counterrow System</a>
+      <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Customer storefront demo</a>
+      <a href="https://wa.me/923008653797" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Contact</a>
+    </nav>
+    Counterrow Website · Founded by Maaz Sultan · A global commerce ecosystem — first market Pakistan, built for retailers, their customers, and the suppliers behind them, worldwide. Counterrow is pre-pilot: no paying customers yet.
   </footer>
 </div>
+<script>
+(function(){var b=document.getElementById('menu-btn'),n=document.getElementById('main-nav');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}})();
+</script>
 </body>
 </html>

@@ -4,83 +4,141 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Counterrow Features — One connected ecosystem for the future of commerce</title>
-<meta name="description" content="Every Counterrow feature in one directory: sell, stock, khata, money, online store, marketing and assistant — with honest statuses: live now, in testing, building next, or longer-term vision.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Every Counterrow feature in one directory: sell, stock, khata, money, online store, marketing and assistant — with honest statuses: live now, in testing, planned next, or longer-term vision.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
 <style>
-  :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#5b6b72;--line:#e3ddd0;--amber:#92400e;--amberbg:#fef3c7;--greenbg:#e6f4ea;--green:#137333;--bluebg:#e8eef7;--blue:#2b4c7e}
+  :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#5b6b72;--line:#e3ddd0;--amber:#92400e;--amberbg:#fef3c7;--greenbg:#e6f4ea;--green:#137333;--bluebg:#e8eef7;--blue:#2b4c7e;--nextbg:#eef2f0;--next:#3f5a52}
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:Georgia,'Times New Roman',serif;background:var(--sand);color:var(--ink);line-height:1.55}
+  body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--sand);color:var(--ink);line-height:1.55}
   .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
-  header{padding:26px 0 8px;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-size:22px;font-weight:bold;letter-spacing:.4px}.logo span{color:var(--teal)}
-  .tag{font-size:13px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
-  .nav{display:flex;gap:20px;padding:12px 0 0;font-family:Helvetica,Arial,sans-serif;font-size:14px;flex-wrap:wrap}
-  .nav a{color:var(--teal);text-decoration:none}.nav a:hover{text-decoration:underline}
-  .nav a.on{font-weight:bold;color:var(--teal2)}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--teal);color:#fff;padding:10px 18px;border-radius:0 0 8px 0;z-index:20;text-decoration:none;font-size:14px}
+  .skip:focus{left:0}
+  :focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  header{padding:26px 0 8px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .logo{font-size:22px;font-weight:700;letter-spacing:.4px}.logo span{color:var(--teal)}
+  .tag{font-size:13px;color:var(--muted)}
+  .nav{display:flex;gap:20px;padding:12px 0 0;font-size:14px;flex-wrap:wrap}
+  .nav a{color:var(--teal);text-decoration:none;padding:4px 2px}.nav a:hover{text-decoration:underline}
+  .nav a.on{font-weight:700;color:var(--teal2)}
   .hero{padding:44px 0 26px}
-  .hero h1{font-size:40px;line-height:1.15;max-width:820px}
+  .hero h1{font-size:40px;line-height:1.15;max-width:820px;font-weight:700}
   .hero h1 em{color:var(--teal);font-style:normal}
-  .hero p{margin-top:16px;font-size:17px;color:var(--muted);max-width:780px;font-family:Helvetica,Arial,sans-serif}
-  .honesty{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:16px 18px;margin:22px 0;font-family:Helvetica,Arial,sans-serif;font-size:14.5px;color:var(--muted)}
+  .hero p{margin-top:16px;font-size:17px;color:var(--muted);max-width:780px}
+  .honesty{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:16px 18px;margin:22px 0;font-size:14.5px;color:var(--muted)}
   .honesty b{color:var(--ink)}
+  .honesty .counts{margin-top:10px;font-weight:600;color:var(--ink)}
   .tools{position:sticky;top:0;background:var(--sand);padding:14px 0;z-index:5;border-bottom:1px solid var(--line)}
-  .search{width:100%;padding:13px 16px;font-size:16px;border:1px solid var(--line);border-radius:10px;background:#fff;font-family:Helvetica,Arial,sans-serif;color:var(--ink)}
+  .searchrow{display:flex;gap:10px;align-items:stretch}
+  .search{flex:1;min-width:0;padding:13px 16px;font-size:16px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-family:inherit}
   .search:focus{outline:2px solid var(--teal)}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;font-family:Helvetica,Arial,sans-serif}
-  .chip{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 14px;font-size:13.5px;cursor:pointer;min-height:38px}
-  .chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
-  .count{font-family:Helvetica,Arial,sans-serif;font-size:13.5px;color:var(--muted);margin:16px 0 4px}
+  .search:disabled{background:#efe9db;color:var(--muted)}
+  .clearbtn{border:1px solid var(--line);background:#fff;color:var(--teal2);border-radius:10px;padding:0 16px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;min-height:44px}
+  .clearbtn:hover{border-color:var(--teal)}
+  .clearbtn:disabled{opacity:.5;cursor:default}
+  .chiplabel{font-size:12.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 14px;font-size:13.5px;cursor:pointer;min-height:38px;font-family:inherit}
+  .chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+  .chip:disabled{opacity:.5;cursor:default}
+  .toolrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+  .expandbtn{border:1px solid var(--line);background:#fff;color:var(--teal2);border-radius:999px;padding:7px 14px;font-size:13.5px;cursor:pointer;min-height:38px;font-family:inherit}
+  .expandbtn[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+  .expandbtn:disabled{opacity:.5;cursor:default}
+  .count{font-size:13.5px;color:var(--muted);margin:16px 0 4px}
+  .statebox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;color:var(--muted);margin:18px 0;font-size:15px}
+  .statebox .retry{margin-top:12px;border:1px solid var(--teal);background:var(--teal);color:#fff;border-radius:8px;padding:10px 20px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;min-height:44px}
+  .statebox .retry:hover{background:var(--teal2)}
   section{padding:26px 0 6px}
   h2{font-size:25px;margin-bottom:6px}
-  .sub{color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:15px;margin-bottom:18px;max-width:760px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
-  .card h3{font-size:17px;margin-bottom:6px;font-family:Helvetica,Arial,sans-serif}
-  .card p{font-size:14.5px;color:var(--muted);font-family:Helvetica,Arial,sans-serif;margin-bottom:8px}
-  .card .how{font-size:13.5px;border-top:1px dashed var(--line);padding-top:8px}
-  .badge{display:inline-block;font-family:Helvetica,Arial,sans-serif;font-size:11.5px;font-weight:bold;border-radius:999px;padding:3px 10px;margin:0 6px 8px 0}
+  .sub{color:var(--muted);font-size:15px;margin-bottom:18px;max-width:760px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column}
+  .card h3{font-size:17px;margin-bottom:6px}
+  .card p{font-size:14.5px;color:var(--muted);margin-bottom:8px}
+  .card .how{font-size:13.5px;border-top:1px dashed var(--line);padding-top:8px;margin-top:4px}
+  .detailbtn{margin-top:auto;align-self:flex-start;border:none;background:none;color:var(--teal);font-size:14px;font-weight:600;cursor:pointer;padding:8px 2px;font-family:inherit;min-height:38px}
+  .detailbtn:hover{text-decoration:underline}
+  .badge{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 10px;margin:0 6px 8px 0}
   .badge.live{background:var(--greenbg);color:var(--green)}
   .badge.testing{background:var(--amberbg);color:var(--amber)}
   .badge.vision{background:var(--bluebg);color:var(--blue)}
-  .badge.next{background:#e8eef7;color:#2b4c7e}
+  .badge.next{background:var(--nextbg);color:var(--next)}
   .badge.tier{background:#f1ece0;color:var(--muted)}
-  .empty{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;font-family:Helvetica,Arial,sans-serif;color:var(--muted);margin:18px 0}
-  .cta{display:inline-block;margin-top:22px;background:var(--teal);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:15px}
+  .cta{display:inline-block;margin-top:22px;background:var(--teal);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-size:15px}
   .cta:hover{background:var(--teal2)}
-  footer{padding:30px 0 46px;color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:13.5px;border-top:1px solid var(--line);margin-top:22px}
-  @media(max-width:640px){.hero h1{font-size:30px}.nav{gap:12px}.nav a{padding:6px 2px}.grid{grid-template-columns:1fr}.cta{display:block;text-align:center;padding:14px 20px}}
+  footer{padding:30px 0 46px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);margin-top:22px}
+  @media(max-width:640px){
+    .hero h1{font-size:30px}
+    .nav{gap:12px}
+    .nav a{padding:6px 2px}
+    .cta{display:block;text-align:center;padding:14px 20px}
+    .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+    .chip{flex:0 0 auto}
+    .searchrow{flex-direction:column}
+    .clearbtn{min-height:44px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+
+  .navrow{display:flex;align-items:center;gap:16px;padding:10px 0 0}
+  .menu-btn{display:none;background:var(--card,#fff);border:1px solid var(--line,#e3ddd0);border-radius:8px;padding:10px 14px;font-size:15px;cursor:pointer;min-height:44px}
+  .nav a{min-height:44px;display:inline-flex;align-items:center;padding:10px 12px;border-radius:8px}
+  @media(max-width:760px){.menu-btn{display:inline-flex;align-items:center}.nav{display:none;width:100%;flex-direction:column}.nav.open{display:flex}.nav a{width:100%}.navrow{flex-wrap:wrap}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to feature directory</a>
 <div class="wrap">
   <header>
-    <div class="logo">Counterrow</div>
-    <div class="tag">One connected ecosystem for commerce</div>
+    <div class="logo">Counter<span>row</span></div>
+    <div class="tag">One system from wholesale to checkout</div>
   </header>
-  <nav class="nav">
-    <a href="index.html">Home</a>
-    <a href="features.html" class="on">Features</a>
-    <a href="whats-new.html">What's New</a>
-    <a href="roadmap.html">Roadmap</a>
-    <a href="pilot.html">Pilot Program</a>
-    <a href="https://app.counterrow.com" target="_blank" rel="noopener">Dashboard Demo</a>
-    <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Demo Shop</a>
-    <a href="https://wa.me/923008653797" target="_blank" rel="noopener">Contact</a>
-  </nav>
+  <div class="navrow">
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+    <nav class="nav" id="main-nav" aria-label="Main">
+      <a href="index.html#inside-system">Product</a>
+      <a href="features.html" class="on" aria-current="page">Features</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="index.html#investors">Investors</a>
+      <a href="whats-new.html">What's New</a>
+      <a href="pilot.html">Pilot Program</a>
+    </nav>
+  </div>
 
+  <main id="main">
   <div class="hero">
     <h1>One ecosystem. <em>Every capability, honestly labelled.</em></h1>
-    <p>Counterrow connects the whole life of a sale — source, stock, sell, collect, understand, grow — in one connected record, across the three sides of commerce: the retailer running the shop, the customer buying from it, and the wholesalers and manufacturers supplying it. One product, one customer, one transaction history: bill at the counter and stock, khata, profit and your website move together.</p>
-    <div class="honesty"><b>Honest statuses, always.</b> <b>Live now</b> means the feature is running in our cloud demo and verified. <b>In testing</b> means it is built and being proven before pilot shops rely on it. <b>Building next</b> is committed work, in order — what our team is building now. <b>Vision</b> means longer-term direction — no dates, no guarantees. Counterrow is pre-pilot: we have no paying customers yet, and we say so plainly. Pilot shops get the full product free for 30 days.</div>
+    <p>Counterrow brings the whole life of a sale — source, stock, sell, collect, understand, grow — into one connected record for the retailer running the shop and the customers buying from it: bill at the counter and stock, khata, profit and your website move together. Connecting the wholesalers and manufacturers who supply the shop into that same record is the longer-term direction — you will find it below, labelled Vision, not claimed as available today.</p>
+    <div class="honesty"><b>Honest statuses, always.</b> <b>Live now</b> means the feature is running in our cloud demo and verified. <b>In testing</b> means it is built and being proven before pilot shops rely on it. <b>Planned next</b> means work planned in order — not yet built, and never presented as already under way until it truly is. <b>Vision</b> means longer-term direction — no dates, no guarantees. Counterrow is pre-pilot: we have no paying customers yet, and we say so plainly. Pilot shops get the full product free for 30 days.
+      <p class="counts" id="counts">89 features: 46 Live now · 5 In testing · 28 Planned next · 10 Vision.</p>
+    </div>
   </div>
 
   <div class="tools">
-    <input class="search" id="q" type="search" placeholder="Search features — try “khata”, “bank”, “website”, “qist”…" aria-label="Search features">
-    <div class="chips" id="status-chips"></div>
-    <div class="chips" id="group-chips"></div>
+    <div class="searchrow">
+      <input class="search" id="q" type="search" placeholder="Search features — try “khata”, “bank”, “website”, “qist”…" aria-label="Search features" disabled>
+      <button class="clearbtn" id="clear" type="button" disabled>Clear filters</button>
+    </div>
+    <p class="chiplabel" id="status-label">Status</p>
+    <div class="chips" id="status-chips" role="group" aria-labelledby="status-label"></div>
+    <p class="chiplabel" id="group-label">Job</p>
+    <div class="chips" id="group-chips" role="group" aria-labelledby="group-label"></div>
+    <div class="toolrow">
+      <button class="expandbtn" id="expandall" type="button" aria-pressed="false" disabled>Expand all details</button>
+    </div>
   </div>
-  <p class="count" id="count"></p>
-  <div class="empty" id="empty">No feature matches that search yet. Try a shorter word — or <a href="roadmap.html">see what's coming next</a>.</div>
+
+  <p class="count" id="count" role="status" aria-live="polite">Loading features…</p>
+  <div class="statebox" id="loading">Loading the feature directory…</div>
+  <div class="statebox" id="error" hidden>
+    <p><b>The feature directory could not load.</b> Check your connection and try again.</p>
+    <button class="retry" id="retry" type="button">Try again</button>
+  </div>
+  <div class="statebox" id="empty" hidden>
+    <p>No feature matches that search and filter combination. Try a shorter word, clear the filters — or <a href="roadmap.html">see what's coming next</a>.</p>
+    <button class="retry" id="empty-clear" type="button">Clear search and filters</button>
+  </div>
   <div id="directory"></div>
 
   <section>
@@ -88,60 +146,232 @@
     <p class="sub">Pilot shops get every feature above for 30 days free — full product, no card, setup done with you. After the pilot: Basic Rs 5,499/month (~$20) or Pro Rs 7,999/month (~$28), hosting included.</p>
     <a class="cta" href="pilot.html">Start your free 30-day pilot</a>
   </section>
+  </main>
 
   <footer>
-    Counterrow · Founded by Maaz Sultan · A global commerce ecosystem — first market Pakistan, built for retailers, their customers, and the suppliers behind them, worldwide.
+    <nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">
+      <a href="features.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Features</a>
+      <a href="whats-new.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">What's New</a>
+      <a href="roadmap.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Roadmap</a>
+      <a href="pilot.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Pilot Program</a>
+      <a href="https://app.counterrow.com" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Counterrow System</a>
+      <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Customer storefront demo</a>
+      <a href="https://wa.me/923008653797" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Contact</a>
+    </nav>
+    Counterrow Website · Founded by Maaz Sultan · A global commerce ecosystem — first market Pakistan, built for retailers, their customers, and the suppliers behind them, worldwide. Counterrow is pre-pilot: no paying customers yet.
   </footer>
 </div>
 <script>
 (function(){
-  var STATUS = {live:{label:"Live now", cls:"live"}, testing:{label:"In testing", cls:"testing"}, next:{label:"Building next", cls:"next"}, vision:{label:"Vision", cls:"vision"}};
+  "use strict";
+  var STATUS = {
+    live:{label:"Live now", cls:"live"},
+    testing:{label:"In testing", cls:"testing"},
+    next:{label:"Planned next", cls:"next"},
+    vision:{label:"Vision", cls:"vision"}
+  };
   var state = {q:"", status:"all", group:"all"};
   var data = null;
+  var expanded = {};   // feature name -> true when its details are open
+  var expandAll = false;
+
+  var qInput = document.getElementById("q");
+  var clearBtn = document.getElementById("clear");
+  var expandBtn = document.getElementById("expandall");
+  var countEl = document.getElementById("count");
+  var loadingEl = document.getElementById("loading");
+  var errorEl = document.getElementById("error");
+  var emptyEl = document.getElementById("empty");
+  var dirEl = document.getElementById("directory");
+  var statusChipsEl = document.getElementById("status-chips");
+  var groupChipsEl = document.getElementById("group-chips");
+
   function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
-  function chip(label, active, fn){ var b=el("button","chip"+(active?" on":""),label); b.type="button"; b.addEventListener("click",fn); return b; }
-  function renderChips(){
-    var sc=document.getElementById("status-chips"); sc.innerHTML="";
-    sc.appendChild(chip("All statuses", state.status==="all", function(){state.status="all";render();}));
-    Object.keys(STATUS).forEach(function(k){ sc.appendChild(chip(STATUS[k].label, state.status===k, function(){state.status=k;render();})); });
-    var gc=document.getElementById("group-chips"); gc.innerHTML="";
-    gc.appendChild(chip("All jobs", state.group==="all", function(){state.group="all";render();}));
-    data.groups.forEach(function(g){ gc.appendChild(chip(g, state.group===g, function(){state.group=g;render();})); });
+
+  /* ---------- deep links ---------- */
+  function readHash(){
+    var h = window.location.hash.replace(/^#/, "");
+    var p = new URLSearchParams(h);
+    state.q = (p.get("q") || "").trim().toLowerCase();
+    var s = p.get("status");
+    state.status = (s && STATUS[s]) ? s : "all";
+    state.group = p.get("group") || "all";
+    if(data && state.group!=="all" && data.groups.indexOf(state.group)===-1) state.group="all";
+    qInput.value = state.q;
   }
+  function writeHash(){
+    var p = new URLSearchParams();
+    if(state.q) p.set("q", state.q);
+    if(state.status!=="all") p.set("status", state.status);
+    if(state.group!=="all") p.set("group", state.group);
+    var h = p.toString();
+    var url = window.location.pathname + window.location.search + (h ? "#"+h : "");
+    history.replaceState(null, "", url);
+  }
+
+  /* ---------- filter chips (built once; pressed state updated in place so focus is preserved) ---------- */
+  function buildChips(){
+    statusChipsEl.innerHTML = "";
+    groupChipsEl.innerHTML = "";
+    var counts = {all:data.features.length};
+    data.features.forEach(function(f){ counts[f.status]=(counts[f.status]||0)+1; });
+    var sAll = el("button","chip","All statuses · "+counts.all);
+    sAll.type="button"; sAll.dataset.kind="status"; sAll.dataset.value="all";
+    statusChipsEl.appendChild(sAll);
+    Object.keys(STATUS).forEach(function(k){
+      var b = el("button","chip",STATUS[k].label+" · "+(counts[k]||0));
+      b.type="button"; b.dataset.kind="status"; b.dataset.value=k;
+      statusChipsEl.appendChild(b);
+    });
+    var gAll = el("button","chip","All jobs");
+    gAll.type="button"; gAll.dataset.kind="group"; gAll.dataset.value="all";
+    groupChipsEl.appendChild(gAll);
+    data.groups.forEach(function(g){
+      var b = el("button","chip",g);
+      b.type="button"; b.dataset.kind="group"; b.dataset.value=g;
+      groupChipsEl.appendChild(b);
+    });
+    [statusChipsEl, groupChipsEl].forEach(function(box){
+      box.addEventListener("click", function(e){
+        var b = e.target.closest("button.chip");
+        if(!b || !data) return;
+        if(b.dataset.kind==="status") state.status = b.dataset.value;
+        else state.group = b.dataset.value;
+        writeHash();
+        render();
+      });
+    });
+  }
+  function syncChips(){
+    statusChipsEl.querySelectorAll("button.chip").forEach(function(b){
+      b.setAttribute("aria-pressed", state.status===b.dataset.value ? "true" : "false");
+    });
+    groupChipsEl.querySelectorAll("button.chip").forEach(function(b){
+      b.setAttribute("aria-pressed", state.group===b.dataset.value ? "true" : "false");
+    });
+  }
+
+  /* ---------- rendering ---------- */
   function matches(f){
     if(state.status!=="all" && f.status!==state.status) return false;
     if(state.group!=="all" && f.group!==state.group) return false;
-    if(state.q){ var hay=(f.name+" "+f.benefit+" "+f.how+" "+f.group).toLowerCase(); if(hay.indexOf(state.q)===-1) return false; }
+    if(state.q){
+      var hay = (f.name+" "+f.benefit+" "+f.how+" "+f.group+" "+STATUS[f.status].label).toLowerCase();
+      if(hay.indexOf(state.q)===-1) return false;
+    }
     return true;
   }
-  function render(){
-    renderChips();
-    var dir=document.getElementById("directory"); dir.innerHTML="";
-    var shown=0;
-    data.groups.forEach(function(g){
-      var items=data.features.filter(function(f){return f.group===g && matches(f);});
-      if(!items.length) return;
-      shown+=items.length;
-      var sec=el("section"); sec.appendChild(el("h2",null,g));
-      var grid=el("div","grid");
-      items.forEach(function(f){
-        var c=el("div","card");
-        var b1=el("span","badge "+STATUS[f.status].cls, STATUS[f.status].label); c.appendChild(b1);
-        c.appendChild(el("span","badge tier", f.tier==="Basic"?"Basic & Pro":"Pro"));
-        c.appendChild(el("h3",null,f.name));
-        c.appendChild(el("p",null,f.benefit));
-        c.appendChild(el("p","how",f.how));
-        grid.appendChild(c);
-      });
-      sec.appendChild(grid); dir.appendChild(sec);
+  function card(f, idx){
+    var c = el("article","card");
+    var badges = el("div");
+    badges.appendChild(el("span","badge "+STATUS[f.status].cls, STATUS[f.status].label));
+    badges.appendChild(el("span","badge tier", f.tier==="Basic" ? "Basic & Pro" : "Pro"));
+    c.appendChild(badges);
+    c.appendChild(el("h3",null,f.name));
+    c.appendChild(el("p",null,f.benefit));
+    var howId = "how-"+idx;
+    var how = el("p","how",f.how); how.id = howId;
+    var open = expandAll || !!expanded[f.name];
+    how.hidden = !open;
+    var btn = el("button","detailbtn", open ? "Hide details" : "Show details");
+    btn.type = "button";
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.setAttribute("aria-controls", howId);
+    btn.addEventListener("click", function(){
+      var nowOpen = how.hidden;
+      how.hidden = !nowOpen;
+      btn.textContent = nowOpen ? "Hide details" : "Show details";
+      btn.setAttribute("aria-expanded", nowOpen ? "true" : "false");
+      if(nowOpen) expanded[f.name]=true; else delete expanded[f.name];
     });
-    document.getElementById("count").textContent = shown + " of " + data.features.length + " features shown";
-    document.getElementById("empty").style.display = shown? "none":"block";
+    c.appendChild(btn);
+    c.appendChild(how);
+    return c;
   }
-  document.getElementById("q").addEventListener("input", function(e){ state.q=e.target.value.trim().toLowerCase(); render(); });
-  fetch("features.json").then(function(r){return r.json();}).then(function(j){ data=j; render(); })
-  .catch(function(){ document.getElementById("count").textContent="The feature directory could not load. Please refresh."; });
+  function render(){
+    if(!data) return;
+    syncChips();
+    dirEl.innerHTML = "";
+    var shown = 0, idx = 0;
+    data.groups.forEach(function(g){
+      var items = data.features.filter(function(f){ return f.group===g && matches(f); });
+      if(!items.length) return;
+      shown += items.length;
+      var sec = el("section");
+      sec.setAttribute("aria-label", g);
+      sec.appendChild(el("h2",null,g));
+      var grid = el("div","grid");
+      items.forEach(function(f){ grid.appendChild(card(f, idx++)); });
+      sec.appendChild(grid);
+      dirEl.appendChild(sec);
+    });
+    var total = data.features.length;
+    var msg = "Showing " + shown + " of " + total + " features";
+    if(state.status!=="all") msg += " · status: " + STATUS[state.status].label;
+    if(state.group!=="all") msg += " · job: " + state.group;
+    if(state.q) msg += " · search: “" + state.q + "”";
+    countEl.textContent = msg;
+    emptyEl.hidden = shown !== 0;
+  }
+
+  /* ---------- controls ---------- */
+  function clearAll(){
+    state.q = ""; state.status = "all"; state.group = "all";
+    qInput.value = "";
+    writeHash();
+    render();
+  }
+  qInput.addEventListener("input", function(){
+    if(!data) return;
+    state.q = qInput.value.trim().toLowerCase();
+    writeHash();
+    render();
+  });
+  clearBtn.addEventListener("click", clearAll);
+  document.getElementById("empty-clear").addEventListener("click", clearAll);
+  expandBtn.addEventListener("click", function(){
+    expandAll = !expandAll;
+    expandBtn.setAttribute("aria-pressed", expandAll ? "true" : "false");
+    expandBtn.textContent = expandAll ? "Collapse all details" : "Expand all details";
+    render();
+  });
+  window.addEventListener("hashchange", function(){
+    if(!data) return;
+    readHash();
+    render();
+  });
+
+  /* ---------- loading ---------- */
+  function setControlsEnabled(on){
+    qInput.disabled = !on;
+    clearBtn.disabled = !on;
+    expandBtn.disabled = !on;
+  }
+  function load(){
+    loadingEl.hidden = false;
+    errorEl.hidden = true;
+    countEl.textContent = "Loading features…";
+    setControlsEnabled(false);
+    fetch("features.json")
+      .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+      .then(function(j){
+        data = j;
+        loadingEl.hidden = true;
+        setControlsEnabled(true);
+        buildChips();
+        readHash();
+        render();
+      })
+      .catch(function(){
+        loadingEl.hidden = true;
+        errorEl.hidden = false;
+        countEl.textContent = "The feature directory could not load.";
+      });
+  }
+  document.getElementById("retry").addEventListener("click", load);
+  load();
 })();
 </script>
+<script>(function(){var b=document.getElementById('menu-btn'),n=document.getElementById('main-nav');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}})();</script>
 </body>
 </html>
