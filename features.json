@@ -729,5 +729,5 @@
     "Assistant",
     "Platform"
   ],
-  "note": "Counterrow feature manifest. Statuses: Live now = running in the cloud demo and verified; In testing = built, being proven; Planned next = planned work in order — not yet built, and not claimed as in active build unless an entry says so with evidence; Vision = longer-term direction, no dates. Counts: 38 Live now, 12 In testing, 29 Planned next, 10 Vision (89 total). Availability can vary by plan and workspace."
+  "note": "Counterrow feature manifest, in three buckets. Built (status live = Live now): running in the cloud demo and verified — 38. Building now (status testing = In testing): built, being proven — 12. Planned (status next = Planned next, 29; status vision = Vision, 10): the plan in order — 39 total; Planned next is not yet built and not claimed as in active build unless an entry says so with evidence; Vision is longer-term direction, no dates. 89 total = 38 + 12 + 39. Availability can vary by plan and workspace."
 }

@@ -354,3 +354,25 @@ footer{margin-top:80px;background:var(--dark);color:#b9d2c6}
   *,*::before,*::after{transition:none!important;animation:none!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* Three-bucket framing (TASK CS) */
+.bucket-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.bucket-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:var(--r);padding:24px;box-shadow:var(--sh)}
+.bucket-card.building{border-top-color:var(--amber)}
+.bucket-card.planned{border-top-color:var(--blue)}
+.bucket-card h3{font-size:1.35rem;margin:8px 0 4px}
+.bucket-num{font-size:2.6rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.bucket-card.building .bucket-num{color:#b45309}
+.bucket-card.planned .bucket-num{color:var(--blue)}
+.bucket-card .bucket-num{color:var(--green)}
+.bucket-ex{list-style:none;margin:14px 0;padding:0;display:grid;gap:8px}
+.bucket-ex li{font-size:.95rem;color:var(--muted);padding-left:18px;position:relative}
+.bucket-ex li:before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--green)}
+.bucket-card.building .bucket-ex li:before{background:var(--amber)}
+.bucket-card.planned .bucket-ex li:before{background:var(--blue)}
+.bucket-link{font-weight:700}
+.arith{margin-top:20px;font-size:.98rem;color:var(--muted);text-align:center}
+.arith b{color:var(--ink)}
+.bucketlbl{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);align-self:center;margin:0 2px 0 10px}
+.bucketlbl:first-child{margin-left:0}
+@media(max-width:920px){.bucket-grid{grid-template-columns:1fr}}
