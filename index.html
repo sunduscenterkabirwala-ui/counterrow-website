@@ -15,53 +15,15 @@
 <meta name="twitter:title" content="Counterrow — Building one system from wholesale to checkout">
 <meta name="twitter:description" content="One workspace for stock, sales, customer balances and your online store. Built and tested in a real shop.">
 <meta name="twitter:image" content="https://sunduscenterkabirwala-ui.github.io/counterrow-website/img/system-selling-1440.png">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
 <style>
-  :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#4d5d64;--line:#e3ddd0;--focus:#0f766e}
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:var(--sand);color:var(--ink);line-height:1.55;font-size:16px}
-  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
-  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:50}
-  .skip:focus{left:0}
-  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
-  header{padding:22px 0 4px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-  .logo{font-size:22px;font-weight:800;letter-spacing:.3px}
-  .logo span{color:var(--teal)}
-  .tag{font-size:13px;color:var(--muted)}
-  .navrow{display:flex;align-items:center;gap:16px;padding:10px 0 0}
-  .nav{display:flex;gap:6px;font-size:15px;flex-wrap:wrap}
-  .nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}
-  .nav a:hover{background:#ece5d5;text-decoration:underline}
-  .nav a.primary{color:var(--teal2);font-weight:700}
-  .menu-btn{display:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:15px;cursor:pointer;min-height:44px}
-  .hero{padding:44px 0 34px}
-  .eyebrow{font-size:13px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--teal2)}
-  .hero h1{font-size:42px;line-height:1.15;font-weight:800;max-width:820px;margin-top:10px}
-  .hero h1 em{color:var(--teal);font-style:normal}
-  .hero .lede{margin-top:16px;font-size:18px;color:var(--muted);max-width:720px}
-  .cta{display:inline-flex;align-items:center;justify-content:center;margin-top:22px;background:var(--teal);color:#fff;padding:12px 24px;border-radius:8px;text-decoration:none;font-size:15px;font-weight:600;min-height:44px}
-  .cta:hover{background:var(--teal2)}
-  .cta.ghost{background:transparent;color:var(--teal2);border:1px solid var(--teal);margin-left:10px}
-  .cta.ghost:hover{background:#e6f2f0}
   .hero-shot{margin-top:26px}
   .hero-shot img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
   .hero-shot figcaption,.shots figcaption{font-size:13px;color:var(--muted);margin-top:10px}
   .demo-links{margin-top:14px;font-size:14.5px;color:var(--muted)}
   .demo-links a{color:var(--teal2);font-weight:600}
-  section{padding:32px 0}
-  h2{font-size:26px;margin-bottom:8px;font-weight:800}
-  .sub{color:var(--muted);font-size:15.5px;margin-bottom:20px;max-width:760px}
-  .sub a{color:var(--teal2)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
-  .card h3{font-size:17px;margin-bottom:6px}
-  .card p{font-size:14.5px;color:var(--muted)}
   .card p a{color:var(--teal2);font-weight:600}
-  .badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;margin-bottom:8px;border:1px solid}
-  .badge.live{background:#e6f4ea;color:#14532d;border-color:#a7d7b5}
-  .badge.testing{background:#fef3c7;color:#7c4a03;border-color:#f0d48a}
-  .badge.next{background:#e8eef7;color:#1e3a5f;border-color:#b9cbe4}
-  .badge.vision{background:#f3e8f7;color:#4a1d5f;border-color:#d9bfe8}
   .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
   .flow b{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600}
   .flow b.future{border-style:dashed;color:var(--muted)}
@@ -90,16 +52,10 @@
   .plan ul{list-style:none;margin:14px 0 4px;font-size:14.5px;color:var(--muted)}
   .plan li{padding:5px 0;border-bottom:1px solid var(--line)}
   .plan .cta{margin-top:16px}
-  .contact{background:var(--ink);color:#f3efe6;border-radius:14px;padding:30px}
-  .contact h2{color:#fff}
-  .contact p{color:#c9d4d6;font-size:15px;max-width:640px}
   .endctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
   .endctas .cta{margin-top:0}
   .endctas .cta.ghost{margin-left:0;border-color:#f3efe6;color:#f3efe6}
   .endctas .cta.ghost:hover{background:rgba(255,255,255,.12)}
-  footer{padding:28px 0 44px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);margin-top:12px}
-  footer nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-  footer nav a{color:var(--teal2);padding:8px 10px;min-height:44px;display:inline-flex;align-items:center}
   .demo-wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;margin:22px 0}
   .demo-dash{background:#0d0f16;border-radius:12px;overflow:hidden;color:#f1f1f1;display:flex;min-height:320px}
   .demo-side{background:#12141d;width:118px;flex:none;padding:12px 8px}
@@ -107,7 +63,7 @@
   .demo-logo span{color:#9aa0b0;font-weight:normal}
   .demo-mi{font-size:11px;color:#9aa0b0;padding:5px 6px;border-radius:6px}
   .demo-mi.on{background:#232838;color:#fff}
-  .demo-adv{font-size:9px;letter-spacing:1px;color:#6b7186;padding:10px 6px 4px}
+  .demo-adv{font-size:9px;letter-spacing:1px;color:#9aa0b0;padding:10px 6px 4px}
   .demo-main{flex:1;padding:14px;min-width:0}
   .demo-main h3{margin:0;font-size:17px;color:#fff}
   .demo-sub{font-size:11px;color:#9aa0b0;margin:3px 0 12px}
@@ -133,58 +89,49 @@
   .demo-badge.low{background:#fef3c7;color:#7c4a03}
   .demo-badge.out{background:#f1f1f1;color:#444}
   .illustration-tag{display:inline-block;font-size:12px;font-weight:700;background:#17323b;color:#fff;border-radius:999px;padding:4px 12px;margin-bottom:10px}
-  @media(max-width:760px){
-    .menu-btn{display:inline-flex;align-items:center}
-    .nav{display:none;width:100%;flex-direction:column}
-    .nav.open{display:flex}
-    .nav a{width:100%}
-    .navrow{flex-wrap:wrap}
-  }
-  @media(max-width:640px){
-    .demo-wrap{grid-template-columns:1fr}
-    .hero h1{font-size:31px}
-    .hero{padding:32px 0 24px}
-    .cta{display:flex;width:100%}
-    .cta.ghost{margin-left:0;margin-top:10px}
-    .endctas{display:block}
-    .endctas .cta{margin-top:10px}
-    .tag{display:none}
-  }
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto}
-    *{transition:none!important;animation:none!important}
-  }
+  .hero-shot img,.shots img{box-shadow:0 8px 24px rgba(23,50,45,.10)}
+  .hero-shot{margin-top:28px}
+  .shots figure{margin:0}
+  .tabs button{border-color:var(--control-line);min-width:44px}
+  .contact .cta{background:#d1f4e4;color:#103b30;border-color:#d1f4e4}
+  .contact .cta.ghost{background:transparent;color:#fff}
+  .demo-main p,.demo-side{overflow-wrap:anywhere}
+  @media(max-width:640px){.demo-wrap{grid-template-columns:minmax(0,1fr)}.demo-side{display:none}.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.tabs button{padding-inline:6px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <div class="wrap">
-  <header>
-    <div class="logo">Counter<span>row</span></div>
-    <div class="tag">One system from wholesale to checkout</div>
-  </header>
-  <div class="navrow">
-    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Counterrow home">Counter<span>row</span></a>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">Menu</button>
     <nav class="nav" id="main-nav" aria-label="Main">
-      <a href="#inside-system" class="primary">Product</a>
+      <a href="#inside-system">Product</a>
       <a href="features.html">Features</a>
       <a href="roadmap.html">Roadmap</a>
       <a href="#investors">Investors</a>
-      <a href="whats-new.html">What's New</a>
-      <a href="pilot.html">Pilot Program</a>
+      <a href="whats-new.html" class="secondary">What's New</a>
+      <a href="pilot.html" class="secondary">Pilot Program</a>
     </nav>
-  </div>
+  </header>
 
-  <main id="main">
-  <div class="hero">
+  <main id="main" tabindex="-1">
+  <div class="hero home-hero">
+    <div class="hero-copy">
     <p class="eyebrow">For wholesalers, retailers, and their customers</p>
     <h1>Building one system from <em>wholesale to checkout.</em></h1>
     <p class="lede">Counterrow brings a retailer's stock, sales, customer balances, and online store into one workspace. We're expanding that foundation to connect wholesalers, retailers, and customers around the products and orders they share.</p>
     <a class="cta" href="#inside-system">See Counterrow System</a>
     <a class="cta ghost" href="https://wa.me/923008653797" target="_blank" rel="noopener">Talk to the founder</a>
-    <p class="demo-links">Try the demos: <a href="https://app.counterrow.com" target="_blank" rel="noopener">Explore Counterrow System</a> (the merchant workspace, login demo / demo1234) · <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Explore customer storefront</a> (the shopping experience)</p>
+    <p class="demo-links">Try the demos: <a href="https://app.counterrow.com" target="_blank" rel="noopener">Explore Counterrow System</a> (merchant workspace) · <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Explore customer storefront</a> (the shopping experience)</p>
+    </div>
     <figure class="hero-shot">
-      <picture><source type="image/webp" srcset="img/system-selling-390.webp 780w, img/system-selling-1440.webp 1440w" sizes="(max-width:640px) 100vw, 1016px"><img src="img/system-selling-1440.png" srcset="img/system-selling-390.png 780w, img/system-selling-1440.png 1440w" sizes="(max-width:640px) 100vw, 1016px" width="1440" height="900" alt="Counterrow System Point of Sale — product catalogue with prices and stock counts beside the current bill panel" loading="lazy"></picture>
+      <picture>
+            <source media="(max-width: 640px)" type="image/webp" srcset="img/system-selling-390.webp" width="780" height="1688">
+            <source media="(max-width: 640px)" srcset="img/system-selling-390.png" width="780" height="1688">
+            <source type="image/webp" srcset="img/system-selling-1440.webp">
+            <img src="img/system-selling-1440.png" width="1440" height="900" alt="Counterrow System Point of Sale — product catalogue with prices and stock counts beside the current bill panel" fetchpriority="high" decoding="async">
+          </picture>
       <figcaption>Counterrow System Point of Sale — the merchant workspace at work. Screenshot from the current cloud demo; sample data is shown. <a href="#inside-system">See more inside the System ↓</a></figcaption>
     </figure>
   </div>
@@ -192,19 +139,19 @@
   <section aria-labelledby="workflow-h">
     <h2 id="workflow-h">One connected workflow</h2>
     <p class="sub">The whole life of a sale in one flow — from the purchase that stocks your shelves to the report that tells you what to do next.</p>
-    <div class="flow"><b>Source</b><i>→</i><b>Stock</b><i>→</i><b>Sell</b><i>→</i><b>Collect</b><i>→</i><b>Understand</b><i>→</i><b>Grow</b></div>
-    <p class="flow-note">Stock, Sell, Collect, Understand and Grow run in the System today. The Source step — ordering from connected wholesalers inside Counterrow — is the connection planned next; today purchases are recorded in the System and supplier scorecards are in final checks. <a href="features.html">Explore every feature</a> · <a href="roadmap.html">See where it's going</a></p>
+    <div class="flow"><b>Source</b><i aria-hidden="true">→</i><b>Stock</b><i aria-hidden="true">→</i><b>Sell</b><i aria-hidden="true">→</i><b>Collect</b><i aria-hidden="true">→</i><b>Understand</b><i aria-hidden="true">→</i><b>Grow</b></div>
+    <p class="flow-note">The System supports stock, selling, collections, reporting and marketing drafts in the cloud demo. The Source step — ordering from connected wholesalers inside Counterrow — is the connection planned next; today purchases are recorded in the System and supplier scorecards are in review. <a href="features.html">Explore every feature</a> · <a href="roadmap.html">See where it's going</a></p>
   </section>
 
   <section aria-labelledby="audiences-h">
-    <h2 id="audiences-h">Three sides of commerce, one record</h2>
+    <h2 id="audiences-h">Three sides of commerce</h2>
     <p class="sub">Most tools serve one side of the counter and leave the rest disconnected. Counterrow is built around the whole chain — and is honest about which parts are live today and which are planned.</p>
     <div class="grid">
-      <div class="card"><span class="badge live">Live now</span><h3>Retailers</h3><p>The complete workspace for the shop: billing, stock, khata (customer credit) and Qist installments, real profit and full accounting, your own online store, marketing drafts and an assistant that answers from your numbers — on PC and phone, one login. This is the core running in our cloud demo today.</p></div>
-      <div class="card"><span class="badge live">Live now, growing</span><h3>Customers</h3><p>Every shop gets its own storefront selling from the same stock count as the counter — compare qualities side by side, see real rates and availability, and order with confirmation before dispatch. Planned next: consent-based WhatsApp ordering and Counterrow Labs AI shopping help, grounded only in the shop's real products.</p></div>
-      <div class="card"><span class="badge next">Planned next</span><h3>Wholesalers &amp; manufacturers</h3><p>The supply side connects to the same records through permissioned business connections: private catalogues, negotiated price lists, purchase orders confirmed inside Counterrow, receiving checks before stock becomes sellable, and independent books for every business. Supplier scorecards are in final checks today; the connected B2B network is our direction, built step by verified step.</p></div>
+      <div class="card"><span class="badge live">Live now</span><h3>Retailers</h3><p>The complete workspace for the shop: billing, stock, khata (customer credit) and Qist installments, real profit and full accounting, your own online store, marketing drafts and an assistant that answers from your numbers — in the cloud demo. The Android app is built and awaiting device and pilot verification.</p></div>
+      <div class="card"><span class="badge live">Live now, growing</span><h3>Customers</h3><p>In the customer storefront demo, browse products and compare variants, prices and availability. For shops using a Counterrow storefront, online orders and counter sales draw from the same shop inventory. Consent-based WhatsApp ordering is planned. Counterrow Labs shopping assistance remains longer-term research.</p></div>
+      <div class="card"><span class="badge next">Planned next</span><h3>Wholesalers &amp; manufacturers</h3><p>The planned supply network would connect businesses with explicit permissions: private catalogues, negotiated price lists, purchase orders confirmed inside Counterrow, receiving checks before stock becomes sellable, and independent books for every business. Supplier scorecards are in final checks today; the connected B2B network is our direction, built step by verified step.</p></div>
     </div>
-    <p class="sub" style="margin-top:16px">Why one record matters: when the product, the stock, the order and the payment are the same record, a sale at the counter, an order on the website and a purchase from a supplier can never disagree. Permissioned connections mean each side sees only what it should — a supplier sees the orders placed with them, never the retailer's books, costs or customers.</p>
+    <p class="sub" style="margin-top:16px">Retail sales and online orders draw from the same shop inventory. Planned supplier connections would share only the records each business authorizes.</p>
   </section>
 
   <section id="inside-system" aria-labelledby="inside-h">
@@ -218,20 +165,35 @@
     <div class="shots">
       <div class="panel" role="tabpanel" id="panel-selling" aria-labelledby="tab-selling">
         <figure>
-          <a href="img/system-selling-1440.png" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/system-selling-390.webp 780w, img/system-selling-1440.webp 1440w" sizes="(max-width:640px) 100vw, 1016px"><img src="img/system-selling-1440.png" srcset="img/system-selling-390.png 780w, img/system-selling-1440.png 1440w" sizes="(max-width:640px) 100vw, 1016px" width="1440" height="900" alt="Counterrow System Point of Sale — catalogue grid with Rs prices and stock counts, barcode scan, and the current bill panel" loading="lazy"></picture></a>
-          <figcaption><b>Selling:</b> the day's sales and billing in one place, so the counter never waits on the system. Click to enlarge.</figcaption>
+          <a href="img/system-selling-1440.png" target="_blank" rel="noopener" aria-label="Enlarge selling screenshot (opens in a new tab)"><picture>
+            <source media="(max-width: 640px)" type="image/webp" srcset="img/system-selling-390.webp" width="780" height="1688">
+            <source media="(max-width: 640px)" srcset="img/system-selling-390.png" width="780" height="1688">
+            <source type="image/webp" srcset="img/system-selling-1440.webp">
+            <img src="img/system-selling-1440.png" width="1440" height="900" alt="Counterrow System Point of Sale — catalogue grid with Rs prices and stock counts, barcode scan, and the current bill panel" loading="lazy" decoding="async">
+          </picture></a>
+          <figcaption><b>Selling:</b> Browse the product catalogue and add items to a bill. The desktop view also shows the current bill.</figcaption>
         </figure>
       </div>
       <div class="panel" role="tabpanel" id="panel-stock" aria-labelledby="tab-stock" hidden>
         <figure>
-          <a href="img/system-stock-1440.png" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/system-stock-390.webp 780w, img/system-stock-1440.webp 1440w" sizes="(max-width:640px) 100vw, 1016px"><img src="img/system-stock-1440.png" srcset="img/system-stock-390.png 780w, img/system-stock-1440.png 1440w" sizes="(max-width:640px) 100vw, 1016px" width="1440" height="900" alt="Counterrow System stock view — all products table with group, price, stock quantity and in-stock status" loading="lazy"></picture></a>
-          <figcaption><b>Stock:</b> what you hold, what sold, and what it is worth — kept counted as you sell. Click to enlarge.</figcaption>
+          <a href="img/system-stock-1440.png" target="_blank" rel="noopener" aria-label="Enlarge stock screenshot (opens in a new tab)"><picture>
+            <source media="(max-width: 640px)" type="image/webp" srcset="img/system-stock-390.webp" width="780" height="1688">
+            <source media="(max-width: 640px)" srcset="img/system-stock-390.png" width="780" height="1688">
+            <source type="image/webp" srcset="img/system-stock-1440.webp">
+            <img src="img/system-stock-1440.png" width="1440" height="900" alt="Counterrow System stock view — all products table with group, price, stock quantity and in-stock status" loading="lazy" decoding="async">
+          </picture></a>
+          <figcaption><b>Stock:</b> Review product prices, stock quantities and availability in the inventory list.</figcaption>
         </figure>
       </div>
       <div class="panel" role="tabpanel" id="panel-money" aria-labelledby="tab-money" hidden>
         <figure>
-          <a href="img/system-money-1440.png" target="_blank" rel="noopener"><picture><source type="image/webp" srcset="img/system-money-390.webp 780w, img/system-money-1440.webp 1440w" sizes="(max-width:640px) 100vw, 1016px"><img src="img/system-money-1440.png" srcset="img/system-money-390.png 780w, img/system-money-1440.png 1440w" sizes="(max-width:640px) 100vw, 1016px" width="1440" height="822" alt="Counterrow System money view — trial balance with debits equal to credits, profit and loss, balance sheet and cash flow" loading="lazy"></picture></a>
-          <figcaption><b>Money:</b> accounts and statements that balance — profit you can see, not guess. Click to enlarge.</figcaption>
+          <a href="img/system-money-1440.png" target="_blank" rel="noopener" aria-label="Enlarge money screenshot (opens in a new tab)"><picture>
+            <source media="(max-width: 640px)" type="image/webp" srcset="img/system-money-390.webp" width="780" height="1538">
+            <source media="(max-width: 640px)" srcset="img/system-money-390.png" width="780" height="1538">
+            <source type="image/webp" srcset="img/system-money-1440.webp">
+            <img src="img/system-money-1440.png" width="1440" height="822" alt="Counterrow System money view — trial balance with debits equal to credits, profit and loss, balance sheet and cash flow" loading="lazy" decoding="async">
+          </picture></a>
+          <figcaption><b>Money:</b> Review profit and loss, the balance sheet and cash movements for the selected period.</figcaption>
         </figure>
       </div>
     </div>
@@ -251,12 +213,12 @@
     <h2 id="capabilities-h">The strongest parts, in one place</h2>
     <p class="sub">Six capabilities carry the daily work. The <a href="features.html">full feature directory</a> lists every capability with its honest status — Live now, In testing, Planned next or Vision.</p>
     <div class="grid">
-      <div class="card"><span class="badge live">Live now</span><h3>POS billing that works offline</h3><p>Barcode billing that keeps working when the internet dies. The bill, stock and khata move together, and offline bills sync exactly once when the connection returns.</p></div>
-      <div class="card"><span class="badge live">Live now</span><h3>Khata &amp; Qist — credit that comes back</h3><p>Customer credit written from the bill itself: who owes what, since when, with reminders ready to send. Qist installments with no interest or late fees, tracked to the rupee.</p></div>
+      <div class="card"><span class="badge live">Live now</span><h3>Counter billing and stock</h3><p>Scan or find a product, ring up a sale, and update the shop’s stock. Offline reconnect is built and is awaiting physical Android and pilot verification.</p></div>
+      <div class="card"><span class="badge live">Live now</span><h3>Khata &amp; Qist — credit that comes back</h3><p>Customer credit written from the bill itself: who owes what, since when, with reminder drafts for manual review. Qist installments with no interest or late fees, tracked to the rupee.</p></div>
       <div class="card"><span class="badge live">Live now</span><h3>Real profit &amp; full accounting</h3><p>Sales against cost, financial statements that balance, ledger reconciliation, bank matching, capital &amp; drawings. Know how much money actually stayed.</p></div>
-      <div class="card"><span class="badge live">Live now</span><h3>Your own online store + variant board</h3><p>Your website sells from the same stock count as your counter. Every quality and size on one board — photo, rate and stock together, cheapest marked — and the customer orders from your website.</p></div>
-      <div class="card"><span class="badge live">Live now</span><h3>Marketing drafts, owner-approved</h3><p>Post Studio drafts posts from real product photos; campaign results are attributed in the ledger, so you see what a campaign actually earned. Nothing publishes without the owner's approval.</p></div>
-      <div class="card"><span class="badge live">Live now</span><h3>An assistant that answers from your numbers</h3><p>Ask about stock, khata or profit and get answers from your shop's own records — in plain words, with the next action attached. The assistant drafts; the owner decides.</p></div>
+      <div class="card"><span class="badge live">Live now</span><h3>Your own online store + variant board</h3><p>Your website sells from the same stock count as your counter. Every quality and size on one board — photo, rate and stock together — and the customer orders from your website.</p></div>
+      <div class="card"><span class="badge live">Live now</span><h3>Marketing drafts, owner-approved</h3><p>Post Studio drafts posts from real product photos; tracked campaign orders and net collections are linked to the ledger. Nothing publishes without the owner's approval.</p></div>
+      <div class="card"><span class="badge live">Live now</span><h3>An assistant that answers from your numbers</h3><p>Ask about stock, khata or profit and get answers to supported questions from your shop's own records. The assistant drafts; the owner decides.</p></div>
     </div>
     <p class="sub" style="margin-top:16px"><a href="features.html">See all features with honest statuses →</a></p>
   </section>
@@ -287,7 +249,7 @@
       </div>
       <div class="demo-prevwrap">
         <h3>Website preview</h3>
-        <p class="demo-lbl">Updates live — this is what the customer sees.</p>
+        <p class="demo-lbl">Illustrated customer storefront preview.</p>
         <div class="demo-preview">
           <div class="demo-bar">www.sundusclothcenter.com</div>
           <div class="demo-shop">Sundus Cloth Center</div>
@@ -330,17 +292,17 @@
 
   <section aria-labelledby="pricing-h">
     <h2 id="pricing-h">Pricing — simple, hosting included</h2>
-    <p class="sub">Every plan starts with a <b>30-day free pilot</b>: full product, no card, and setup is free for pilot shops — we set it up with you. After the pilot, pick a plan. Website hosting and domain are included in both prices — no separate hosting bill.</p>
+    <p class="sub">Every plan starts with a <b>30-day free pilot</b>: full product, no card, and setup is free for pilot shops — we set it up with you. After the pilot, pick a plan. Hosting is included in both prices.</p>
     <div class="plans">
       <div class="plan">
         <h3>Basic</h3>
         <div class="price">Rs 5,499<span class="per"> /month (~$20)</span></div>
         <ul>
-          <li>POS billing — works offline</li>
+          <li>POS billing</li>
           <li>Stock and inventory</li>
           <li>Khata (credit book) with reminders</li>
           <li>Day closing and profit reports</li>
-          <li>Shopkeeper phone app</li>
+          <li>Shopkeeper Android app · verification pending</li>
           <li>Cloud hosting included</li>
         </ul>
         <p class="per">Yearly: Rs 54,990 — pay for 10 months, use for 12.</p>
@@ -394,11 +356,6 @@
 </div>
 <script>
 (function(){
-  var btn=document.getElementById('menu-btn'), nav=document.getElementById('main-nav');
-  btn.addEventListener('click',function(){
-    var open=nav.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open?'true':'false');
-  });
   // Tabs (keyboard operable)
   var tabs=[].slice.call(document.querySelectorAll('[role="tab"]'));
   function select(tab, focus){

@@ -1,11 +1,11 @@
 {
   "features": [
     {
-      "benefit": "Keep billing when the internet dies; bills sync when it returns.",
+      "benefit": "Keep billing during a connection drop and sync queued bills on reconnect.",
       "group": "Sell",
-      "how": "Bill at the counter as usual — offline bills are saved on the device and sync to your shop's record on reconnect.",
+      "how": "Built for the counter. Offline replay has been tested with fixtures; physical Android reconnect and pilot verification are pending.",
       "name": "POS billing that works offline",
-      "status": "live",
+      "status": "testing",
       "tier": "Basic"
     },
     {
@@ -19,7 +19,7 @@
     {
       "benefit": "See at a glance who still owes you, with counts.",
       "group": "Sell",
-      "how": "Orders split into tabs; every overdue order carries a Remind button that opens WhatsApp with the reminder already written — you press send.",
+      "how": "Filter orders by payment state. Eligible overdue orders can open a prepared reminder in WhatsApp for you to send manually.",
       "name": "Payment tabs: Pending / Overdue / Paid",
       "status": "live",
       "tier": "Basic"
@@ -43,7 +43,7 @@
     {
       "benefit": "Both prices on every product, with wholesale's own terms.",
       "group": "Sell",
-      "how": "Set retail and wholesale rates per product; the counter and website use the right one.",
+      "how": "Set retail and wholesale prices per product. Where a wholesale price is configured, the storefront can show it alongside the retail price.",
       "name": "Retail + wholesale prices",
       "status": "live",
       "tier": "Pro"
@@ -227,7 +227,7 @@
     {
       "benefit": "Your day closing and your ledger agree — and any mismatch opens the real entry behind it.",
       "group": "Money & accounts",
-      "how": "Reconciliation compares closing and ledger across cash, credit, refunds and transfers; drafts stay balanced and read-only until you act.",
+      "how": "Review ledger exceptions and differences across cash, credit, refunds and transfers before making adjustments.",
       "name": "Ledger reconciliation",
       "status": "live",
       "tier": "Pro"
@@ -235,7 +235,7 @@
     {
       "benefit": "Trial balance, profit & loss and balance sheet from your own ledger — readable on a phone.",
       "group": "Money & accounts",
-      "how": "Open Statements: debits equal credits, accrual profit stays separate from drawer cash, and missing costs show as unknown.",
+      "how": "Review trial balance, accrual profit and cash separately. Reports show unknown costs explicitly.",
       "name": "Financial statements",
       "status": "live",
       "tier": "Pro"
@@ -377,11 +377,11 @@
       "tier": "Pro"
     },
     {
-      "benefit": "Your shop's own web address, with hosting included in the plan price.",
+      "benefit": "Use your shop’s own web address when custom-domain onboarding is available.",
       "group": "Online store",
-      "how": "Included with Pro hosting — no separate hosting bill.",
-      "name": "Custom domain included",
-      "status": "live",
+      "how": "The System has domain settings. Custom-domain onboarding and plan entitlement are pending confirmation; hosting is included in the stated plans.",
+      "name": "Custom domain setup",
+      "status": "next",
       "tier": "Pro"
     },
     {
@@ -395,15 +395,15 @@
     {
       "benefit": "One real product photo becomes post and reel drafts — never AI-invented garments.",
       "group": "Marketing",
-      "how": "Upload a photo; Counterrow builds the campaign assets. Builds run in the background without slowing your counter.",
+      "how": "Upload a product photo; Counterrow builds campaign assets in a background job.",
       "name": "Post Studio — campaigns from real photos",
       "status": "live",
       "tier": "Pro"
     },
     {
-      "benefit": "See what a campaign actually brought: linked orders, collected and net collected.",
+      "benefit": "See tracked orders and net collections linked to a campaign.",
       "group": "Marketing",
-      "how": "Orders carry their campaign reference; attribution reads your ledger, and unknown costs stay unknown.",
+      "how": "Orders with a campaign reference can be attributed to ledger collections and refunds. Unknown costs stay unknown.",
       "name": "Campaign results you can trust",
       "status": "live",
       "tier": "Pro"
@@ -433,9 +433,9 @@
       "tier": "Pro"
     },
     {
-      "benefit": "When a customer asks an AI where to buy, your shop can be the answer.",
+      "benefit": "Publish structured shop and product information that search tools can read.",
       "group": "Marketing",
-      "how": "Shop pages are written so AI assistants can read and quote them, using only real, verified shop information.",
+      "how": "Storefront data and structured metadata help tools find published information. Whether an assistant cites it depends on that service.",
       "name": "Pages AI assistants can quote",
       "status": "live",
       "tier": "Pro"
@@ -515,7 +515,7 @@
     {
       "benefit": "Ask your shop a question and get an answer from your own numbers — in English or Roman Urdu.",
       "group": "Assistant",
-      "how": "This is the current merchant assistant, live today: ask about profit, khata or stock and it answers from your ledger, with the numbers shown. It is separate from the planned private C control workspace below and from the customer shopping guide in Counterrow Labs.",
+      "how": "The current merchant assistant can answer supported questions about profit, khata and stock using shop records. The separate C control workspace and customer shopping guide are planned.",
       "name": "Owner assistant",
       "status": "live",
       "tier": "Pro"
@@ -603,7 +603,7 @@
     {
       "benefit": "Products, sales and khata export to CSV whenever you want them.",
       "group": "Platform",
-      "how": "One tap in Settings — your data stays yours.",
+      "how": "Owners can request an export of supported shop records from the System settings.",
       "name": "Your data, exportable",
       "status": "live",
       "tier": "Basic"
@@ -611,7 +611,7 @@
     {
       "benefit": "Screens and bills follow your shop's language and currency settings.",
       "group": "Platform",
-      "how": "Set language and currency once; the counter, website and board follow.",
+      "how": "Set supported language and currency preferences in the System. Available labels and formats depend on the workspace.",
       "name": "Urdu / English, per shop settings",
       "status": "live",
       "tier": "Basic"

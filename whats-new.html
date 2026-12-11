@@ -6,68 +6,28 @@
 <title>What's New — Counterrow release history</title>
 <meta name="description" content="Dated Counterrow release history: what shipped, when, and where it is available — cloud demo, pilot, or coming next. Real dates only.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
 <style>
-  :root{--ink:#17323b;--teal:#0f766e;--teal2:#115e59;--sand:#f6f1e7;--card:#ffffff;--muted:#5b6b72;--line:#e3ddd0;--greenbg:#e6f4ea;--green:#137333;--amberbg:#fef3c7;--amber:#92400e}
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:Georgia,'Times New Roman',serif;background:var(--sand);color:var(--ink);line-height:1.55}
-  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
-  header{padding:26px 0 8px;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-size:22px;font-weight:bold;letter-spacing:.4px}
-  .tag{font-size:13px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
-  .nav{display:flex;gap:20px;padding:12px 0 0;font-family:Helvetica,Arial,sans-serif;font-size:14px;flex-wrap:wrap}
-  .nav a{color:var(--teal);text-decoration:none}.nav a:hover{text-decoration:underline}.nav a.on{font-weight:bold;color:var(--teal2)}
-  .hero{padding:44px 0 20px}
-  .hero h1{font-size:40px;line-height:1.15}.hero h1 em{color:var(--teal);font-style:normal}
-  .hero p{margin-top:16px;font-size:17px;color:var(--muted);max-width:780px;font-family:Helvetica,Arial,sans-serif}
-  .honesty{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:16px 18px;margin:20px 0;font-family:Helvetica,Arial,sans-serif;font-size:14.5px;color:var(--muted)}
-  .honesty b{color:var(--ink)}
-  section{padding:24px 0 4px}
-  .date{font-family:Helvetica,Arial,sans-serif;font-size:13px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:var(--teal2);margin-bottom:4px}
-  h2{font-size:25px;margin-bottom:6px}
-  .sub{color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:15px;margin-bottom:18px;max-width:760px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
-  .card h3{font-size:17px;margin-bottom:6px;font-family:Helvetica,Arial,sans-serif}
-  .card p{font-size:14.5px;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
-  .badge{display:inline-block;font-family:Helvetica,Arial,sans-serif;font-size:11.5px;font-weight:bold;border-radius:999px;padding:3px 10px;margin:0 6px 8px 0}
-  .badge.new{background:var(--greenbg);color:var(--green)}
-  .badge.improved{background:#e8eef7;color:#2b4c7e}
-  .badge.fixed{background:var(--amberbg);color:var(--amber)}
-  .badge.env{background:#f1ece0;color:var(--muted)}
-  .cta{display:inline-block;margin-top:22px;background:var(--teal);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:15px}
-  .cta:hover{background:var(--teal2)}
-  footer{padding:30px 0 46px;color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:13.5px;border-top:1px solid var(--line);margin-top:22px}
-  @media(max-width:640px){.hero h1{font-size:30px}.nav{gap:12px}.nav a{padding:6px 2px}.grid{grid-template-columns:1fr}.cta{display:block;text-align:center;padding:14px 20px}}
-
-  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:50}
-  .skip:focus{left:0}
-  a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}
-  .navrow{display:flex;align-items:center;gap:16px;padding:10px 0 0}
-  .menu-btn{display:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:15px;cursor:pointer;min-height:44px}
-  .nav a{min-height:44px;display:inline-flex;align-items:center;padding:10px 12px;border-radius:8px}
-  @media(max-width:760px){.menu-btn{display:inline-flex;align-items:center}.nav{display:none;width:100%;flex-direction:column}.nav.open{display:flex}.nav a{width:100%}.navrow{flex-wrap:wrap}}
-  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  .date{font-size:13px;font-weight:bold;letter-spacing:.6px;text-transform:uppercase;color:var(--teal2);margin-bottom:4px}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <div class="wrap">
-  <header>
-    <div class="logo">Counterrow</div>
-    <div class="tag">One system from wholesale to checkout</div>
-  </header>
-  <div class="navrow">
-    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Counterrow home">Counter<span>row</span></a>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="main-nav">Menu</button>
     <nav class="nav" id="main-nav" aria-label="Main">
       <a href="index.html#inside-system">Product</a>
       <a href="features.html">Features</a>
       <a href="roadmap.html">Roadmap</a>
       <a href="index.html#investors">Investors</a>
-      <a href="whats-new.html" class="on">What's New</a>
-      <a href="pilot.html">Pilot Program</a>
+      <a href="whats-new.html" class="secondary" aria-current="page">What's New</a>
+      <a href="pilot.html" class="secondary">Pilot Program</a>
     </nav>
-  </div>
-  <main id="main">
+  </header>
+  <main id="main" tabindex="-1">
 
   <div class="hero">
     <h1>What's new, <em>with real dates.</em></h1>
@@ -154,20 +114,17 @@
 
   </main>
   <footer>
-    <nav aria-label="Footer" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">
-      <a href="features.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Features</a>
-      <a href="whats-new.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">What's New</a>
-      <a href="roadmap.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Roadmap</a>
-      <a href="pilot.html" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Pilot Program</a>
-      <a href="https://app.counterrow.com" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Counterrow System</a>
-      <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Customer storefront demo</a>
-      <a href="https://wa.me/923008653797" target="_blank" rel="noopener" style="padding:8px 10px;min-height:44px;display:inline-flex;align-items:center">Contact</a>
+    <nav aria-label="Footer">
+      <a href="features.html">Features</a>
+      <a href="whats-new.html">What's New</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="pilot.html">Pilot Program</a>
+      <a href="https://app.counterrow.com" target="_blank" rel="noopener">Counterrow System</a>
+      <a href="https://demo.counterrow.com/shop" target="_blank" rel="noopener">Customer storefront demo</a>
+      <a href="https://wa.me/923008653797" target="_blank" rel="noopener">Contact</a>
     </nav>
     Counterrow Website · Founded by Maaz Sultan · A global commerce ecosystem — first market Pakistan, built for retailers, their customers, and the suppliers behind them, worldwide. Counterrow is pre-pilot: no paying customers yet.
   </footer>
 </div>
-<script>
-(function(){var b=document.getElementById('menu-btn'),n=document.getElementById('main-nav');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}})();
-</script>
 </body>
 </html>
