@@ -328,7 +328,12 @@ footer{margin-top:80px;background:var(--dark);color:#b9d2c6}
 @media(max-width:640px){
   body{font-size:16px}
   section{padding:52px 0}
-  .hero{padding:56px 0 48px}
+  .hero{padding:36px 0 44px}
+  .hero h1{font-size:clamp(2rem,8.5vw,2.6rem);margin-top:16px}
+  .hero .lede{margin-top:14px;font-size:1.02rem}
+  .hero .cta-row{margin-top:20px}
+  .hero .frame-wrap{margin-top:26px}
+  .hero .demo-links{margin-top:16px}
   .cta-row{flex-direction:column;align-items:stretch}
   .cta-row .cta{width:100%}
   .demo-wrap{grid-template-columns:1fr}
@@ -376,3 +381,16 @@ footer{margin-top:80px;background:var(--dark);color:#b9d2c6}
 .bucketlbl{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);align-self:center;margin:0 2px 0 10px}
 .bucketlbl:first-child{margin-left:0}
 @media(max-width:920px){.bucket-grid{grid-template-columns:1fr}}
+
+/* ---------- journey of one product ---------- */
+.journey{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:none}
+.jstep{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px 20px;box-shadow:var(--sh)}
+.jstep .jnum{position:absolute;top:-14px;left:18px;width:30px;height:30px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;font-size:.95rem;display:flex;align-items:center;justify-content:center;box-shadow:var(--sh)}
+.jstep .badge{margin:6px 0 10px}
+.jstep h3{font-size:1.08rem;margin:0 0 8px}
+.jstep p{color:var(--muted);font-size:.95rem;margin:0}
+.jstep img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin-top:14px;display:block}
+.jstep::after{content:"";position:absolute;top:34px;right:-15px;width:12px;height:12px;border-top:2.5px solid var(--em);border-right:2.5px solid var(--em);transform:rotate(45deg);opacity:.55}
+.jstep:nth-child(4n)::after,.jstep:last-child::after{display:none}
+@media(max-width:1020px){.journey{grid-template-columns:repeat(2,1fr)}.jstep::after{display:none}}
+@media(max-width:640px){.journey{grid-template-columns:1fr;gap:26px;margin-left:10px}.jstep{margin-left:14px}.jstep::before{content:"";position:absolute;left:-24px;top:40px;bottom:-26px;width:2px;background:linear-gradient(var(--em),rgba(16,185,129,.15))}.jstep:last-child::before{display:none}.jstep .jnum{left:-39px;top:14px}}
