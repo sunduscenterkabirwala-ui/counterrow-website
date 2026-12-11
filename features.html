@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Counterrow Features — One connected ecosystem for the future of commerce</title>
-<meta name="description" content="Every Counterrow feature in one directory: sell, stock, khata, money, online store, marketing and assistant — sorted into three honest buckets: built and live today, building now (in testing), and planned.">
+<title>Counterrow Features — Run your whole shop in one system</title>
+<meta name="description" content="All 89 Counterrow features in shop-journey order — sell, stock, online store, marketing, credit, accounts, assistant and platform — each honestly marked Built, Building now, or Planned.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230b8a5f'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='36' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="site.css">
 </head>
@@ -17,43 +17,605 @@
   </div></div>
 
 <main id="main" tabindex="-1"><div class="wrap">
-  <div class="hero" style="text-align:left;padding-bottom:30px">
+  <div class="hero" style="text-align:left;padding-bottom:8px">
     <p class="eyebrow">Feature directory</p>
-    <h1 style="margin-left:0;margin-right:0">One ecosystem. <em>Every capability, honestly labelled.</em></h1>
-    <p class="lede" style="margin-left:0;margin-right:0">Counterrow brings the whole life of a sale — source, stock, sell, collect, understand, grow — into one connected record for the retailer running the shop and the customers buying from it: bill at the counter and stock, khata, profit and your website move together. Connecting the wholesalers and manufacturers who supply the shop into that same record is the longer-term direction — you will find it below, labelled Vision, not claimed as available today.</p>
-    <div class="honesty"><b>Three buckets, honestly labelled.</b> <b>Built</b> (badge: Live now) means the feature is running in our cloud demo and verified. <b>Building now</b> (badge: In testing) means it is built and being proven before pilot shops rely on it. <b>Planned</b> means the plan, in order: <b>Planned next</b> is committed scope not yet built — never presented as already under way until it truly is — and <b>Vision</b> is longer-term direction, no dates, no guarantees. Counterrow is pre-pilot: we have no paying customers yet, and we say so plainly. Pilot shops get the full product free for 30 days. Availability can vary by plan and workspace.
-      <div class="counts" id="counts">
-        <div class="cstat"><div class="cnum">89</div><div class="clbl">Features total</div></div>
-        <div class="cstat"><div class="cnum" style="color:var(--green)">38</div><div class="clbl">Built — live now</div></div>
-        <div class="cstat"><div class="cnum" style="color:var(--amber)">12</div><div class="clbl">Building now — in testing</div></div>
-        <div class="cstat"><div class="cnum" style="color:var(--blue)">39</div><div class="clbl">Planned — 29 next + 10 vision</div></div>
-      </div>
-    </div>
+    <h1 style="margin-left:0;margin-right:0">Every feature, <em>in the order your shop uses it.</em></h1>
+    <p class="lede" style="margin-left:0;margin-right:0">Start at the counter and follow one product through your whole shop: sell, stock, your online store, marketing, credit, accounts, the assistant, and the platform underneath. Best features are highlighted with a star.</p>
   </div>
 
-  <div class="tools">
-    <div class="searchrow">
-      <input class="search" id="q" type="search" placeholder="Search features — try “khata”, “bank”, “website”, “qist”…" aria-label="Search features" disabled>
-      <button class="clearbtn" id="clear" type="button" disabled>Clear filters</button>
-    </div>
-    <p class="chiplabel" id="status-label">Built · Building now · Planned</p>
-    <div class="chips" id="status-chips" role="group" aria-labelledby="status-label"></div>
-    <p class="chiplabel" id="group-label">Job</p>
-    <div class="chips" id="group-chips" role="group" aria-labelledby="group-label"></div>
-    <div class="toolrow"><button class="expandbtn" id="expandall" type="button" aria-pressed="false" disabled>Expand all details</button></div>
+  <div class="legend" role="note" aria-label="What the coloured dots mean">
+    <p class="legend-title">What the dots mean</p>
+    <ul class="legend-list">
+      <li><span class="fdot built" aria-hidden="true"></span><b>Green — Built:</b> works today <span class="lcount">(38 features)</span></li>
+      <li><span class="fdot building" aria-hidden="true"></span><b>Amber — Building now:</b> in testing <span class="lcount">(12 features)</span></li>
+      <li><span class="fdot planned" aria-hidden="true"></span><b>Grey — Planned:</b> coming next <span class="lcount">(39 features)</span></li>
+      <li><span class="bstar" aria-hidden="true">★</span><b>Star — Best:</b> our strongest features, highlighted in green</li>
+    </ul>
+    <p class="legend-note">89 features in total. Every feature below carries its own honest dot. Counterrow is pre-pilot: we have no paying customers yet, and we say so plainly. Pilot shops get the full product free for 30 days. Availability can vary by plan.</p>
   </div>
 
-  <p class="count" id="count" role="status" aria-live="polite">Loading features…</p>
-  <div class="statebox" id="loading">Loading the feature directory…</div>
-  <div class="statebox" id="error" hidden>
-    <p><b>The feature directory could not load.</b> Check your connection and try again.</p>
-    <button class="retry" id="retry" type="button">Try again</button>
-  </div>
-  <div class="statebox" id="empty" hidden>
-    <p>No feature matches that search and filter combination. Try a shorter word, clear the filters — or <a href="roadmap.html">see what's coming next</a>.</p>
-    <button class="retry" id="empty-clear" type="button">Clear search and filters</button>
-  </div>
-  <div id="directory"></div>
+  <section class="fgroup" id="sell" aria-labelledby="sell-h">
+    <div class="fgroup-head"><h2 id="sell-h">Sell</h2><span class="fgroup-count">9 features</span></div>
+    <p class="fgroup-intro">Billing at the counter — fast, accurate, and hard to get wrong.</p>
+    <div class="flist">
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Barcode billing + Quick Add</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Bill fast at the counter; add a new product at the till and sell it in the same step.</p>
+        <details class="fhow"><summary>How it works</summary><p>Scan or search, set the price, sell. Quick Add creates the product without leaving the bill.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Payment tabs: Pending / Overdue / Paid</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">See at a glance who still owes you, with counts.</p>
+        <details class="fhow"><summary>How it works</summary><p>Filter orders by payment state. Eligible overdue orders can open a prepared reminder in WhatsApp for you to send manually.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Returns that keep the books straight</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">A cash-sale return puts stock and money back in step.</p>
+        <details class="fhow"><summary>How it works</summary><p>Return a delivered cash sale from the bill: stock goes back, cash and revenue reverse together, and the journal shows the reversal. Proven on the live demo for cash sales.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Discounts with an end date</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Sale prices stop on their end date — the regular price returns on its own.</p>
+        <details class="fhow"><summary>How it works</summary><p>Set a discount with an end date; when it expires, the regular price returns automatically. Proven on the live demo: the price dropped for the sale, then returned after expiry.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Retail + wholesale prices</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Retail and wholesale prices side by side, where you set them.</p>
+        <details class="fhow"><summary>How it works</summary><p>Set retail and wholesale prices per product. Where a wholesale price is configured, the storefront can show it alongside the retail price.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Shifts</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Each cashier&#x27;s turn is recorded separately from the shop&#x27;s day.</p>
+        <details class="fhow"><summary>How it works</summary><p>Open and close a shift per person; the day-close stays the owner&#x27;s action.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Owner-only day closing</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Only the owner can close the shop&#x27;s day — staff can read the summary, never freeze it.</p>
+        <details class="fhow"><summary>How it works</summary><p>Close the day from the dashboard; the closing equation shows cash sale + khata cash + advances + COD cash in one number.</p></details>
+      </article>
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>POS billing that works offline</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Keep billing during a connection drop and sync queued bills on reconnect.</p>
+        <details class="fhow"><summary>How it works</summary><p>Built for the counter. Offline replay has been tested with fixtures; physical Android reconnect and pilot verification are pending.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Smart mirror &amp; tablet display</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">An in-shop display that shows sizes, colours and alternatives from live stock.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision (Counterrow Labs): a display mode for a tablet or mirror in the shop, fed by the same stock count.</p></details>
+      </article>
+    </div>
+  </section>
+  <section class="fgroup" id="stock" aria-labelledby="stock-h">
+    <div class="fgroup-head"><h2 id="stock-h">Stock</h2><span class="fgroup-count">13 features</span></div>
+    <p class="fgroup-intro">Know exactly what you have, what it cost, and what is running low.</p>
+    <div class="flist">
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Inventory counts + stock value</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Know what you hold and what it is worth, kept counted as you sell.</p>
+        <details class="fhow"><summary>How it works</summary><p>Purchases, sales, returns and adjustments move one stock count; valuation follows your costs.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Purchases recorded against stock</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Receiving a traced purchase updates stock and records the supplier payable.</p>
+        <details class="fhow"><summary>How it works</summary><p>Receive against a purchase order: stock goes up, the supplier payable is recorded, and duplicate receiving is refused.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Product IDs, barcodes, packs &amp; traceability</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">GTIN barcodes, pack sizes and serial traces — the right product, the right quantity, every time.</p>
+        <details class="fhow"><summary>How it works</summary><p>Scan a barcode to find the product; sell a pack and the unit count stays exact; traced items carry their serial history.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Warehouse counts &amp; transfers</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Count a godown and move stock between locations without losing a piece.</p>
+        <details class="fhow"><summary>How it works</summary><p>Run a count, record transfers; quantities are conserved and adjustments reconcile with the ledger. A phone table-layout fix for this view is planned.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Slow-stock ranking + clearance cost basis</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">See what isn&#x27;t moving, slowest first, with the cash tied up in it.</p>
+        <details class="fhow"><summary>How it works</summary><p>Slow sellers are ranked with the money stuck in them; clearance math uses real cost × quantity, and a missing cost shows as unknown instead of a guess.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Stock-out pause</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">When stock hits zero, scheduled selling activity for that item pauses itself.</p>
+        <details class="fhow"><summary>How it works</summary><p>Automatic — sell the last piece and the item&#x27;s scheduled posts pause until you restock.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><h3>Supplier directory, quotations &amp; scorecards</h3></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Know which supplier delivers on time and which quote is actually cheapest.</p>
+        <details class="fhow"><summary>How it works</summary><p>Built and in final checks: suppliers, quotes and delivery promises in one place, with late and partial deliveries labelled honestly and unknown reliability shown as unknown.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Purchase approvals &amp; partial receiving</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Approve a purchase before money leaves, and receive part deliveries without losing count.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: approval steps on purchases, partial receiving against the order, and matching what arrived to what was billed.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Invoice &amp; photo drafts</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">A supplier invoice photo becomes a draft purchase — you check, not type.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: photograph the invoice and Counterrow drafts the purchase lines; anything that doesn&#x27;t match the order is flagged for your decision.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Supplier portal &amp; delivery tracking</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Suppliers confirm orders and deliveries inside Counterrow, not over scattered chats.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: a supplier-facing view for order confirmation and delivery status, so promises and arrivals sit in the same record as your stock.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Replenishment &amp; forecasting</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">&quot;You will run out of this in about nine days&quot; — before it happens, not after.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: reorder suggestions from your own sales history, with the reasoning shown and overstock guarded. Suggestions stay suggestions; you place the order.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>B2B supplier–retailer network</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">A future connection between shops and wholesalers — order, confirm and settle inside Counterrow, with each business keeping control of its own books.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision, built after the single-shop loop is proven with pilot shops — not available today. The direction: businesses connect by permission (a business QR ID the other side accepts), each wholesaler shares a private catalogue only with connected retailers, with minimum quantities and negotiated price lists per retailer. Orders and invoices would flow app-to-app: the retailer&#x27;s purchase becomes the wholesaler&#x27;s sale in one shared record, and product photos, descriptions and barcodes can be reused only through authorized reuse granted by the owning business. On arrival, the retailer receives and inspects goods before anything posts as sellable stock. Each business keeps its own independent ledger, and returns and credit notes reconcile on both sides. &#x27;One shared record&#x27; means the shared order and invoice history both sides agreed to — never open access: every business keeps full control of its private costs, quantities, prices, customers and books.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Colour intelligence from photos</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Colours understood from your product photos — for finding stock, showing alternatives and seeing which colours actually sell.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision, in discovery: detect a product&#x27;s colours from its photos so customers can filter by the colour they want — and beyond filters: search your stock by a photo&#x27;s colour (image-to-stock search, proposed), handle multicolour fabrics as several colours rather than one, offer similar-colour options when a colour is out of stock, and support the WhatsApp-image workflows shops already use where they are supported. Detection would be calibrated per shop with manual correction, and colour-level analysis would show which colours move and which sit. Accuracy will be tested and published before it is ever relied on, and no screen can promise perfect physical-colour reproduction — fabric in hand always wins.</p></details>
+      </article>
+    </div>
+  </section>
+  <section class="fgroup" id="online-store" aria-labelledby="online-store-h">
+    <div class="fgroup-head"><h2 id="online-store-h">Online store</h2><span class="fgroup-count">15 features</span></div>
+    <p class="fgroup-intro">Your own shop website, selling from the same stock as your counter.</p>
+    <div class="flist">
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Your own online store</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">A real shop website selling from the same stock count as your counter — no second shop to run.</p>
+        <details class="fhow"><summary>How it works</summary><p>Your storefront sells from the same stock record as the counter: sell at the counter and the website count drops too. Your catalogue products show on the storefront with live stock and prices.</p></details>
+      </article>
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Variant board + quality comparison</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Qualities and sizes on one board — photo, rate and stock together.</p>
+        <details class="fhow"><summary>How it works</summary><p>Customers compare qualities side by side, tick variants, set quantities; the order lands in your Orders list ready to pick.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Online orders with confirmation</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Orders arrive in your Orders list to confirm before dispatch.</p>
+        <details class="fhow"><summary>How it works</summary><p>The order arrives in your Orders list; confirm, then dispatch. Shipping charges show at checkout before the customer orders.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><h3>Shop wall + front/back photos</h3></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Your shop opens like a real shop wall; products can show front and back.</p>
+        <details class="fhow"><summary>How it works</summary><p>Shop-wall shelves and front/back product photos are built; deployed shelf and photo checks are being completed.</p></details>
+      </article>
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Website builder + SEO checklist</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Your storefront is built from your setup answers, with ten checks that help Google find it.</p>
+        <details class="fhow"><summary>How it works</summary><p>The guided builder and SEO checklist are built; deployed draft and checklist checks are being completed.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Leads &amp; abandoned-cart follow-up</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">A customer who left a cart half-full gets one polite, consented nudge — not silence, not spam.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: enquiries and abandoned carts in one follow-up list, with owner-approved messages and consent respected.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Local discovery, QR &amp; verified reviews</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Customers nearby find your shop, scan, and read reviews from real buyers only.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: shop QR codes, local discovery pages and a review flow that only accepts verified purchases — the same real information AI assistants can quote.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Courier booking &amp; tracking</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Book, track and handle returns without leaving Counterrow.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: courier booking and tracking, starting with the couriers our first-market shops actually use, then market by market.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Custom domain setup</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Use your shop’s own web address when custom-domain onboarding is available.</p>
+        <details class="fhow"><summary>How it works</summary><p>The System has domain settings. Custom-domain onboarding and plan entitlement are pending confirmation; hosting is included in the stated plans.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>WhatsApp ordering</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Customers order through WhatsApp, confirmed against live stock.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next (coming soon), consent-first: the consent policy is under independent review and the reliable-sending layer is built right after it. No message is ever sent without the customer&#x27;s permission and the owner&#x27;s approval.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Grounded shopping assistant</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Customers ask; the assistant answers only from your real products, prices and stock.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision (Counterrow Labs): a customer-facing shopping guide, separate from the merchant assistant — customers ask, and it answers only from your real products, prices and stock, with budgets and availability from the live record. Never invented products or prices. Future/discovery work until its gates are passed.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Look Builder</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">A whole look assembled from your original product photos — nothing AI-invented.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision (Counterrow Labs): customers build a complete look from real items you stock, priced from the same record.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Style Report</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Personal suggestions with reasons, drawn only from what your shop holds.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision (Counterrow Labs): a short style report per customer, every suggestion explained and tied to real stock.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Virtual try-on (fidelity-gated)</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">See it on you before you buy — only when the result is faithful to the real garment.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision (Counterrow Labs): experimental try-on that ships only if it passes fidelity checks against the original product; otherwise it stays off.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Marketplace selling</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Sell where customers already are, from the same stock count as your counter.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision: marketplace orders would draw on the same stock, so the last piece can never be promised twice.</p></details>
+      </article>
+    </div>
+  </section>
+  <section class="fgroup" id="marketing" aria-labelledby="marketing-h">
+    <div class="fgroup-head"><h2 id="marketing-h">Marketing</h2><span class="fgroup-count">17 features</span></div>
+    <p class="fgroup-intro">Posts and offers drafted from your real products — you approve, then publish.</p>
+    <div class="flist">
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Post Studio — campaigns from real photos</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">One real product photo becomes post and reel drafts — never AI-invented garments.</p>
+        <details class="fhow"><summary>How it works</summary><p>Upload a product photo; Counterrow builds campaign assets in a background job.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Campaign results you can trust</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">See tracked orders and net collections linked to a campaign.</p>
+        <details class="fhow"><summary>How it works</summary><p>Orders with a campaign reference can be attributed to ledger collections and refunds. Unknown costs stay unknown.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Pages AI assistants can quote</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Publish structured shop information that search tools can read.</p>
+        <details class="fhow"><summary>How it works</summary><p>Storefront data and structured metadata help tools find published information. Whether an assistant cites it depends on that service.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><h3>Customer history &amp; segments</h3></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Buying history and repeat-customer segments from your own sales.</p>
+        <details class="fhow"><summary>How it works</summary><p>Built and in final checks: history per customer and segments such as repeat buyers, with consent respected before any message. Shops below the plan see exactly what it offers and how to unlock it.</p></details>
+      </article>
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Photo-to-Sale drafts</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">One photo becomes a draft listing, a WhatsApp message draft and a post draft.</p>
+        <details class="fhow"><summary>How it works</summary><p>Photo-to-Sale drafting is built; all three outputs — listing, WhatsApp draft and post draft — are being proven in the deployed demo.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><h3>Slow-stock offer drafts</h3></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Turn stuck stock into a sale offer, prepared for your review.</p>
+        <details class="fhow"><summary>How it works</summary><p>Clearance offer drafting with honest cost checks is built; storefront and post-draft proof is being completed.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Stock-aging clearance &amp; bundle drafts</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Turn aging stock into a sale offer, prepared for your review.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: items ranked by how long they have sat, with clearance and bundle drafts ready for your approval — prices never change without you.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Owner avatar marketing videos</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Present your products on video without facing a camera every time.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next — quality test pending: the plan is to record once and let your avatar present real product photos in short videos, every video a draft until you approve it. The free quality test (real Urdu output, checked before any paid use) has not been run yet, so no built testing experience is claimed.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Consent-based campaigns</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Reminders and offers only to customers who agreed — with quiet hours and opt-out respected.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: the consent, pause and revocation policy is under independent review. That review is not a sending product — no campaign sending is built or in testing yet. Sending opens only after the policy passes review and the reliable-sending layer is proven.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>WhatsApp campaigns with consent</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Offers on WhatsApp only to customers who said yes — with quiet hours and instant opt-out.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next, behind the consent policy now under review: campaign drafts and a delivery view that never calls a simulation &#x27;sent&#x27; come first. Actual WhatsApp sending is not built yet; it opens only after the consent policy passes and the reliability layer is proven.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Social scheduling &amp; inbox</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Plan the week&#x27;s posts once; answer customers from one inbox.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: schedule approved posts and handle social messages in one place. Drafts first, owner approval always.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Content studio in your language</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Campaigns drafted in Urdu, Roman Urdu or English — your shop&#x27;s language, your words.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: the content studio carries a draft from idea to approved campaign in the language your customers read.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Campaign calendar &amp; budgets</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">See the season coming: planned campaigns, budgets and what each one must earn back.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: a strategy calendar with per-campaign budgets, tied to the same ledger-true results you already see.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Brand kit &amp; shared templates</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Your colours, logo and tone on every post — set once, used everywhere.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: a brand kit and shared templates so every draft already looks like your shop.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Retention, referral &amp; winback drafts</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Bring customers back without discounting blindly.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: who hasn&#x27;t visited, who always buys the new season, who can refer a friend — each with a ready, owner-approved next step.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Campaign experiments &amp; contribution</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Test two offers honestly and keep the one that actually earned.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: small experiments with contribution reporting from the ledger — collected money, not clicks.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Paid campaign safety</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">If you ever pay for ads, the guardrails come first: caps, approvals, honest returns.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: spending caps and approval gates for paid campaigns, judged on collected revenue.</p></details>
+      </article>
+    </div>
+  </section>
+  <section class="fgroup" id="credit" aria-labelledby="credit-h">
+    <div class="fgroup-head"><h2 id="credit-h">Credit</h2><span class="fgroup-count">5 features</span></div>
+    <p class="fgroup-intro">Customer credit and Qist tracked to the rupee, with honest reminders.</p>
+    <div class="flist">
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Khata — the credit book</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Who owes what, since when — written from the bill itself, not a notebook.</p>
+        <details class="fhow"><summary>How it works</summary><p>Sell on credit at the counter; the khata entry, balance and due date are created with the bill.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Khata payments + recovery reminders</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Take a khata payment from the Khata screen; reminders are written ready for you to send.</p>
+        <details class="fhow"><summary>How it works</summary><p>Record the payment from the Khata screen; the reminder text is written for you — you decide when to send.</p></details>
+      </article>
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Qist (installments) workspace</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Sell in installments with a clear schedule — principal only, no interest, no late fees.</p>
+        <details class="fhow"><summary>How it works</summary><p>Split the amount into installments; each payment posts exactly once, and aging stays separate from principal.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Receivables aging</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">See how old your outstanding money is, customer by customer.</p>
+        <details class="fhow"><summary>How it works</summary><p>Aging buckets update from real payments, so old dues stand out early.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><h3>Bring your old khata in by CSV</h3></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Bring your old customers in by CSV, with a preview before anything is saved.</p>
+        <details class="fhow"><summary>How it works</summary><p>CSV import creates customer records after a preview you confirm. Opening khata balances from CSV are in testing — balances are entered and verified in the System today.</p></details>
+      </article>
+    </div>
+  </section>
+  <section class="fgroup" id="money-accounts" aria-labelledby="money-accounts-h">
+    <div class="fgroup-head"><h2 id="money-accounts-h">Money &amp; accounts</h2><span class="fgroup-count">14 features</span></div>
+    <p class="fgroup-intro">Real profit, full books, and a trial balance that always balances.</p>
+    <div class="flist">
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Real profit — honest when cost is missing</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Profit you can trust: if a cost is not set, Counterrow says &#x27;unknown&#x27; instead of inventing a number.</p>
+        <details class="fhow"><summary>How it works</summary><p>Sales against cost, expenses and cash position on the home screen, updated with every bill.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>One sale, counted once</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Cash, credit and refunds post to one ledger — replays and retries land once, not twice.</p>
+        <details class="fhow"><summary>How it works</summary><p>Automatic: every posting order is checked so the same money lands once.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Ledger reconciliation</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Your day closing and your ledger are checked against each other — mismatches surface as exceptions you can open and inspect.</p>
+        <details class="fhow"><summary>How it works</summary><p>Review ledger exceptions and differences across cash, credit, refunds and transfers before making adjustments.</p></details>
+      </article>
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Financial statements</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Trial balance, profit &amp; loss and balance sheet from your own ledger — readable on a phone.</p>
+        <details class="fhow"><summary>How it works</summary><p>Review trial balance, accrual profit and cash separately. Reports show unknown costs explicitly.</p></details>
+      </article>
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Profitability by product</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Which products actually earn, and which only look busy.</p>
+        <details class="fhow"><summary>How it works</summary><p>Contribution per product from real costs; products without a cost are marked unknown, never guessed.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Capital &amp; drawings</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Owner money in and out, recorded properly — drawings are never counted as expenses.</p>
+        <details class="fhow"><summary>How it works</summary><p>Add capital or record a drawing; equity updates and the trial balance stays balanced. Staff can prepare, only the owner approves — and a drawing larger than the cash in hand is flagged before it posts.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Bank reconciliation matching</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Match your bank statement to your books line by line, with differences shown honestly.</p>
+        <details class="fhow"><summary>How it works</summary><p>Import the statement; exact matches are suggested, duplicates are caught, and unmatched items are named on both sides with the arithmetic shown.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Multi-currency (FX) postings</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Dollar or euro amounts post at your rate and reconcile to the paisa.</p>
+        <details class="fhow"><summary>How it works</summary><p>Enter the foreign amount and rate; the journal balances and replays safely without double-posting.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Expenses in the same books</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Rent, salaries and daily costs sit beside sales, so profit means profit.</p>
+        <details class="fhow"><summary>How it works</summary><p>Expenses post to the same ledger and appear in profit &amp; loss and cash position with everything else.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><h3>Fiscal periods &amp; tax adapters</h3></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Close a period cleanly; country tax adapters are being proven market by market.</p>
+        <details class="fhow"><summary>How it works</summary><p>In testing: period close plus adapter states (test / disabled / unsupported) shown honestly per market. No tax filing is claimed yet.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Trade terms &amp; landed cost</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Know the true cost of goods after freight, duty and supplier terms.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: landed-cost calculation per purchase and trade-terms records, so margins and stock value use real costs.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Cash forecast &amp; break-even</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">See next month&#x27;s cash before it arrives — and the sales level that keeps you safe.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: cash-flow forecasts, break-even and what-if scenarios from your own ledger, with assumptions shown, never hidden.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Performance reporting workspace</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">More ways to read the same honest ledger — product, customer and period views.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: a reporting workspace whose every number ties back to the trial balance.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>FBR e-invoicing (Pakistan)</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Tax-compliant e-invoices inside the same ledger — a market pack, starting with Pakistan&#x27;s FBR.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next as a country market pack inside the same ledger. No compliance is claimed until it is shipped and verified.</p></details>
+      </article>
+    </div>
+  </section>
+  <section class="fgroup" id="assistant" aria-labelledby="assistant-h">
+    <div class="fgroup-head"><h2 id="assistant-h">Assistant</h2><span class="fgroup-count">8 features</span></div>
+    <p class="fgroup-intro">Help that drafts work from your own numbers — nothing runs without your approval.</p>
+    <div class="flist">
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Attention Center</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Shop alerts gathered in one place, each with the record behind it.</p>
+        <details class="fhow"><summary>How it works</summary><p>Alerts (such as low stock and overdue payments) gather in one list; open an alert to see the record behind it and act.</p></details>
+      </article>
+      <article class="frow best">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><span class="bstar" aria-hidden="true">★</span><h3>Agent drafts, owner approvals</h3><span class="btag">Best</span></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">The system drafts work for the day and queues it for your approval — one queue, your decision.</p>
+        <details class="fhow"><summary>How it works</summary><p>Drafts wait in one queue for the owner&#x27;s approval. In the tested workflow, an unapproved draft could not execute; approved actions are audit-logged. The agent drafts; the owner decides.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><h3>Owner assistant</h3></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Ask your shop a question and get an answer from your own numbers — being proven on the live demo.</p>
+        <details class="fhow"><summary>How it works</summary><p>Ask about profit, khata or stock; answers come from shop records. Live answer quality is in testing.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>AI salesman &amp; basket suggestions</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Helpful suggestions at the counter and online — from your real stock and margins.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: basket suggestions grounded in what the customer is buying and what you actually hold. The owner sets the rules; nothing pushes itself.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Market &amp; seasonality intelligence</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Know your season before it starts: what sells, when, and what to stock.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: seasonality from your own sales history, market signals labelled with their source, and stocking suggestions you can question.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Decision briefings that learn</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">A short morning briefing that gets sharper as it learns your shop.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: decision briefings and alerts that remember what worked, always showing the numbers behind the advice.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Private C control workspace &amp; receipts</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Your private control room for the assistant: what it remembers, what it plans, what you approved, and what actually happened.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: a private workspace where you control the merchant assistant&#x27;s longer-running work — memory you can inspect and correct, scheduled and event-triggered work, and input by voice, image or document. Its tools stay scoped to your shop, sensitive actions always require your approval, and every finished job leaves a verified outcome with a receipt you can check. If something fails it recovers visibly instead of failing silently, and pause and budget controls let you stop or cap the work at any time. This is planned — the assistant itself is in testing today (its live answers are being proven on the demo); it does not yet run this control workspace.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Shop-wide pause &amp; safety limits</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">One switch pauses all automated activity; limits keep every action inside bounds you set.</p>
+        <details class="fhow"><summary>How it works</summary><p>Planned next: a shop-wide pause, cancellation and execution limits so automation can always be stopped instantly by the owner.</p></details>
+      </article>
+    </div>
+  </section>
+  <section class="fgroup" id="platform" aria-labelledby="platform-h">
+    <div class="fgroup-head"><h2 id="platform-h">Platform</h2><span class="fgroup-count">8 features</span></div>
+    <p class="fgroup-intro">The foundation: your data, your settings, your shop&#x27;s language and rules.</p>
+    <div class="flist">
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Separate data per shop</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Your shop sees only its own products, sales and khata.</p>
+        <details class="fhow"><summary>How it works</summary><p>Every record is scoped to your shop; staff roles and audit logs keep changes accountable.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Staff roles &amp; permissions</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Cashiers bill; only the owner closes the day, approves capital and changes prices.</p>
+        <details class="fhow"><summary>How it works</summary><p>Set each person&#x27;s role once; the system enforces it on the server, not just on screen.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Your data, exportable</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Your shop records export in one file — products, sales, customers and journal entries, khata included. Very large sections are capped at 10,000 rows and flagged if trimmed.</p>
+        <details class="fhow"><summary>How it works</summary><p>Owners can request an export of supported shop records from the System settings.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot built" aria-hidden="true"></span><h3>Urdu / English, per shop settings</h3></div>
+        <p class="fstatus"><span class="fword built">Built</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Shop language and currency settings follow your shop — Urdu or English where supported.</p>
+        <details class="fhow"><summary>How it works</summary><p>Set supported language and currency preferences in the System. Available labels and formats depend on the workspace.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><h3>Shopkeeper phone app</h3></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Basic</span></p>
+        <p class="fbenefit">Billing, stock, khata, closing and settings on your phone, same login as your PC.</p>
+        <details class="fhow"><summary>How it works</summary><p>Built and tested; the final phone test with pilot shops is the next step before it is relied on at a real counter.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot building" aria-hidden="true"></span><h3>Food shops: QR menu + kitchen stations</h3></div>
+        <p class="fstatus"><span class="fword building">Building now</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Customers order from the table by QR; each kitchen station sees only its own work.</p>
+        <details class="fhow"><summary>How it works</summary><p>In testing for food businesses alongside the retail core.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Multi-shop workspace</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">One owner, several shops — stock, money and people in one view.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision: being designed on the same one-record core. No date is promised.</p></details>
+      </article>
+      <article class="frow">
+        <div class="frow-top"><span class="fdot planned" aria-hidden="true"></span><h3>Counterrow Labs — opt-in experiments</h3></div>
+        <p class="fstatus"><span class="fword planned">Planned</span> <span class="longer">longer-term</span><span class="ftier">Pro</span></p>
+        <p class="fbenefit">Opt-in AI shopping help for customers — grounded in your real products and prices.</p>
+        <details class="fhow"><summary>How it works</summary><p>Longer-term vision: an opt-in experimental workspace where new shopping ideas — grounded shopping assistance, the original-image Look Builder, Style Report, fidelity-gated try-on and tablet/mirror display — are tried only with pilot shops that choose to join, and only with real product photos, prices and stock. Each stage stays future/discovery work until its own gates are passed.</p></details>
+      </article>
+    </div>
+  </section>
 
   <section>
     <div class="contact">
@@ -77,214 +639,6 @@
 </div></footer>
 <script>(function(){var b=document.getElementById('menu-btn'),n=document.getElementById('main-nav');if(!b||!n)return;var mq=window.matchMedia('(max-width: 920px)');function setMenu(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o))}b.addEventListener('click',function(){setMenu(b.getAttribute('aria-expanded')!=='true')});b.parentElement.addEventListener('keydown',function(e){if(e.key==='Escape'&&mq.matches&&n.classList.contains('open')){setMenu(false);b.focus()}});n.addEventListener('click',function(e){var link=e.target.closest('a');if(!mq.matches||!link)return;setMenu(false);var t=link.hash&&link.pathname===location.pathname&&document.getElementById(link.hash.slice(1));if(t){t.tabIndex=-1;t.focus({preventScroll:true})}else{b.focus()}});function reset(){if(mq.matches&&n.contains(document.activeElement))b.focus();else if(!mq.matches&&document.activeElement===b){var f=n.querySelector('a');if(f)f.focus()}setMenu(false)}if(mq.addEventListener)mq.addEventListener('change',reset);else if(mq.addListener)mq.addListener(reset);})();</script>
 <script>(function(){document.documentElement.classList.add('js');var els=[].slice.call(document.querySelectorAll('section .card,section .shead,.darkband .dcard,.plan,.inv,.trust>div,.tl-sec,.founder,.contact,.price-panel,.frame-wrap'));els.forEach(function(e){e.classList.add('reveal');});function check(){var vh=window.innerHeight;els.forEach(function(e){if(!e.classList.contains('in')){var r=e.getBoundingClientRect();if(r.top<vh*1.12&&r.bottom>-40){e.classList.add('in');}}});}window.addEventListener('scroll',check,{passive:true});window.addEventListener('resize',check);check();setTimeout(check,400);setTimeout(function(){els.forEach(function(e){e.classList.add('in');});},1200);})();</script>
-<script>
-(function(){
-  "use strict";
-  var STATUS = {
-    live:{label:"Live now", cls:"live"},
-    testing:{label:"In testing", cls:"testing"},
-    next:{label:"Planned next", cls:"next"},
-    vision:{label:"Vision", cls:"vision"}
-  };
-  var CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg>';
-  var state = {q:"", status:"all", group:"all"};
-  var data = null;
-  var expanded = {};
-  var expandAll = false;
-  var qInput = document.getElementById("q");
-  var clearBtn = document.getElementById("clear");
-  var expandBtn = document.getElementById("expandall");
-  var countEl = document.getElementById("count");
-  var loadingEl = document.getElementById("loading");
-  var errorEl = document.getElementById("error");
-  var emptyEl = document.getElementById("empty");
-  var dirEl = document.getElementById("directory");
-  var statusChipsEl = document.getElementById("status-chips");
-  var groupChipsEl = document.getElementById("group-chips");
-  function el(tag, cls, text){ var e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
-  function readHash(){
-    var h = window.location.hash.replace(/^#/, "");
-    var p = new URLSearchParams(h);
-    state.q = (p.get("q") || "").trim().toLowerCase();
-    var s = p.get("status");
-    state.status = (s && (STATUS[s] || s==="planned")) ? s : "all";
-    state.group = p.get("group") || "all";
-    if(data && state.group!=="all" && data.groups.indexOf(state.group)===-1) state.group="all";
-    qInput.value = state.q;
-  }
-  function writeHash(){
-    var p = new URLSearchParams();
-    if(state.q) p.set("q", state.q);
-    if(state.status!=="all") p.set("status", state.status);
-    if(state.group!=="all") p.set("group", state.group);
-    var h = p.toString();
-    var url = window.location.pathname + window.location.search + (h ? "#"+h : "");
-    history.replaceState(null, "", url);
-  }
-  function buildChips(){
-    statusChipsEl.innerHTML = "";
-    groupChipsEl.innerHTML = "";
-    var counts = {all:data.features.length};
-    data.features.forEach(function(f){ counts[f.status]=(counts[f.status]||0)+1; });
-    var sAll = el("button","chip","All · "+counts.all);
-    sAll.type="button"; sAll.dataset.kind="status"; sAll.dataset.value="all";
-    statusChipsEl.appendChild(sAll);
-    function chip(label, value){ var b = el("button","chip",label); b.type="button"; b.dataset.kind="status"; b.dataset.value=value; statusChipsEl.appendChild(b); }
-    function blabel(t){ statusChipsEl.appendChild(el("span","bucketlbl",t)); }
-    blabel("Built"); chip("Live now · "+(counts.live||0), "live");
-    blabel("Building now"); chip("In testing · "+(counts.testing||0), "testing");
-    blabel("Planned"); chip("Planned (all) · "+((counts.next||0)+(counts.vision||0)), "planned"); chip("Planned next · "+(counts.next||0), "next"); chip("Vision · "+(counts.vision||0), "vision");
-    var gAll = el("button","chip","All jobs");
-    gAll.type="button"; gAll.dataset.kind="group"; gAll.dataset.value="all";
-    groupChipsEl.appendChild(gAll);
-    data.groups.forEach(function(g){
-      var b = el("button","chip",g);
-      b.type="button"; b.dataset.kind="group"; b.dataset.value=g;
-      groupChipsEl.appendChild(b);
-    });
-    [statusChipsEl, groupChipsEl].forEach(function(box){
-      box.addEventListener("click", function(e){
-        var b = e.target.closest("button.chip");
-        if(!b || !data) return;
-        if(b.dataset.kind==="status") state.status = b.dataset.value;
-        else state.group = b.dataset.value;
-        writeHash();
-        render();
-      });
-    });
-  }
-  function syncChips(){
-    statusChipsEl.querySelectorAll("button.chip").forEach(function(b){
-      b.setAttribute("aria-pressed", state.status===b.dataset.value ? "true" : "false");
-    });
-    groupChipsEl.querySelectorAll("button.chip").forEach(function(b){
-      b.setAttribute("aria-pressed", state.group===b.dataset.value ? "true" : "false");
-    });
-  }
-  function matches(f){
-    if(state.status==="planned"){ if(f.status!=="next" && f.status!=="vision") return false; }
-    else if(state.status!=="all" && f.status!==state.status) return false;
-    if(state.group!=="all" && f.group!==state.group) return false;
-    if(state.q){
-      var bucket = f.status==="live" ? "built" : (f.status==="testing" ? "building now" : "planned");
-      var hay = (f.name+" "+f.benefit+" "+f.how+" "+f.group+" "+STATUS[f.status].label+" "+bucket).toLowerCase();
-      if(hay.indexOf(state.q)===-1) return false;
-    }
-    return true;
-  }
-  function card(f, idx){
-    var c = el("article","card fcard st-"+f.status);
-    var badges = el("div","badges");
-    badges.appendChild(el("span","badge "+STATUS[f.status].cls, STATUS[f.status].label));
-    badges.appendChild(el("span","badge tier", f.tier==="Basic" ? "Basic & Pro" : "Pro"));
-    c.appendChild(badges);
-    c.appendChild(el("h3",null,f.name));
-    c.appendChild(el("p",null,f.benefit));
-    var howId = "how-"+idx;
-    var how = el("div","how"); how.id = howId;
-    var hp = el("p"); var hb = el("b",null,"How it works: "); hp.appendChild(hb); hp.appendChild(document.createTextNode(f.how)); how.appendChild(hp);
-    if(f.detail){ var dp = el("p","detail"); var db = el("b",null,"Detail: "); dp.appendChild(db); dp.appendChild(document.createTextNode(f.detail)); how.appendChild(dp); }
-    var open = expandAll || !!expanded[f.name];
-    how.hidden = !open;
-    var btn = el("button","detailbtn");
-    btn.type = "button";
-    btn.setAttribute("aria-expanded", open ? "true" : "false");
-    btn.setAttribute("aria-controls", howId);
-    function setBtn(o){ btn.innerHTML = (o ? "Hide details" : "Show details") + CHEV; btn.setAttribute("aria-expanded", o ? "true" : "false"); }
-    setBtn(open);
-    btn.addEventListener("click", function(){
-      var nowOpen = how.hidden;
-      how.hidden = !nowOpen;
-      setBtn(nowOpen);
-      if(nowOpen) expanded[f.name]=true; else delete expanded[f.name];
-    });
-    c.appendChild(btn);
-    c.appendChild(how);
-    return c;
-  }
-  function render(){
-    if(!data) return;
-    syncChips();
-    dirEl.innerHTML = "";
-    var shown = 0, idx = 0;
-    data.groups.forEach(function(g){
-      var items = data.features.filter(function(f){ return f.group===g && matches(f); });
-      if(!items.length) return;
-      shown += items.length;
-      var sec = el("section");
-      sec.style.padding = "34px 0 6px";
-      sec.setAttribute("aria-label", g);
-      var gh = el("div","ghead");
-      gh.appendChild(el("h2",null,g));
-      gh.appendChild(el("span","gcount", items.length + (items.length===1 ? " feature" : " features")));
-      sec.appendChild(gh);
-      var grid = el("div","grid");
-      items.forEach(function(f){ grid.appendChild(card(f, idx++)); });
-      sec.appendChild(grid);
-      dirEl.appendChild(sec);
-    });
-    var total = data.features.length;
-    var msg = "Showing " + shown + " of " + total + " features";
-    if(state.status!=="all") msg += " · " + (state.status==="planned" ? "Planned (planned next + vision)" : STATUS[state.status].label);
-    if(state.group!=="all") msg += " · job: " + state.group;
-    if(state.q) msg += " · search: “" + state.q + "”";
-    countEl.textContent = msg;
-    emptyEl.hidden = shown !== 0;
-  }
-  function clearAll(){
-    state.q = ""; state.status = "all"; state.group = "all";
-    qInput.value = "";
-    writeHash();
-    render();
-  }
-  qInput.addEventListener("input", function(){
-    if(!data) return;
-    state.q = qInput.value.trim().toLowerCase();
-    writeHash();
-    render();
-  });
-  clearBtn.addEventListener("click", clearAll);
-  document.getElementById("empty-clear").addEventListener("click", clearAll);
-  expandBtn.addEventListener("click", function(){
-    expandAll = !expandAll;
-    expandBtn.setAttribute("aria-pressed", expandAll ? "true" : "false");
-    expandBtn.textContent = expandAll ? "Collapse all details" : "Expand all details";
-    render();
-  });
-  window.addEventListener("hashchange", function(){
-    if(!data) return;
-    readHash();
-    render();
-  });
-  function setControlsEnabled(on){
-    qInput.disabled = !on;
-    clearBtn.disabled = !on;
-    expandBtn.disabled = !on;
-  }
-  function load(){
-    loadingEl.hidden = false;
-    errorEl.hidden = true;
-    countEl.textContent = "Loading features…";
-    setControlsEnabled(false);
-    fetch("features.json")
-      .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
-      .then(function(j){
-        data = j;
-        loadingEl.hidden = true;
-        setControlsEnabled(true);
-        buildChips();
-        readHash();
-        render();
-      })
-      .catch(function(){
-        loadingEl.hidden = true;
-        errorEl.hidden = false;
-        countEl.textContent = "The feature directory could not load.";
-      });
-  }
-  document.getElementById("retry").addEventListener("click", load);
-  load();
-})();
-</script>
+
 </body>
 </html>
