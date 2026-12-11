@@ -224,7 +224,7 @@
     });
     var total = data.features.length;
     var msg = "Showing " + shown + " of " + total + " features";
-    if(state.status!=="all") msg += " · status: " + STATUS[state.status].label;
+    if(state.status!=="all") msg += " · " + (state.status==="planned" ? "Planned (planned next + vision)" : STATUS[state.status].label);
     if(state.group!=="all") msg += " · job: " + state.group;
     if(state.q) msg += " · search: “" + state.q + "”";
     countEl.textContent = msg;
