@@ -53,3 +53,7 @@ assert home.lower().count("built and tested in a real shop") == 3
 features = json.loads(pathlib.Path("features.json").read_text(encoding="utf-8"))["features"]
 assert collections.Counter(f["status"] for f in features) == dict(live=38, testing=12, next=29, vision=10)
 ```
+
+## Repeatable review during the hosting hold
+
+Run `python docs/check_demo.py` from this checkout. Exit 1 is expected on the unchanged public source. Inspect each reported root HTML line, including scripts, historical copy and metadata. This conservative scan flags historical references for manual classification as well. It cannot establish availability or validate rendered copy. Run `python -m unittest discover -s docs -p test_check_demo.py` to check the scanner itself. Repeat the anonymous homepage, merchant and shop requests separately before changing any status.
